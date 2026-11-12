@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <!-- Multi-Tone Metallic Gradient for Luxury Grid Lattice -->
+    <linearGradient id="diamondLattice" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6ea0ac" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#8bc0ce" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.16"/>
+    </linearGradient>
+
+    <!-- Faint Golden Star Glow -->
+    <radialGradient id="goldGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Faint Cyan Micro Glow -->
+    <radialGradient id="cyanGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8bc0ce" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#8bc0ce" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Seamless Repeating Diamond Rhombus Mesh -->
+  <g fill="none" stroke="url(#diamondLattice)" stroke-width="0.75">
+    <!-- Center Diamond -->
+    <polygon points="64,0 128,64 64,128 0,64" />
+    <polygon points="64,20 108,64 64,108 20,64" stroke-opacity="0.5" stroke-dasharray="3 4" />
+
+    <!-- Corner Diamonds (Wrapping) -->
+    <polygon points="0,0 64,-64 128,0 64,64" />
+    <polygon points="0,128 64,64 128,128 64,192" />
+    <polygon points="-64,64 0,0 64,64 0,128" />
+    <polygon points="64,64 128,0 192,64 128,128" />
+  </g>
+
+  <!-- Tactical Micro-Crosshair Center & Corners -->
+  <g stroke="rgba(255, 255, 255, 0.06)" stroke-width="0.6">
+    <line x1="64" y1="56" x2="64" y2="72" />
+    <line x1="56" y1="64" x2="72" y2="64" />
+
+    <line x1="0" y1="-8" x2="0" y2="8" />
+    <line x1="-8" y1="0" x2="8" y2="0" />
+
+    <line x1="128" y1="-8" x2="128" y2="8" />
+    <line x1="120" y1="0" x2="136" y2="0" />
+
+    <line x1="0" y1="120" x2="0" y2="136" />
+    <line x1="-8" y1="128" x2="8" y2="128" />
+
+    <line x1="128" y1="120" x2="128" y2="136" />
+    <line x1="120" y1="128" x2="136" y2="128" />
+  </g>
+
+  <!-- Glowing Accent Stars / Nodes -->
+  <!-- Center Star -->
+  <circle cx="64" cy="64" r="3" fill="url(#goldGlow)" />
+  <circle cx="64" cy="64" r="1" fill="#f59e0b" opacity="0.85" />
+
+  <!-- Corner Stars -->
+  <circle cx="0" cy="0" r="3" fill="url(#cyanGlow)" />
+  <circle cx="0" cy="0" r="1" fill="#8bc0ce" opacity="0.8" />
+
+  <circle cx="128" cy="0" r="3" fill="url(#cyanGlow)" />
+  <circle cx="128" cy="0" r="1" fill="#8bc0ce" opacity="0.8" />
+
+  <circle cx="0" cy="128" r="3" fill="url(#cyanGlow)" />
+  <circle cx="0" cy="128" r="1" fill="#8bc0ce" opacity="0.8" />
+
+  <circle cx="128" cy="128" r="3" fill="url(#cyanGlow)" />
+  <circle cx="128" cy="128" r="1" fill="#8bc0ce" opacity="0.8" />
+
+  <!-- Midpoint Golden Micro-Dots -->
+  <circle cx="64" cy="0" r="1.5" fill="url(#goldGlow)" />
+  <circle cx="64" cy="0" r="0.75" fill="#fcd34d" opacity="0.7" />
+
+  <circle cx="64" cy="128" r="1.5" fill="url(#goldGlow)" />
+  <circle cx="64" cy="128" r="0.75" fill="#fcd34d" opacity="0.7" />
+
+  <circle cx="0" cy="64" r="1.5" fill="url(#goldGlow)" />
+  <circle cx="0" cy="64" r="0.75" fill="#fcd34d" opacity="0.7" />
+
+  <circle cx="128" cy="64" r="1.5" fill="url(#goldGlow)" />
+  <circle cx="128" cy="64" r="0.75" fill="#fcd34d" opacity="0.7" />
+
+  <!-- Carbon-Fiber Diagonal Pinstripes (Tactile Depth) -->
+  <path d="M0,32 L32,0 M96,128 L128,96 M0,96 L96,0 M32,128 L128,32" stroke="rgba(110, 160, 172, 0.03)" stroke-width="0.5" />
+</svg>
+

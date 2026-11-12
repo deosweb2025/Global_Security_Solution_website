@@ -1,0 +1,352 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    /* Exact Slate-Teal palette sampled from user screenshot */
+    --color-slate-deep: #222d38;
+    --color-slate-dark: #2b3947;
+    --color-slate-mid: #3b5060;
+    --color-slate-teal: #4e6c7d;
+    --color-teal-cyan: #648e9c;
+    --color-cyan-bright: #6ea0ac;
+    --color-cyan-light: #8bc0ce;
+
+    --color-surface: rgba(38, 52, 65, 0.72);
+    --color-surface-hover: rgba(49, 67, 82, 0.85);
+    --color-border: rgba(130, 175, 190, 0.22);
+    --color-border-hover: rgba(130, 175, 190, 0.45);
+
+    --color-gold: #f59e0b;
+    --color-gold-light: #fcd34d;
+    --color-gold-dark: #b45309;
+
+    --color-text-bright: #ffffff;
+    --color-text-soft: #e5eff5;
+    --color-text-muted: #b0c5cf;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: #24303c;
+    color: #e5eff5;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    background-color: #24303c;
+    background-image: 
+      radial-gradient(at 0% 0%, rgba(98, 140, 156, 0.25) 0px, transparent 55%),
+      radial-gradient(at 100% 100%, rgba(110, 160, 172, 0.22) 0px, transparent 55%),
+      linear-gradient(135deg, #202b36 0%, #293846 35%, #3d5363 70%, #567686 100%);
+    background-attachment: fixed;
+    min-height: 100vh;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 9px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #1f2a35;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #466072;
+    border-radius: 5px;
+    border: 2px solid #1f2a35;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #6ea0ac;
+  }
+}
+
+/* Image quality enhancement filter */
+.img-enhanced {
+  image-rendering: -webkit-optimize-contrast;
+  filter: contrast(1.05) saturate(1.08) brightness(1.02);
+  transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1), filter 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.img-enhanced:hover {
+  filter: contrast(1.08) saturate(1.12) brightness(1.05);
+}
+
+/* Tactical pattern for Page Header and Footer with Slate-Teal Cyan theme */
+.security-pattern {
+  background-color: #25333f;
+  background-image: 
+    radial-gradient(circle at 50% 0%, rgba(110, 160, 172, 0.18) 0%, transparent 65%),
+    linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 100% 100%, 36px 36px, 36px 36px;
+}
+
+.luxury-gold-gradient {
+  background: linear-gradient(135deg, #ffffff 0%, #fffbeb 20%, #fde68a 45%, #f59e0b 80%, #b45309 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Ultra-Luxury Titanium Shimmer Headline Gradient */
+.luxury-title-gradient {
+  display: inline-block;
+  background: linear-gradient(135deg, #ffffff 0%, #f0f9fb 25%, #d1e8ef 60%, #8bc0ce 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* 24K Royal Champagne Gold Luster Gradient */
+.luxury-gold-shimmer {
+  display: inline-block;
+  background: linear-gradient(135deg, #ffffff 0%, #fffbeb 18%, #fde68a 42%, #f59e0b 75%, #b45309 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Animated Luxury Border Glow for Hero Card */
+@keyframes luxuryBorderPulse {
+  0%, 100% {
+    border-color: rgba(110, 160, 172, 0.45);
+    box-shadow: 0 15px 45px -10px rgba(0, 0, 0, 0.8), 0 0 25px rgba(110, 160, 172, 0.2);
+  }
+  50% {
+    border-color: rgba(245, 158, 11, 0.75);
+    box-shadow: 0 20px 55px -10px rgba(0, 0, 0, 0.9), 0 0 35px rgba(245, 158, 11, 0.35);
+  }
+}
+
+.hero-luxury-card {
+  animation: luxuryBorderPulse 5s ease-in-out infinite;
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.hero-luxury-card:hover {
+  border-color: rgba(245, 158, 11, 0.95);
+  box-shadow: 0 25px 65px -10px rgba(0, 0, 0, 0.95), 0 0 45px rgba(245, 158, 11, 0.5);
+  transform: translateY(-2px);
+}
+
+.luxury-cyan-gradient {
+  display: inline-block;
+  background: linear-gradient(135deg, #ffffff 0%, #8bc0ce 50%, #507887 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.glass-card {
+  background: rgba(35, 48, 59, 0.74);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(130, 175, 190, 0.22);
+}
+
+.glass-card-hover {
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.glass-card-hover:hover {
+  transform: translateY(-4px);
+  border-color: rgba(110, 160, 172, 0.45);
+  box-shadow: 0 14px 35px -10px rgba(15, 23, 30, 0.6), 0 0 22px -3px rgba(110, 160, 172, 0.25);
+}
+
+/* Continuous Right-to-Left Luxury Reviews Marquee */
+@keyframes marqueeScrollLeft {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.luxury-marquee-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: marqueeScrollLeft 45s linear infinite;
+}
+
+.luxury-marquee-track:hover,
+.luxury-marquee-track.is-paused {
+  animation-play-state: paused;
+}
+
+@media (max-width: 640px) {
+  .luxury-marquee-track {
+    animation-duration: 34s;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .luxury-marquee-track {
+    animation: none;
+  }
+}
+
+.review-luxury-card {
+  background: linear-gradient(180deg, rgba(37, 51, 63, 0.92) 0%, rgba(27, 38, 48, 0.96) 60%, rgba(19, 27, 34, 0.99) 100%);
+  border: 1px solid rgba(110, 160, 172, 0.28);
+  box-shadow: 0 18px 45px -12px rgba(10, 16, 22, 0.8), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  transition: all 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.review-luxury-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(245, 158, 11, 0.65);
+  box-shadow: 0 26px 55px -12px rgba(0, 0, 0, 0.92), 0 0 30px rgba(245, 158, 11, 0.24), inset 0 1px 0 rgba(253, 230, 138, 0.25);
+}
+
+/* ==========================================================================
+   Disciplined, Authoritative Hero & Page Header Entrance Animations
+   Security & Defense Specification: Cubic-Bezier(0.16, 1, 0.3, 1)
+   Total sequence completed under 1.2s with zero bounce/spring physics.
+   ========================================================================== */
+
+/* 1. Eyebrow Tag: Left-to-right clip-path wipe reveal (0.0s delay, 0.5s duration) */
+@keyframes authEyebrowWipe {
+  0% {
+    -webkit-clip-path: inset(0 100% 0 0);
+    clip-path: inset(0 100% 0 0);
+    opacity: 0;
+  }
+  100% {
+    -webkit-clip-path: inset(0 0% 0 0);
+    clip-path: inset(0 0% 0 0);
+    opacity: 1;
+  }
+}
+
+/* 2. Main Headline: Masked slide-up inside overflow-hidden wrapper (0.15s delay, 0.7s duration) */
+@keyframes authMaskSlideUp {
+  0% {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* 3. Subheading Paragraph: Gentle upward drift 16px to 0px (0.35s delay, 0.6s duration) */
+@keyframes authSubheadingDrift {
+  0% {
+    transform: translateY(16px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* 4. Action Buttons: Scale settle 0.98 to 1.0 (0.5s delay, 0.5s duration) */
+@keyframes authButtonsScaleSettle {
+  0% {
+    transform: scale(0.98);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.anim-auth-eyebrow {
+  animation: authEyebrowWipe 0.5s cubic-bezier(0.16, 1, 0.3, 1) 0s both;
+  will-change: clip-path, opacity;
+}
+
+.anim-auth-headline-line-1 {
+  animation: authMaskSlideUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.15s both;
+  will-change: transform, opacity;
+}
+
+.anim-auth-headline-line-2 {
+  animation: authMaskSlideUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.22s both;
+  will-change: transform, opacity;
+}
+
+.anim-auth-headline-line-3 {
+  animation: authMaskSlideUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.29s both;
+  will-change: transform, opacity;
+}
+
+.anim-auth-subheading {
+  animation: authSubheadingDrift 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.35s both;
+  will-change: transform, opacity;
+}
+
+.anim-auth-buttons {
+  animation: authButtonsScaleSettle 0.5s cubic-bezier(0.16, 1, 0.3, 1) 0.5s both;
+  will-change: transform, opacity;
+}
+
+/* Accessibility: Disabling all motion for prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  .anim-auth-eyebrow,
+  .anim-auth-headline-line-1,
+  .anim-auth-headline-line-2,
+  .anim-auth-headline-line-3,
+  .anim-auth-subheading,
+  .anim-auth-buttons {
+    animation: none !important;
+    transform: none !important;
+    -webkit-clip-path: none !important;
+    clip-path: none !important;
+    opacity: 1 !important;
+  }
+}
+
+/* ==========================================================================
+   Continuous Luxury Animated Card Border for Services Cards
+   Security & Defense Aesthetics: 24K Gold & Titanium Cyan Light Sweep
+   ========================================================================== */
+
+.service-card-animated-border {
+  position: relative;
+  background: linear-gradient(
+    135deg,
+    rgba(110, 160, 172, 0.45) 0%,
+    rgba(245, 158, 11, 0.9) 25%,
+    rgba(110, 160, 172, 0.25) 50%,
+    rgba(253, 230, 138, 0.95) 75%,
+    rgba(110, 160, 172, 0.45) 100%
+  );
+  background-size: 260% 260%;
+  animation: serviceBorderSweep 5.5s ease-in-out infinite;
+  box-shadow: 0 16px 40px -10px rgba(0, 0, 0, 0.75), 0 0 20px rgba(110, 160, 172, 0.15);
+  will-change: background-position, box-shadow;
+}
+
+@keyframes serviceBorderSweep {
+  0% {
+    background-position: 0% 50%;
+    box-shadow: 0 16px 40px -10px rgba(0, 0, 0, 0.75), 0 0 20px rgba(110, 160, 172, 0.2);
+  }
+  50% {
+    background-position: 100% 50%;
+    box-shadow: 0 22px 50px -10px rgba(0, 0, 0, 0.85), 0 0 32px rgba(245, 158, 11, 0.35);
+  }
+  100% {
+    background-position: 0% 50%;
+    box-shadow: 0 16px 40px -10px rgba(0, 0, 0, 0.75), 0 0 20px rgba(110, 160, 172, 0.2);
+  }
+}
+
+.service-card-animated-border:hover {
+  animation-duration: 2.2s;
+  box-shadow: 0 26px 60px -10px rgba(0, 0, 0, 0.95), 0 0 45px rgba(245, 158, 11, 0.5);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .service-card-animated-border {
+    animation: none !important;
+    background: linear-gradient(135deg, rgba(110, 160, 172, 0.5), rgba(245, 158, 11, 0.6));
+  }
+}

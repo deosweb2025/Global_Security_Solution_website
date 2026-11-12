@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="56" height="56" viewBox="0 0 56 56">
+  <defs>
+    <!-- High-Contrast Titanium Vertical Specular Gradient -->
+    <linearGradient id="vGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0a1016"/>
+      <stop offset="15%" stop-color="#182736"/>
+      <stop offset="42%" stop-color="#4e6f8d"/>
+      <stop offset="52%" stop-color="#7297bb"/>
+      <stop offset="62%" stop-color="#4e6f8d"/>
+      <stop offset="85%" stop-color="#1c2c3d"/>
+      <stop offset="100%" stop-color="#0a1016"/>
+    </linearGradient>
+
+    <!-- High-Contrast Titanium Horizontal Specular Gradient -->
+    <linearGradient id="hGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#070c11"/>
+      <stop offset="15%" stop-color="#121e2a"/>
+      <stop offset="42%" stop-color="#32495d"/>
+      <stop offset="52%" stop-color="#4b6782"/>
+      <stop offset="62%" stop-color="#32495d"/>
+      <stop offset="85%" stop-color="#14212e"/>
+      <stop offset="100%" stop-color="#070c11"/>
+    </linearGradient>
+
+    <!-- Vertical Strand End Shadows (Curves into weave) -->
+    <linearGradient id="vEndShadow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.95"/>
+      <stop offset="15%" stop-color="#000000" stop-opacity="0.4"/>
+      <stop offset="35%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="65%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="85%" stop-color="#000000" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.95"/>
+    </linearGradient>
+
+    <!-- Horizontal Strand End Shadows (Curves into weave) -->
+    <linearGradient id="hEndShadow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.95"/>
+      <stop offset="15%" stop-color="#000000" stop-opacity="0.4"/>
+      <stop offset="35%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="65%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="85%" stop-color="#000000" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.95"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Deep Obsidian Background -->
+  <rect width="56" height="56" fill="#030609"/>
+
+  <!-- ================= 2x2 TWILL WEAVE (DIRECT ELEMENTS, NO <use> TAGS) ================= -->
+    <!-- Vertical Strand at (0, 0) -->
+  <g transform="translate(0, 0)">
+    <rect x="0" y="0" width="14" height="28" rx="2" fill="#020406"/>
+    <rect x="0.5" y="0.5" width="13" height="27" rx="1.8" fill="url(#vGrad)"/>
+    <line x1="3.5" y1="2" x2="3.5" y2="26" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
+    <line x1="7" y1="2" x2="7" y2="26" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.8"/>
+    <line x1="10.5" y1="2" x2="10.5" y2="26" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
+    <rect x="0.5" y="0.5" width="13" height="27" rx="1.8" fill="url(#vEndShadow)"/>
+    <rect x="0.5" y="0.5" width="13" height="27" rx="1.8" fill="none" stroke="#000000" stroke-width="0.8" stroke-opacity="0.9"/>
+  </g>
+
+    <!-- Vertical Strand at (14, 14) -->
+  <g transform="translate(14, 14)">
+    <rect x="0" y="0" width="14" height="28" rx="2" fill="#020406"/>
+    <rect x="0.5" y="0.5" width="13" height="27" rx="1.8" fill="url(#vGrad)"/>
+    <line x1="3.5" y1="2" x2="3.5" y2="26" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
+    <line x1="7" y1="2" x2="7" y2="26" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.8"/>
+    <line x1="10.5" y1="2" x2="10.5" y2="26" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
+    <rect x="0.5" y="0.5" width="13" height="27" rx="1.8" fill="url(#vEndShadow)"/>
+    <rect x="0.5" y="0.5" width="13" height="27" rx="1.8" fill="none" stroke="#000000" stroke-width="0.8" stroke-opacity="0.9"/>
+  </g>
+
+    <!-- Vertical Strand at (28, 28) -->
+  <g transform="translate(28, 28)">
+    <rect x="0" y="0" width="14" height="28" rx="2" fill="#020406"/>
+    <rect x="0.5" y="0.5" width="13" height="27" rx="1.8" fill="url(#vGrad)"/>
+    <line x1="3.5" y1="2" x2="3.5" y2="26" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
+    <line x1="7" y1="2" x2="7" y2="26" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.8"/>
+    <line x1="10.5" y1="2" x2="10.5" y2="26" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
+    <rect x="0.5" y="0.5" width="13" height="27" rx="1.8" fill="url(#vEndShadow)"/>
+    <rect x="0.5" y="0.5" width="13" height="27" rx="1.8" fill="none" stroke="#000000" stroke-width="0.8" stroke-opacity="0.9"/>
+  </g>
+
+    <!-- Vertical Strand at (42, 42) -->
+  <g transform="translate(42, 42)">
+    <rect x="0" y="0" width="14" height="28" rx="2" fill="#020406"/>
+    <rect x="0.5" y="0.5" width="13" height="27" rx="1.8" fill="url(#vGrad)"/>
+    <line x1="3.5" y1="2" x2="3.5" y2="26" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
+    <line x1="7" y1="2" x2="7" y2="26" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.8"/>
+    <line x1="10.5" y1="2" x2="10.5" y2="26" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
+    <rect x="0.5" y="0.5" width="13" height="27" rx="1.8" fill="url(#vEndShadow)"/>
+    <rect x="0.5" y="0.5" width="13" height="27" rx="1.8" fill="none" stroke="#000000" stroke-width="0.8" stroke-opacity="0.9"/>
+  </g>
+
+    <!-- Vertical Strand at (42, -14) -->
+  <g transform="translate(42, -14)">
+    <rect x="0" y="0" width="14" height="28" rx="2" fill="#020406"/>
+    <rect x="0.5" y="0.5" width="13" height="27" rx="1.8" fill="url(#vGrad)"/>
+    <line x1="3.5" y1="2" x2="3.5" y2="26" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
+    <line x1="7" y1="2" x2="7" y2="26" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.8"/>
+    <line x1="10.5" y1="2" x2="10.5" y2="26" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
+    <rect x="0.5" y="0.5" width="13" height="27" rx="1.8" fill="url(#vEndShadow)"/>
+    <rect x="0.5" y="0.5" width="13" height="27" rx="1.8" fill="none" stroke="#000000" stroke-width="0.8" stroke-opacity="0.9"/>
+  </g>
+
+
+    <!-- Horizontal Strand at (14, 0) -->
+  <g transform="translate(14, 0)">
+    <rect x="0" y="0" width="28" height="14" rx="2" fill="#020406"/>
+    <rect x="0.5" y="0.5" width="27" height="13" rx="1.8" fill="url(#hGrad)"/>
+    <line x1="2" y1="3.5" x2="26" y2="3.5" stroke="#ffffff" stroke-opacity="0.1" stroke-width="0.8"/>
+    <line x1="2" y1="7" x2="26" y2="7" stroke="#ffffff" stroke-opacity="0.18" stroke-width="0.8"/>
+    <line x1="2" y1="10.5" x2="26" y2="10.5" stroke="#ffffff" stroke-opacity="0.1" stroke-width="0.8"/>
+    <rect x="0.5" y="0.5" width="27" height="13" rx="1.8" fill="url(#hEndShadow)"/>
+    <rect x="0.5" y="0.5" width="27" height="13" rx="1.8" fill="none" stroke="#000000" stroke-width="0.8" stroke-opacity="0.9"/>
+  </g>
+
+    <!-- Horizontal Strand at (28, 14) -->
+  <g transform="translate(28, 14)">
+    <rect x="0" y="0" width="28" height="14" rx="2" fill="#020406"/>
+    <rect x="0.5" y="0.5" width="27" height="13" rx="1.8" fill="url(#hGrad)"/>
+    <line x1="2" y1="3.5" x2="26" y2="3.5" stroke="#ffffff" stroke-opacity="0.1" stroke-width="0.8"/>
+    <line x1="2" y1="7" x2="26" y2="7" stroke="#ffffff" stroke-opacity="0.18" stroke-width="0.8"/>
+    <line x1="2" y1="10.5" x2="26" y2="10.5" stroke="#ffffff" stroke-opacity="0.1" stroke-width="0.8"/>
+    <rect x="0.5" y="0.5" width="27" height="13" rx="1.8" fill="url(#hEndShadow)"/>
+    <rect x="0.5" y="0.5" width="27" height="13" rx="1.8" fill="none" stroke="#000000" stroke-width="0.8" stroke-opacity="0.9"/>
+  </g>
+
+    <!-- Horizontal Strand at (42, 28) -->
+  <g transform="translate(42, 28)">
+    <rect x="0" y="0" width="28" height="14" rx="2" fill="#020406"/>
+    <rect x="0.5" y="0.5" width="27" height="13" rx="1.8" fill="url(#hGrad)"/>
+    <line x1="2" y1="3.5" x2="26" y2="3.5" stroke="#ffffff" stroke-opacity="0.1" stroke-width="0.8"/>
+    <line x1="2" y1="7" x2="26" y2="7" stroke="#ffffff" stroke-opacity="0.18" stroke-width="0.8"/>
+    <line x1="2" y1="10.5" x2="26" y2="10.5" stroke="#ffffff" stroke-opacity="0.1" stroke-width="0.8"/>
+    <rect x="0.5" y="0.5" width="27" height="13" rx="1.8" fill="url(#hEndShadow)"/>
+    <rect x="0.5" y="0.5" width="27" height="13" rx="1.8" fill="none" stroke="#000000" stroke-width="0.8" stroke-opacity="0.9"/>
+  </g>
+
+    <!-- Horizontal Strand at (-14, 28) -->
+  <g transform="translate(-14, 28)">
+    <rect x="0" y="0" width="28" height="14" rx="2" fill="#020406"/>
+    <rect x="0.5" y="0.5" width="27" height="13" rx="1.8" fill="url(#hGrad)"/>
+    <line x1="2" y1="3.5" x2="26" y2="3.5" stroke="#ffffff" stroke-opacity="0.1" stroke-width="0.8"/>
+    <line x1="2" y1="7" x2="26" y2="7" stroke="#ffffff" stroke-opacity="0.18" stroke-width="0.8"/>
+    <line x1="2" y1="10.5" x2="26" y2="10.5" stroke="#ffffff" stroke-opacity="0.1" stroke-width="0.8"/>
+    <rect x="0.5" y="0.5" width="27" height="13" rx="1.8" fill="url(#hEndShadow)"/>
+    <rect x="0.5" y="0.5" width="27" height="13" rx="1.8" fill="none" stroke="#000000" stroke-width="0.8" stroke-opacity="0.9"/>
+  </g>
+
+    <!-- Horizontal Strand at (0, 42) -->
+  <g transform="translate(0, 42)">
+    <rect x="0" y="0" width="28" height="14" rx="2" fill="#020406"/>
+    <rect x="0.5" y="0.5" width="27" height="13" rx="1.8" fill="url(#hGrad)"/>
+    <line x1="2" y1="3.5" x2="26" y2="3.5" stroke="#ffffff" stroke-opacity="0.1" stroke-width="0.8"/>
+    <line x1="2" y1="7" x2="26" y2="7" stroke="#ffffff" stroke-opacity="0.18" stroke-width="0.8"/>
+    <line x1="2" y1="10.5" x2="26" y2="10.5" stroke="#ffffff" stroke-opacity="0.1" stroke-width="0.8"/>
+    <rect x="0.5" y="0.5" width="27" height="13" rx="1.8" fill="url(#hEndShadow)"/>
+    <rect x="0.5" y="0.5" width="27" height="13" rx="1.8" fill="none" stroke="#000000" stroke-width="0.8" stroke-opacity="0.9"/>
+  </g>
+
+</svg>

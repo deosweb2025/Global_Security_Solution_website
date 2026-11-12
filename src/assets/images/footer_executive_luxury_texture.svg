@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160">
+  <defs>
+    <!-- Metallic Gradient for Tactical Security Grid Lines -->
+    <linearGradient id="luxuryGridGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6ea0ac" stop-opacity="0.28"/>
+      <stop offset="35%" stop-color="#8bc0ce" stop-opacity="0.12"/>
+      <stop offset="70%" stop-color="#f59e0b" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#d97706" stop-opacity="0.15"/>
+    </linearGradient>
+
+    <!-- Faint Golden Flare Radial -->
+    <radialGradient id="nodeGoldGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.6"/>
+      <stop offset="40%" stop-color="#f59e0b" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Faint Cyan Flare Radial -->
+    <radialGradient id="nodeCyanGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6ea0ac" stop-opacity="0.55"/>
+      <stop offset="40%" stop-color="#6ea0ac" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#6ea0ac" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Fine Aerospace Carbon Pinstripes (45-degree angle, ultra subtle) -->
+  <g stroke="rgba(255, 255, 255, 0.025)" stroke-width="0.6">
+    <line x1="-40" y1="40" x2="40" y2="-40" />
+    <line x1="-20" y1="60" x2="60" y2="-20" />
+    <line x1="0" y1="80" x2="80" y2="0" />
+    <line x1="20" y1="100" x2="100" y2="20" />
+    <line x1="40" y1="120" x2="120" y2="40" />
+    <line x1="60" y1="140" x2="140" y2="60" />
+    <line x1="80" y1="160" x2="160" y2="80" />
+    <line x1="100" y1="180" x2="180" y2="100" />
+    <line x1="120" y1="200" x2="200" y2="120" />
+  </g>
+
+  <!-- Seamless Repeating Architectural Grid -->
+  <g fill="none" stroke="url(#luxuryGridGrad)" stroke-width="0.8">
+    <!-- Outer Bounding Square Frame -->
+    <rect x="0.5" y="0.5" width="159" height="159" stroke-opacity="0.5" />
+
+    <!-- Isometric Diamond Grid -->
+    <line x1="80" y1="0" x2="160" y2="80" />
+    <line x1="160" y1="80" x2="80" y2="160" />
+    <line x1="80" y1="160" x2="0" y2="80" />
+    <line x1="0" y1="80" x2="80" y2="0" />
+
+    <!-- Inner Central Security Shield Motif -->
+    <path d="M80,48 L106,58 L106,86 C106,101 95,112 80,118 C65,112 54,101 54,86 L54,58 Z" stroke="#f59e0b" stroke-opacity="0.32" stroke-width="0.85" />
+    <path d="M80,54 L98,62 L98,84 C98,96 89,105 80,110 C71,105 62,96 62,84 L62,62 Z" stroke="#8bc0ce" stroke-opacity="0.22" stroke-dasharray="3 3" stroke-width="0.75" />
+
+    <!-- Corner Shields (Seamlessly matching across repeats) -->
+    <!-- Top-Left Corner (0,0) -->
+    <path d="M0,26 L26,36 L26,50 C26,60 18,68 0,72" stroke="#f59e0b" stroke-opacity="0.18" stroke-width="0.75" />
+    <!-- Top-Right Corner (160,0) -->
+    <path d="M160,26 L134,36 L134,50 C134,60 142,68 160,72" stroke="#f59e0b" stroke-opacity="0.18" stroke-width="0.75" />
+    <!-- Bottom-Left Corner (0,160) -->
+    <path d="M0,134 L26,124 L26,110 C26,100 18,92 0,88" stroke="#f59e0b" stroke-opacity="0.18" stroke-width="0.75" />
+    <!-- Bottom-Right Corner (160,160) -->
+    <path d="M160,134 L134,124 L134,110 C134,100 142,92 160,88" stroke="#f59e0b" stroke-opacity="0.18" stroke-width="0.75" />
+  </g>
+
+  <!-- Tactical Reticle Crosshairs -->
+  <g stroke="rgba(255, 255, 255, 0.08)" stroke-width="0.6">
+    <!-- Center Reticle -->
+    <line x1="80" y1="74" x2="80" y2="86" />
+    <line x1="74" y1="80" x2="86" y2="80" />
+
+    <!-- Diamond Midpoint Reticles -->
+    <line x1="80" y1="-5" x2="80" y2="5" />
+    <line x1="75" y1="0" x2="85" y2="0" />
+
+    <line x1="160" y1="75" x2="160" y2="85" />
+    <line x1="155" y1="80" x2="165" y2="80" />
+
+    <line x1="80" y1="155" x2="80" y2="165" />
+    <line x1="75" y1="160" x2="85" y2="160" />
+
+    <line x1="0" y1="75" x2="0" y2="85" />
+    <line x1="-5" y1="80" x2="5" y2="80" />
+
+    <!-- Corner Reticles -->
+    <line x1="0" y1="-6" x2="0" y2="6" />
+    <line x1="-6" y1="0" x2="6" y2="0" />
+
+    <line x1="160" y1="-6" x2="160" y2="6" />
+    <line x1="154" y1="0" x2="166" y2="0" />
+
+    <line x1="0" y1="154" x2="0" y2="166" />
+    <line x1="-6" y1="160" x2="6" y2="160" />
+
+    <line x1="160" y1="154" x2="160" y2="166" />
+    <line x1="154" y1="160" x2="166" y2="160" />
+  </g>
+
+  <!-- Glowing Strategic Corner & Intersection Nodes -->
+  <!-- Center Gold Node -->
+  <circle cx="80" cy="80" r="3.5" fill="url(#nodeGoldGlow)" />
+  <circle cx="80" cy="80" r="1.2" fill="#f59e0b" opacity="0.9" />
+
+  <!-- Diamond Midpoint Cyan Nodes -->
+  <circle cx="80" cy="0" r="2.8" fill="url(#nodeCyanGlow)" />
+  <circle cx="80" cy="0" r="1" fill="#8bc0ce" opacity="0.8" />
+
+  <circle cx="160" cy="80" r="2.8" fill="url(#nodeCyanGlow)" />
+  <circle cx="160" cy="80" r="1" fill="#8bc0ce" opacity="0.8" />
+
+  <circle cx="80" cy="160" r="2.8" fill="url(#nodeCyanGlow)" />
+  <circle cx="80" cy="160" r="1" fill="#8bc0ce" opacity="0.8" />
+
+  <circle cx="0" cy="80" r="2.8" fill="url(#nodeCyanGlow)" />
+  <circle cx="0" cy="80" r="1" fill="#8bc0ce" opacity="0.8" />
+
+  <!-- 4 Corner Gold Micro-Dots -->
+  <circle cx="0" cy="0" r="2" fill="url(#nodeGoldGlow)" />
+  <circle cx="0" cy="0" r="0.8" fill="#f59e0b" opacity="0.75" />
+
+  <circle cx="160" cy="0" r="2" fill="url(#nodeGoldGlow)" />
+  <circle cx="160" cy="0" r="0.8" fill="#f59e0b" opacity="0.75" />
+
+  <circle cx="0" cy="160" r="2" fill="url(#nodeGoldGlow)" />
+  <circle cx="0" cy="160" r="0.8" fill="#f59e0b" opacity="0.75" />
+
+  <circle cx="160" cy="160" r="2" fill="url(#nodeGoldGlow)" />
+  <circle cx="160" cy="160" r="0.8" fill="#f59e0b" opacity="0.75" />
+</svg>
+

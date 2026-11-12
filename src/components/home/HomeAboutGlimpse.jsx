@@ -1,0 +1,205 @@
+import { Link } from "react-router-dom";
+import { motion } from "framer-motion";
+import { siteData } from "../../data/siteData";
+import Container from "../common/Container";
+import AutoCounter from "../common/AutoCounter";
+import {
+  ShieldCheck,
+  Flame,
+  Clock,
+  Users,
+  ArrowRight,
+  Phone,
+} from "lucide-react";
+import aboutMain from "../../assets/images/about_main.jpg";
+import aboutSecondary from "../../assets/images/about_secondary.jpg";
+
+export default function HomeAboutGlimpse() {
+  const highlights = [
+    {
+      icon: ShieldCheck,
+      title: "100% Police Verified & Screened",
+      desc: "Every guard, bouncer, and hospital attendant undergoes strict background and fitness clearance.",
+      badge: "Vetted Staff",
+    },
+    {
+      icon: Flame,
+      title: "Fire Safety & Evacuation Drills",
+      desc: "Hands-on certified drills covering fire extinguisher handling, wind analysis, and ward evacuation.",
+      badge: "Certified",
+    },
+    {
+      icon: Clock,
+      title: "24/7 Field Supervision Squads",
+      desc: "Day and night mobile inspection teams ensuring all deployed security posts remain vigilant.",
+      badge: "24/7 Patrol",
+    },
+    {
+      icon: Users,
+      title: "Integrated Facility & Manpower Force",
+      desc: "Seamless combination of manned security, VIP bouncers, housekeeping, and hospital ward boys.",
+      badge: "Full Force",
+    },
+  ];
+
+  return (
+    <section className="py-24 sm:py-32 relative bg-gradient-to-b from-[#1b252f] via-[#243340] to-[#1f2b36] border-y border-[#6ea0ac]/25 overflow-hidden">
+      {/* Luxury Ambient Glows */}
+      <div className="absolute top-1/4 -left-32 w-96 h-96 bg-[#6ea0ac]/15 rounded-full blur-[120px] pointer-events-none"></div>
+      <div className="absolute bottom-1/4 -right-32 w-96 h-96 bg-amber-500/10 rounded-full blur-[120px] pointer-events-none"></div>
+      <div className="absolute inset-0 security-pattern opacity-15 pointer-events-none"></div>
+
+      <Container className="relative z-10">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+          
+          {/* LEFT: Clean Luxury Dual-Card Visual Showcase (Zero Text Clutter, High-End Photography) */}
+          <motion.div
+            initial={{ opacity: 0, x: -30 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true, margin: "-60px" }}
+            transition={{ duration: 0.7, ease: "easeOut" }}
+            className="lg:col-span-6 relative pb-10 sm:pb-12 pr-4 sm:pr-8 max-w-lg lg:max-w-none mx-auto lg:mx-0 w-full"
+          >
+            {/* Primary Visual Showcase Card (Clean full-bleed photographic card) */}
+            <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden border border-[#6ea0ac]/45 shadow-[0_25px_60px_rgba(0,0,0,0.65)] bg-slate-950 aspect-[4/5] group">
+              <img
+                src={aboutMain}
+                alt="Global Security Solution elite uniformed security officers"
+                className="w-full h-full object-cover object-center img-enhanced group-hover:scale-105 transition-transform duration-700"
+              />
+              {/* Subtle ambient border shine */}
+              <div className="absolute inset-0 rounded-2xl sm:rounded-3xl ring-1 ring-inset ring-white/10 pointer-events-none"></div>
+            </div>
+
+            {/* Overlapping Secondary Card (Clean, Sleek, Zero Text Clutter - Visible on Mobile & Desktop) */}
+            <motion.div
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.6, delay: 0.2 }}
+              className="absolute -bottom-3 -right-2 sm:-bottom-4 sm:-right-4 lg:-right-6 z-20 w-[56%] sm:w-64 md:w-72 aspect-[4/3] rounded-xl sm:rounded-2xl overflow-hidden border-2 border-[#6ea0ac]/60 shadow-[0_20px_50px_rgba(0,0,0,0.85)] bg-slate-950 group"
+            >
+              <img
+                src={aboutSecondary}
+                alt="VIP Executive protection bouncers on duty"
+                className="w-full h-full object-cover object-center img-enhanced group-hover:scale-105 transition-transform duration-500"
+              />
+              {/* Subtle ambient border shine */}
+              <div className="absolute inset-0 rounded-xl sm:rounded-2xl ring-1 ring-inset ring-white/10 pointer-events-none"></div>
+            </motion.div>
+          </motion.div>
+
+          {/* RIGHT: Luxury Editorial Content & Capability Cards */}
+          <motion.div
+            initial={{ opacity: 0, x: 30 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true, margin: "-60px" }}
+            transition={{ duration: 0.7, ease: "easeOut" }}
+            className="lg:col-span-6 flex flex-col items-start pt-6 lg:pt-0"
+          >
+            {/* Elegant Micro-Badge */}
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-900/80 border border-[#6ea0ac]/35 text-xs font-semibold text-[#8bc0ce] mb-4 backdrop-blur-md shadow-sm">
+              <span className="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
+              <span className="uppercase tracking-widest text-[11px]">About Our Agency</span>
+            </div>
+
+            {/* Headline - Modern Luxury Outfit Font */}
+            <h2
+              className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight leading-[1.15] mb-5"
+              style={{ fontFamily: "'Outfit', sans-serif" }}
+            >
+              <span className="luxury-title-gradient">Discipline, Vigilance</span> <br />
+              <span className="luxury-gold-shimmer">
+                &amp; Proven Reliability
+              </span>
+            </h2>
+
+            {/* Editorial Lead Paragraph */}
+            <p className="text-sm sm:text-base text-slate-200 leading-relaxed font-light mb-8 max-w-xl">
+              At <strong className="font-semibold text-white">Global Security Solution</strong>, security is never a passive presence. It is proactive vigilance, polished grooming, and authoritative protection trusted across Kolkata’s premier commercial complexes, hospital healthcare centers, and high-profile landmarks.
+            </p>
+
+            {/* 4 Premium Capability Cards in 2x2 Bento Grid */}
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 sm:gap-4 w-full mb-8">
+              {highlights.map((item, idx) => {
+                const IconComponent = item.icon;
+                return (
+                  <motion.div
+                    key={idx}
+                    initial={{ opacity: 0, y: 15 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ duration: 0.4, delay: idx * 0.1 }}
+                    className="p-4 rounded-2xl bg-slate-900/70 border border-[#6ea0ac]/25 hover:border-amber-500/50 hover:bg-[#253645]/80 transition-all duration-300 group shadow-md"
+                  >
+                    <div className="flex items-center justify-between mb-2.5">
+                      <div className="p-2 rounded-xl bg-[#283b4c] text-amber-400 group-hover:bg-amber-500 group-hover:text-slate-950 transition-colors shadow-sm">
+                        <IconComponent className="w-4 h-4" />
+                      </div>
+                      <span className="text-[10px] font-bold uppercase tracking-wider text-[#8bc0ce] bg-slate-950/80 px-2 py-0.5 rounded-md border border-slate-700/60">
+                        {item.badge}
+                      </span>
+                    </div>
+                    <h4 className="text-sm font-bold text-white mb-1 group-hover:text-amber-300 transition-colors">
+                      {item.title}
+                    </h4>
+                    <p className="text-xs text-slate-300 leading-relaxed">
+                      {item.desc}
+                    </p>
+                  </motion.div>
+                );
+              })}
+            </div>
+
+            {/* Quick Statistics Strip with Auto Count Animation */}
+            <div className="grid grid-cols-4 gap-2 sm:gap-4 w-full p-4 rounded-2xl bg-slate-950/70 border border-slate-700/70 mb-8 backdrop-blur-md">
+              <div className="text-center border-r border-slate-800">
+                <div className="text-lg sm:text-xl font-black text-amber-400 font-mono">
+                  <AutoCounter value="24/7" duration={2} />
+                </div>
+                <div className="text-[10px] sm:text-[11px] text-slate-300">Deployment</div>
+              </div>
+              <div className="text-center border-r border-slate-800">
+                <div className="text-lg sm:text-xl font-black text-white font-mono">
+                  <AutoCounter value="100%" duration={2} />
+                </div>
+                <div className="text-[10px] sm:text-[11px] text-slate-300">Vetted</div>
+              </div>
+              <div className="text-center border-r border-slate-800">
+                <div className="text-lg sm:text-xl font-black text-amber-400 font-mono">
+                  <AutoCounter value="15+" duration={2} />
+                </div>
+                <div className="text-[10px] sm:text-[11px] text-slate-300">Roles</div>
+              </div>
+              <div className="text-center">
+                <div className="text-lg sm:text-xl font-black text-white font-mono">
+                  <AutoCounter value="100s" duration={2} />
+                </div>
+                <div className="text-[10px] sm:text-[11px] text-slate-300">Bengal-Wide</div>
+              </div>
+            </div>
+
+            {/* Luxury Action CTAs */}
+            <div className="flex flex-wrap items-center gap-4">
+              <Link
+                to="/about"
+                className="inline-flex items-center gap-2.5 px-6 sm:px-7 py-3.5 rounded-xl text-xs sm:text-sm font-bold uppercase tracking-wider bg-gradient-to-r from-amber-500 via-amber-600 to-amber-700 text-slate-950 hover:from-amber-400 hover:to-amber-500 shadow-[0_4px_25px_rgba(245,158,11,0.25)] transition-all active:scale-95 border border-amber-300/60 group"
+              >
+                <span>Explore Our Story & Standards</span>
+                <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+              </Link>
+
+              <a
+                href={`tel:${siteData.contact.primaryPhone}`}
+                className="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl text-xs sm:text-sm font-semibold text-slate-200 bg-slate-900/80 hover:bg-[#2b3e4f] border border-[#6ea0ac]/40 hover:text-white transition-all backdrop-blur-md"
+              >
+                <Phone className="w-4 h-4 text-amber-400" />
+                <span>Call: {siteData.contact.displayPhones[0]}</span>
+              </a>
+            </div>
+          </motion.div>
+        </div>
+      </Container>
+    </section>
+  );
+}
