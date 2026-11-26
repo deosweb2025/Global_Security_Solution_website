@@ -184,12 +184,12 @@ export const siteData = {
     {
       id: "service-boy-kst",
       title: "Service Boys & KST Personnel",
-      shortDesc: "Kitchen Stewarding, pantry boys, hospitality service staff, and banquet event assistance.",
-      fullDesc: "Support your food & beverage, hospitality, and corporate operations with polite, energetic service boys and Kitchen Stewarding Team (KST) personnel trained in catering hygiene, pantry management, and fast guest assistance.",
+      shortDesc: "Kitchen Stewarding, pantry boys, hotel & restaurant service staff, and banquet event assistance.",
+      fullDesc: "Support your food & beverage, hotel & banquet, and corporate operations with polite, energetic service boys and Kitchen Stewarding Team (KST) personnel trained in catering hygiene, pantry management, and fast guest assistance.",
       icon: "Coffee",
       features: ["Corporate Office Pantry Staff", "Restaurant & Banquet Stewards", "Fast Table & Cutlery Turnaround", "Professional Grooming Standards"],
       image: pic12,
-      category: "Hospitality"
+      category: "Hotels & Events"
     },
     {
       id: "factory-godown-security",
@@ -217,7 +217,7 @@ export const siteData = {
     {
       id: 1,
       title: "VIP Executive Protection at Taj Bengal",
-      category: "Hospitality",
+      category: "Hotels & VIP",
       image: aboutSecondary,
       description: "Elite executive bouncers and close protection officers stationed with client VIP transport outside Taj Bengal Kolkata.",
       alt: "VIP executive protection at Taj Bengal Kolkata"
@@ -265,7 +265,7 @@ export const siteData = {
     {
       id: 7,
       title: "Stationed at Taj Bengal Kolkata",
-      category: "Hospitality",
+      category: "Hotels & VIP",
       image: pic3,
       description: "Executive bouncer and security specialist on duty outside the prestigious Taj Bengal Kolkata landmark.",
       alt: "GSS bouncer at Taj Bengal Kolkata"
@@ -323,7 +323,7 @@ export const siteData = {
       title: "Certified Hospital Attendants & Ward Staff",
       category: "Healthcare",
       image: pic12,
-      description: "Clinical patient care attendants in hygienic uniforms with official GSS identification cards and lanyards.",
+      description: "Hospital & medical patient care attendants in hygienic uniforms with official GSS identification cards and lanyards.",
       alt: "Hospital ward attendants"
     },
     {
@@ -427,9 +427,9 @@ export const siteData = {
       role: "General Manager",
       organization: "The Grand Heritage Banquets & Suites",
       location: "EM Bypass, Kolkata",
-      industry: "Luxury Hospitality",
+      industry: "Luxury Hotels & Banquets",
       initials: "VS",
-      content: "GSS provides world-class executive protection bouncers and immaculate hospitality attendants for our high-profile summits and celebrity receptions. Truly unmatched professionalism and commanding presence.",
+      content: "GSS provides world-class executive protection bouncers and immaculate hotel & banquet attendants for our high-profile summits and celebrity receptions. Truly unmatched professionalism and commanding presence.",
       rating: 5,
       badge: "Verified Partner"
     }

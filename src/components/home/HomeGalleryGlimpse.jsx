@@ -35,7 +35,7 @@ export default function HomeGalleryGlimpse() {
               <span className="luxury-gold-shimmer">Gallery</span>
             </>
           }
-          subtitle="Explore authentic photographs of our personnel in active service across Kolkata landmarks, clinical facilities, and VIP events. Click any photo to inspect in full screen."
+          subtitle="Explore authentic photographs of our personnel in active service across Kolkata landmarks, hospitals & medical centers, and VIP events. Click any photo to inspect in full screen."
         />
 
         {/* Gallery Grid - Full Bleed Luxury Photographic Cards with Zero Letterboxing */}

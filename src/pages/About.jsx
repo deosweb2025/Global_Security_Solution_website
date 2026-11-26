@@ -147,14 +147,14 @@ export default function About() {
                   className="text-base sm:text-lg text-slate-100 italic leading-relaxed"
                   style={{ fontFamily: "'Outfit', sans-serif" }}
                 >
-                  <strong className="text-amber-400 not-italic font-bold">"Always Feel Safe and Secure"</strong> — our permanent operating mandate across Kolkata landmarks, clinical healthcare institutions, and corporate campuses.
+                  <strong className="text-amber-400 not-italic font-bold">"Always Feel Safe and Secure"</strong> — our permanent operating mandate across Kolkata landmarks, hospitals &amp; healthcare centers, and corporate campuses.
                 </p>
               </div>
 
               {/* Body Text */}
               <div className="space-y-4 text-sm sm:text-base text-slate-200 leading-relaxed font-light mb-8 max-w-2xl">
                 <p>
-                  Founded in <strong className="font-semibold text-white">Kestopur, Kolkata</strong>, Global Security Solution (GSS) has earned an impeccable reputation for safeguarding high-value commercial, hospitality, industrial, and clinical institutions. Whether protecting premier luxury hotels like the Taj Bengal Kolkata or managing high-stress emergency hospital wards, we deploy only physically capable, police-verified personnel.
+                  Founded in <strong className="font-semibold text-white">Kestopur, Kolkata</strong>, Global Security Solution (GSS) has earned an impeccable reputation for safeguarding high-value commercial offices, luxury hotels &amp; resorts, industrial plants, and hospitals &amp; medical centers. Whether protecting premier luxury hotels like the Taj Bengal Kolkata or managing high-stress emergency hospital wards, we deploy only physically capable, police-verified personnel.
                 </p>
                 <p>
                   Unlike conventional manpower agencies, GSS conducts certified practical drills covering fire safety extinguisher handling, emergency evacuation, perimeter logging, and tactical de-escalation before any officer steps on-site.

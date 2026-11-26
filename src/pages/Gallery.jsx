@@ -36,7 +36,7 @@ export default function Gallery() {
     {
       id: "Executive",
       label: "VIP & Executive",
-      filter: (img) => ["Executive", "Hospitality", "Events"].includes(img.category),
+      filter: (img) => ["Executive", "Hotels & VIP", "Events"].includes(img.category),
     },
     {
       id: "Healthcare",
