@@ -2,18 +2,18 @@ import { Link } from "react-router-dom";
 import { siteData } from "../../data/siteData";
 import Container from "../common/Container";
 import footerExecutiveTexture from "../../assets/images/footer_executive_luxury_texture.svg";
-import { Shield, Phone, Mail, MapPin, Clock, ArrowRight, Sparkles } from "lucide-react";
+import { Phone, Mail, MapPin, Clock, ArrowRight, Sparkles } from "lucide-react";
 
 export default function Footer() {
   return (
-    <footer className="relative bg-[#0d141d] text-slate-300 border-t border-[#6ea0ac]/35 overflow-hidden">
+    <footer className="relative bg-[#0b0d11] text-slate-300 border-t border-[#dc2626]/35 overflow-hidden">
       {/* ============================================================== */}
       {/* BESPOKE FOOTER BACKGROUND & TEXTURE (EXECUTIVE DEFENSE LATTICE) */}
       {/* 160px Seamless Isometric Vault & Shield Motif + Ambient Glows  */}
       {/* ============================================================== */}
       <div className="absolute inset-0 pointer-events-none overflow-hidden z-0">
         {/* Deep Obsidian Canvas Gradient */}
-        <div className="absolute inset-0 bg-gradient-to-b from-[#111922] via-[#16222e] to-[#0c1219]" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#0e1015] via-[#12141a] to-[#0a0c10]" />
 
         {/* Executive Luxury Security Lattice Texture (Expansive 160px repeating tile) */}
         <div
@@ -45,8 +45,8 @@ export default function Footer() {
 
         {/* Dual Cinematic Ambient Glow Flares */}
         <div className="absolute -top-24 left-1/4 w-[600px] h-[350px] bg-amber-500/14 rounded-full blur-[140px]" />
-        <div className="absolute bottom-10 right-1/4 w-[600px] h-[350px] bg-[#6ea0ac]/18 rounded-full blur-[150px]" />
-        <div className="absolute top-0 inset-x-0 h-[1.5px] bg-gradient-to-r from-transparent via-[#6ea0ac]/50 via-amber-400/60 to-transparent" />
+        <div className="absolute bottom-10 right-1/4 w-[600px] h-[350px] bg-[#dc2626]/18 rounded-full blur-[150px]" />
+        <div className="absolute top-0 inset-x-0 h-[1.5px] bg-gradient-to-r from-transparent via-[#dc2626]/50 via-amber-400/60 to-transparent" />
       </div>
 
       {/* Main Footer Content */}
@@ -56,9 +56,13 @@ export default function Footer() {
             {/* Column 1: Company Profile */}
             <div className="flex flex-col">
               <div className="flex items-center gap-3 mb-5">
-                <div className="w-11 h-11 rounded-xl bg-gradient-to-br from-[#8bc0ce] to-amber-500 p-0.5 shadow-[0_0_20px_rgba(245,158,11,0.25)]">
-                  <div className="w-full h-full bg-[#1b252f] rounded-[10px] flex items-center justify-center">
-                    <Shield className="w-5 h-5 text-amber-400" />
+                <div className="h-11 w-22 rounded-xl bg-gradient-to-br from-[#f87171] via-amber-500 to-red-600 p-[1.5px] shadow-[0_0_20px_rgba(245,158,11,0.25)] shrink-0">
+                  <div className="w-full h-full bg-[#141414] rounded-[10px] overflow-hidden flex items-center justify-center p-0.5">
+                    <img
+                      src="/logo.jpeg"
+                      alt="Global Security Solution Official Logo"
+                      className="w-full h-full object-contain"
+                    />
                   </div>
                 </div>
                 <div>
@@ -79,7 +83,7 @@ export default function Footer() {
                 {siteData.company.description}
               </p>
 
-              <div className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-[#202e3b]/85 border border-amber-400/40 text-amber-300 text-xs font-semibold backdrop-blur-md shadow-md">
+              <div className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-[#181b22]/85 border border-amber-400/40 text-amber-300 text-xs font-semibold backdrop-blur-md shadow-md">
                 <Clock className="w-3.5 h-3.5 text-amber-400" />
                 <span>24/7 Operations &amp; Dispatch Active</span>
               </div>
@@ -98,7 +102,7 @@ export default function Footer() {
                       to={item.path}
                       className="text-slate-300 hover:text-amber-400 transition-colors flex items-center gap-2 group"
                     >
-                      <ArrowRight className="w-3 h-3 text-[#6ea0ac] group-hover:text-amber-400 transition-colors" />
+                      <ArrowRight className="w-3 h-3 text-[#dc2626] group-hover:text-amber-400 transition-colors" />
                       <span>{item.name}</span>
                     </Link>
                   </li>
@@ -171,7 +175,7 @@ export default function Footer() {
                   </div>
                 </li>
                 <li className="flex items-center gap-3">
-                  <Mail className="w-4 h-4 text-[#8bc0ce] shrink-0" />
+                  <Mail className="w-4 h-4 text-[#f87171] shrink-0" />
                   <a
                     href={`mailto:${siteData.contact.email}`}
                     className="text-slate-200 hover:text-amber-400 transition-colors break-all"
@@ -186,7 +190,7 @@ export default function Footer() {
       </div>
 
       {/* Centered Attribution Bar (no "All rights reserved", exactly centered) */}
-      <div className="relative z-10 border-t border-slate-700/60 bg-[#0c1218]/85 backdrop-blur-md py-6 px-4">
+      <div className="relative z-10 border-t border-slate-700/60 bg-[#0a0c10]/85 backdrop-blur-md py-6 px-4">
         <div className="text-center text-xs sm:text-sm text-slate-300">
           <span>Designed &amp; Developed by</span>
           <a

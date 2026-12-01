@@ -79,10 +79,10 @@ export default function Gallery() {
       />
 
       {/* Main Gallery Section - Ultra-Luxury Redesign */}
-      <section className="py-24 sm:py-32 relative bg-gradient-to-b from-[#18232e] via-[#202e3b] to-[#17222c] border-b border-[#6ea0ac]/25 overflow-hidden">
+      <section className="py-24 sm:py-32 relative bg-gradient-to-b from-[#14171d] via-[#181b22] to-[#12151b] border-b border-[#dc2626]/25 overflow-hidden">
         {/* Ambient atmospheric luxury glows & tactical grid */}
-        <div className="absolute top-0 inset-x-0 h-[1.5px] bg-gradient-to-r from-transparent via-[#6ea0ac]/45 via-amber-400/55 to-transparent pointer-events-none"></div>
-        <div className="absolute top-1/4 -left-40 w-[600px] h-[600px] bg-[#6ea0ac]/12 rounded-full blur-[160px] pointer-events-none -z-10"></div>
+        <div className="absolute top-0 inset-x-0 h-[1.5px] bg-gradient-to-r from-transparent via-[#dc2626]/45 via-amber-400/55 to-transparent pointer-events-none"></div>
+        <div className="absolute top-1/4 -left-40 w-[600px] h-[600px] bg-[#dc2626]/12 rounded-full blur-[160px] pointer-events-none -z-10"></div>
         <div className="absolute bottom-1/4 -right-40 w-[600px] h-[600px] bg-amber-500/10 rounded-full blur-[160px] pointer-events-none -z-10"></div>
         <div className="absolute inset-0 security-pattern opacity-15 pointer-events-none"></div>
 
@@ -100,15 +100,15 @@ export default function Gallery() {
 
           {/* Luxury Executive Trust Chips */}
           <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-6 text-xs text-slate-300 font-medium mb-10 -mt-4 sm:-mt-6">
-            <span className="flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-900/80 border border-[#6ea0ac]/30 backdrop-blur-md">
+            <span className="flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-900/80 border border-[#dc2626]/30 backdrop-blur-md">
               <CheckCircle2 className="w-3.5 h-3.5 text-amber-400" />
               {siteData.gallery.length} Authentic Field Records
             </span>
-            <span className="flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-900/80 border border-[#6ea0ac]/30 backdrop-blur-md">
-              <Eye className="w-3.5 h-3.5 text-[#8bc0ce]" />
+            <span className="flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-900/80 border border-[#dc2626]/30 backdrop-blur-md">
+              <Eye className="w-3.5 h-3.5 text-[#f87171]" />
               HD Box Viewer Enabled
             </span>
-            <span className="flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-900/80 border border-[#6ea0ac]/30 backdrop-blur-md">
+            <span className="flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-900/80 border border-[#dc2626]/30 backdrop-blur-md">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
               100% Real On-Ground Deployments
             </span>
@@ -127,7 +127,7 @@ export default function Gallery() {
                   className={`px-4 sm:px-5 py-2.5 rounded-xl sm:rounded-2xl text-xs sm:text-[13px] font-bold tracking-wide transition-all duration-300 cursor-pointer flex items-center gap-2 active:scale-95 ${
                     isActive
                       ? "bg-gradient-to-r from-amber-500 via-amber-400 to-amber-500 text-slate-950 font-black shadow-[0_0_20px_rgba(245,158,11,0.35)] border border-amber-300 scale-105"
-                      : "bg-[#121b24]/85 text-slate-300 hover:text-white hover:bg-slate-800/90 border border-[#6ea0ac]/25 hover:border-amber-400/50 backdrop-blur-md shadow-md"
+                      : "bg-[#121b24]/85 text-slate-300 hover:text-white hover:bg-slate-800/90 border border-[#dc2626]/25 hover:border-amber-400/50 backdrop-blur-md shadow-md"
                   }`}
                 >
                   <span>{tab.label}</span>
@@ -154,7 +154,7 @@ export default function Gallery() {
                 className="service-card-animated-border rounded-2xl sm:rounded-3xl p-[1.5px] transition-all duration-500 hover:-translate-y-2 group shadow-2xl cursor-pointer flex flex-col"
                 style={{ animationDelay: `${-index * 0.5}s` }}
               >
-                <div className="w-full h-full bg-gradient-to-b from-[#18232e] via-[#141d26] to-[#0f161e] rounded-[calc(1rem-1px)] sm:rounded-[calc(1.5rem-1.5px)] overflow-hidden flex flex-col relative">
+                <div className="w-full h-full bg-gradient-to-b from-[#14171d] via-[#111318] to-[#0c0e13] rounded-[calc(1rem-1px)] sm:rounded-[calc(1.5rem-1.5px)] overflow-hidden flex flex-col relative">
                   {/* Image Viewport Container with Ambient Backdrop */}
                   <div className="relative h-72 sm:h-80 md:h-84 overflow-hidden bg-slate-950 flex items-center justify-center">
                     {/* Ambient blurred backdrop matching each photo */}
@@ -171,7 +171,7 @@ export default function Gallery() {
                       className="relative z-10 w-full h-full object-contain p-2.5 sm:p-3 img-enhanced group-hover:scale-105 transition-transform duration-500"
                     />
                     {/* Bottom gradient fade into card body */}
-                    <div className="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-[#141d26] via-[#141d26]/60 to-transparent pointer-events-none z-10"></div>
+                    <div className="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-[#111318] via-[#111318]/60 to-transparent pointer-events-none z-10"></div>
 
                     {/* Top-Left Category Badge */}
                     <div className="absolute top-3.5 left-3.5 z-20">
@@ -214,7 +214,7 @@ export default function Gallery() {
 
                     {/* Action Row */}
                     <div className="pt-3.5 border-t border-slate-800/80 flex items-center justify-between text-xs">
-                      <span className="flex items-center gap-1.5 text-[#8bc0ce] font-semibold text-xs">
+                      <span className="flex items-center gap-1.5 text-[#f87171] font-semibold text-xs">
                         <ShieldCheck className="w-3.5 h-3.5 text-amber-400" />
                         Ground Verified
                       </span>
@@ -255,10 +255,10 @@ export default function Gallery() {
       />
 
       {/* Booking Prompt Section */}
-      <section className="py-20 bg-[#16212b] border-t border-slate-700/60 relative overflow-hidden">
+      <section className="py-20 bg-[#12141a] border-t border-slate-700/60 relative overflow-hidden">
         <div className="absolute inset-0 security-pattern opacity-10 pointer-events-none"></div>
         <Container className="text-center relative z-10">
-          <div className="max-w-3xl mx-auto p-8 sm:p-10 rounded-3xl glass-card border border-[#6ea0ac]/35 bg-slate-900/90 shadow-2xl">
+          <div className="max-w-3xl mx-auto p-8 sm:p-10 rounded-3xl glass-card border border-[#dc2626]/35 bg-slate-900/90 shadow-2xl">
             <h3
               className="text-2xl sm:text-3xl font-black mb-3.5"
               style={{ fontFamily: "'Outfit', sans-serif" }}

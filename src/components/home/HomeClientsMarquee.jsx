@@ -10,17 +10,17 @@ export default function HomeClientsMarquee() {
   const sectorHighlights = [
     { icon: HeartPulse, label: "Hospitals & Clinics", accent: "text-emerald-400" },
     { icon: Utensils, label: "Hotels & Fine Dining", accent: "text-amber-400" },
-    { icon: Factory, label: "Industrial & Food Parks", accent: "text-[#8bc0ce]" },
+    { icon: Factory, label: "Industrial & Food Parks", accent: "text-[#f87171]" },
     { icon: Building2, label: "Corporate & Education", accent: "text-amber-300" },
   ];
 
   return (
-    <section className="py-20 sm:py-26 relative bg-gradient-to-b from-[#111922] via-[#15202b] to-[#1a2530] border-b border-[#6ea0ac]/25 overflow-hidden">
+    <section className="py-20 sm:py-26 relative bg-gradient-to-b from-[#0e1015] via-[#11141a] to-[#1a2530] border-b border-[#dc2626]/25 overflow-hidden">
       {/* Luxury Ambient Gold & Titanium Cyan Lighting + Subtle Tactical Grid */}
-      <div className="absolute top-0 inset-x-0 h-[1.5px] bg-gradient-to-r from-transparent via-[#6ea0ac]/50 via-amber-400/65 to-transparent pointer-events-none" />
-      <div className="absolute -top-20 left-1/2 -translate-x-1/2 w-[780px] h-[340px] bg-gradient-to-b from-amber-500/12 via-[#6ea0ac]/10 to-transparent blur-[130px] pointer-events-none" />
+      <div className="absolute top-0 inset-x-0 h-[1.5px] bg-gradient-to-r from-transparent via-[#dc2626]/50 via-amber-400/65 to-transparent pointer-events-none" />
+      <div className="absolute -top-20 left-1/2 -translate-x-1/2 w-[780px] h-[340px] bg-gradient-to-b from-amber-500/12 via-[#dc2626]/10 to-transparent blur-[130px] pointer-events-none" />
       <div className="absolute top-1/2 left-1/5 -translate-y-1/2 w-[480px] h-[300px] bg-amber-500/8 rounded-full blur-[140px] pointer-events-none" />
-      <div className="absolute top-1/2 right-1/5 -translate-y-1/2 w-[480px] h-[300px] bg-[#6ea0ac]/12 rounded-full blur-[140px] pointer-events-none" />
+      <div className="absolute top-1/2 right-1/5 -translate-y-1/2 w-[480px] h-[300px] bg-[#dc2626]/12 rounded-full blur-[140px] pointer-events-none" />
       <div className="absolute inset-0 security-pattern opacity-12 pointer-events-none" />
 
       <Container className="relative z-10">
@@ -43,7 +43,7 @@ export default function HomeClientsMarquee() {
             return (
               <div
                 key={idx}
-                className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#1b2733]/90 border border-[#6ea0ac]/30 shadow-md backdrop-blur-md text-slate-200 font-medium"
+                className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#15181f]/90 border border-[#dc2626]/30 shadow-md backdrop-blur-md text-slate-200 font-medium"
               >
                 <Icon className={`w-3.5 h-3.5 ${item.accent}`} />
                 <span>{item.label}</span>
@@ -56,8 +56,8 @@ export default function HomeClientsMarquee() {
       {/* Edge-to-Edge Continuous Luxury Marquee */}
       <div className="relative z-10 w-full overflow-hidden py-4 select-none">
         {/* Seamless Left & Right Edge Fade Masks */}
-        <div className="pointer-events-none absolute inset-y-0 left-0 w-16 sm:w-32 md:w-48 bg-gradient-to-r from-[#141e28] via-[#141e28]/85 to-transparent z-20" />
-        <div className="pointer-events-none absolute inset-y-0 right-0 w-16 sm:w-32 md:w-48 bg-gradient-to-l from-[#141e28] via-[#141e28]/85 to-transparent z-20" />
+        <div className="pointer-events-none absolute inset-y-0 left-0 w-16 sm:w-32 md:w-48 bg-gradient-to-r from-[#111318] via-[#111318]/85 to-transparent z-20" />
+        <div className="pointer-events-none absolute inset-y-0 right-0 w-16 sm:w-32 md:w-48 bg-gradient-to-l from-[#111318] via-[#111318]/85 to-transparent z-20" />
 
         <div className="luxury-marquee-track gap-6 sm:gap-7 px-4">
           {marqueeClients.map((client, idx) => (
@@ -66,7 +66,7 @@ export default function HomeClientsMarquee() {
               className="service-card-animated-border w-[240px] sm:w-[270px] shrink-0 rounded-3xl p-[1.5px] transition-all duration-500 hover:-translate-y-2 group cursor-pointer"
               style={{ animationDelay: `${-(idx % siteData.clients.length) * 0.45}s` }}
             >
-              <div className="w-full h-full rounded-[calc(1.5rem-1.5px)] p-4 bg-gradient-to-b from-[#1b2734] via-[#141e28] to-[#0d141c] flex flex-col justify-between relative overflow-hidden">
+              <div className="w-full h-full rounded-[calc(1.5rem-1.5px)] p-4 bg-gradient-to-b from-[#15181f] via-[#111318] to-[#0d141c] flex flex-col justify-between relative overflow-hidden">
                 {/* Subtle Top Corner Ambient Glow */}
                 <div className="absolute -top-10 -right-10 w-28 h-28 bg-amber-400/10 rounded-full blur-2xl pointer-events-none group-hover:bg-amber-400/20 transition-all" />
 
@@ -76,7 +76,7 @@ export default function HomeClientsMarquee() {
                     <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
                     <span>Protected Site</span>
                   </span>
-                  <span className="px-2.5 py-0.5 rounded-full text-[9px] font-bold uppercase tracking-wider bg-[#1d2b38] text-[#8bc0ce] border border-[#6ea0ac]/30 group-hover:border-amber-400/45 group-hover:text-amber-200 transition-colors">
+                  <span className="px-2.5 py-0.5 rounded-full text-[9px] font-bold uppercase tracking-wider bg-[#1d2b38] text-[#f87171] border border-[#dc2626]/30 group-hover:border-amber-400/45 group-hover:text-amber-200 transition-colors">
                     {client.sector}
                   </span>
                 </div>
@@ -85,7 +85,7 @@ export default function HomeClientsMarquee() {
                 <div
                   className={`w-full h-32 sm:h-36 rounded-2xl overflow-hidden flex items-center justify-center relative shadow-inner border ${
                     client.darkBg
-                      ? "bg-[#0e1318] border-[#6ea0ac]/25"
+                      ? "bg-[#0e1318] border-[#dc2626]/25"
                       : "bg-gradient-to-br from-[#ffffff] via-[#f8fafc] to-[#eef3f7] border-white/60 ring-1 ring-inset ring-slate-900/10"
                   } ${client.fullBleed ? "p-0" : "p-3.5"}`}
                 >

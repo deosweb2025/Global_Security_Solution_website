@@ -71,17 +71,17 @@ export default function Contact() {
       />
 
       {/* Contact Form & Direct Channels Section - Ultra-Luxury Redesign */}
-      <section className="py-20 sm:py-28 relative bg-gradient-to-b from-[#18232e] via-[#1f2d3a] to-[#151f28] border-b border-[#6ea0ac]/25 overflow-hidden">
+      <section className="py-20 sm:py-28 relative bg-gradient-to-b from-[#14171d] via-[#1f2d3a] to-[#151f28] border-b border-[#dc2626]/25 overflow-hidden">
         {/* Ambient atmospheric luxury glows & tactical grid */}
-        <div className="absolute top-0 inset-x-0 h-[1.5px] bg-gradient-to-r from-transparent via-[#6ea0ac]/45 via-amber-400/55 to-transparent pointer-events-none"></div>
-        <div className="absolute top-12 -left-40 w-[600px] h-[600px] bg-[#6ea0ac]/12 rounded-full blur-[160px] pointer-events-none -z-10"></div>
+        <div className="absolute top-0 inset-x-0 h-[1.5px] bg-gradient-to-r from-transparent via-[#dc2626]/45 via-amber-400/55 to-transparent pointer-events-none"></div>
+        <div className="absolute top-12 -left-40 w-[600px] h-[600px] bg-[#dc2626]/12 rounded-full blur-[160px] pointer-events-none -z-10"></div>
         <div className="absolute bottom-16 -right-40 w-[600px] h-[600px] bg-amber-500/10 rounded-full blur-[160px] pointer-events-none -z-10"></div>
         <div className="absolute inset-0 security-pattern opacity-15 pointer-events-none"></div>
 
         <Container className="relative z-10">
           {/* Executive Trust Badging Row */}
           <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-6 text-xs text-slate-300 font-medium mb-12 sm:mb-16 -mt-2">
-            <span className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-slate-900/80 border border-[#6ea0ac]/35 backdrop-blur-md shadow-md">
+            <span className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-slate-900/80 border border-[#dc2626]/35 backdrop-blur-md shadow-md">
               <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
               24/7 Active Field Dispatch
             </span>
@@ -89,8 +89,8 @@ export default function Contact() {
               <Sparkles className="w-3.5 h-3.5 text-amber-400" />
               15-Minute WhatsApp Estimate
             </span>
-            <span className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-slate-900/80 border border-[#6ea0ac]/35 backdrop-blur-md shadow-md">
-              <ShieldCheck className="w-3.5 h-3.5 text-[#8bc0ce]" />
+            <span className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-slate-900/80 border border-[#dc2626]/35 backdrop-blur-md shadow-md">
+              <ShieldCheck className="w-3.5 h-3.5 text-[#f87171]" />
               Government Compliant &amp; Police Verified
             </span>
           </div>
@@ -98,9 +98,9 @@ export default function Contact() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start mb-24">
             {/* Left Contact Information - Executive Command Terminal */}
             <div className="lg:col-span-5 space-y-6">
-              <div className="p-7 sm:p-9 rounded-3xl bg-gradient-to-b from-[#18232e]/95 via-[#131c25]/90 to-[#0e161f]/95 border border-[#6ea0ac]/35 shadow-2xl backdrop-blur-2xl relative overflow-hidden">
+              <div className="p-7 sm:p-9 rounded-3xl bg-gradient-to-b from-[#14171d]/95 via-[#101217]/90 to-[#0e161f]/95 border border-[#dc2626]/35 shadow-2xl backdrop-blur-2xl relative overflow-hidden">
                 {/* Subtle top inner glow */}
-                <div className="absolute -top-16 left-1/2 -translate-x-1/2 w-48 h-24 bg-[#6ea0ac]/20 rounded-full blur-2xl pointer-events-none"></div>
+                <div className="absolute -top-16 left-1/2 -translate-x-1/2 w-48 h-24 bg-[#dc2626]/20 rounded-full blur-2xl pointer-events-none"></div>
 
                 <div className="relative z-10">
                   <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-[11px] font-bold tracking-wider uppercase bg-amber-500/15 text-amber-400 border border-amber-400/30 mb-4">
@@ -181,9 +181,9 @@ export default function Contact() {
                     </div>
 
                     {/* Official Email */}
-                    <div className="p-4 rounded-2xl bg-gradient-to-r from-slate-900/90 to-slate-950/90 border border-slate-700/70 hover:border-[#6ea0ac]/40 transition-all duration-300 group shadow-md flex items-start gap-4">
-                      <div className="w-11 h-11 rounded-xl bg-gradient-to-br from-[#6ea0ac]/20 to-[#6ea0ac]/10 border border-[#6ea0ac]/40 flex items-center justify-center shrink-0 shadow-[0_0_15px_rgba(110,160,172,0.15)] group-hover:scale-105 transition-transform">
-                        <Mail className="w-5 h-5 text-[#8bc0ce]" />
+                    <div className="p-4 rounded-2xl bg-gradient-to-r from-slate-900/90 to-slate-950/90 border border-slate-700/70 hover:border-[#dc2626]/40 transition-all duration-300 group shadow-md flex items-start gap-4">
+                      <div className="w-11 h-11 rounded-xl bg-gradient-to-br from-[#dc2626]/20 to-[#dc2626]/10 border border-[#dc2626]/40 flex items-center justify-center shrink-0 shadow-[0_0_15px_rgba(110,160,172,0.15)] group-hover:scale-105 transition-transform">
+                        <Mail className="w-5 h-5 text-[#f87171]" />
                       </div>
                       <div className="flex-1 min-w-0">
                         <span className="text-xs font-bold uppercase tracking-wider text-slate-200 block mb-1">
@@ -213,16 +213,16 @@ export default function Contact() {
                         <p className="text-xs sm:text-[13px] text-slate-300 leading-relaxed font-light">
                           {siteData.location.address}
                         </p>
-                        <span className="text-[11px] text-[#8bc0ce] block font-medium mt-1">
+                        <span className="text-[11px] text-[#f87171] block font-medium mt-1">
                           Near VIP Road • Minutes from Salt Lake Sector V
                         </span>
                       </div>
                     </div>
 
                     {/* Operational Hours */}
-                    <div className="p-4 rounded-2xl bg-gradient-to-r from-slate-900/90 to-slate-950/90 border border-slate-700/70 hover:border-[#6ea0ac]/40 transition-all duration-300 group shadow-md flex items-start gap-4">
-                      <div className="w-11 h-11 rounded-xl bg-gradient-to-br from-[#6ea0ac]/20 to-[#6ea0ac]/10 border border-[#6ea0ac]/40 flex items-center justify-center shrink-0 shadow-[0_0_15px_rgba(110,160,172,0.15)] group-hover:scale-105 transition-transform">
-                        <Clock className="w-5 h-5 text-[#8bc0ce]" />
+                    <div className="p-4 rounded-2xl bg-gradient-to-r from-slate-900/90 to-slate-950/90 border border-slate-700/70 hover:border-[#dc2626]/40 transition-all duration-300 group shadow-md flex items-start gap-4">
+                      <div className="w-11 h-11 rounded-xl bg-gradient-to-br from-[#dc2626]/20 to-[#dc2626]/10 border border-[#dc2626]/40 flex items-center justify-center shrink-0 shadow-[0_0_15px_rgba(110,160,172,0.15)] group-hover:scale-105 transition-transform">
+                        <Clock className="w-5 h-5 text-[#f87171]" />
                       </div>
                       <div className="flex-1 min-w-0">
                         <span className="text-xs font-bold uppercase tracking-wider text-slate-200 block mb-1">
@@ -241,7 +241,7 @@ export default function Contact() {
               </div>
 
               {/* Rapid Deployment Guarantee Pill */}
-              <div className="p-5 rounded-2xl bg-gradient-to-r from-[#18232e] via-[#1a2530] to-[#141d26] border border-amber-400/40 flex items-center gap-4 shadow-xl">
+              <div className="p-5 rounded-2xl bg-gradient-to-r from-[#14171d] via-[#1a2530] to-[#111318] border border-amber-400/40 flex items-center gap-4 shadow-xl">
                 <div className="w-12 h-12 rounded-xl bg-amber-500/15 border border-amber-400/40 flex items-center justify-center shrink-0 shadow-[0_0_15px_rgba(245,158,11,0.2)]">
                   <ShieldCheck className="w-6 h-6 text-amber-400" />
                 </div>
@@ -260,12 +260,12 @@ export default function Contact() {
             </div>
 
             {/* Right Interactive Form - Executive Quote Engine */}
-            <div className="lg:col-span-7 p-7 sm:p-10 rounded-3xl bg-gradient-to-b from-[#18232e]/95 via-[#131c25]/90 to-[#0e161f]/95 border border-[#6ea0ac]/40 shadow-[0_25px_60px_-15px_rgba(0,0,0,0.8)] backdrop-blur-2xl relative overflow-hidden">
+            <div className="lg:col-span-7 p-7 sm:p-10 rounded-3xl bg-gradient-to-b from-[#14171d]/95 via-[#101217]/90 to-[#0e161f]/95 border border-[#dc2626]/40 shadow-[0_25px_60px_-15px_rgba(0,0,0,0.8)] backdrop-blur-2xl relative overflow-hidden">
               {/* Subtle top gold ambient glow */}
               <div className="absolute -top-20 right-10 w-64 h-32 bg-amber-500/15 rounded-full blur-3xl pointer-events-none"></div>
 
               <div className="relative z-10">
-                <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-bold tracking-wider uppercase bg-[#6ea0ac]/15 text-[#8bc0ce] border border-[#6ea0ac]/35 mb-4">
+                <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-bold tracking-wider uppercase bg-[#dc2626]/15 text-[#f87171] border border-[#dc2626]/35 mb-4">
                   <Sparkles className="w-3 h-3 text-amber-400" />
                   Instant Security Estimation
                 </div>
@@ -304,7 +304,7 @@ export default function Contact() {
                         placeholder="e.g. Rahul Sen"
                         value={formData.name}
                         onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                        className="w-full px-4 py-3.5 rounded-xl bg-[#0c1219]/90 border border-slate-700/80 focus:border-amber-400 focus:ring-1 focus:ring-amber-400/40 focus:outline-none text-white text-sm transition-all shadow-inner placeholder-slate-500"
+                        className="w-full px-4 py-3.5 rounded-xl bg-[#0a0c10]/90 border border-slate-700/80 focus:border-amber-400 focus:ring-1 focus:ring-amber-400/40 focus:outline-none text-white text-sm transition-all shadow-inner placeholder-slate-500"
                       />
                     </div>
 
@@ -320,7 +320,7 @@ export default function Contact() {
                         placeholder="e.g. 9876543210"
                         value={formData.phone}
                         onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                        className="w-full px-4 py-3.5 rounded-xl bg-[#0c1219]/90 border border-slate-700/80 focus:border-amber-400 focus:ring-1 focus:ring-amber-400/40 focus:outline-none text-white text-sm transition-all shadow-inner placeholder-slate-500"
+                        className="w-full px-4 py-3.5 rounded-xl bg-[#0a0c10]/90 border border-slate-700/80 focus:border-amber-400 focus:ring-1 focus:ring-amber-400/40 focus:outline-none text-white text-sm transition-all shadow-inner placeholder-slate-500"
                       />
                     </div>
                   </div>
@@ -328,7 +328,7 @@ export default function Contact() {
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                     <div>
                       <label className="block text-xs font-bold text-slate-200 uppercase tracking-wider mb-2 flex items-center gap-1.5">
-                        <Mail className="w-3.5 h-3.5 text-[#8bc0ce]" />
+                        <Mail className="w-3.5 h-3.5 text-[#f87171]" />
                         <span>Email Address</span>
                       </label>
                       <input
@@ -336,7 +336,7 @@ export default function Contact() {
                         placeholder="e.g. info@company.com"
                         value={formData.email}
                         onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                        className="w-full px-4 py-3.5 rounded-xl bg-[#0c1219]/90 border border-slate-700/80 focus:border-[#6ea0ac] focus:ring-1 focus:ring-[#6ea0ac]/40 focus:outline-none text-white text-sm transition-all shadow-inner placeholder-slate-500"
+                        className="w-full px-4 py-3.5 rounded-xl bg-[#0a0c10]/90 border border-slate-700/80 focus:border-[#dc2626] focus:ring-1 focus:ring-[#dc2626]/40 focus:outline-none text-white text-sm transition-all shadow-inner placeholder-slate-500"
                       />
                     </div>
 
@@ -349,7 +349,7 @@ export default function Contact() {
                       <select
                         value={formData.service}
                         onChange={(e) => setFormData({ ...formData, service: e.target.value })}
-                        className="w-full px-4 py-3.5 rounded-xl bg-[#0c1219]/90 border border-slate-700/80 focus:border-amber-400 focus:ring-1 focus:ring-amber-400/40 focus:outline-none text-white text-sm transition-all shadow-inner cursor-pointer"
+                        className="w-full px-4 py-3.5 rounded-xl bg-[#0a0c10]/90 border border-slate-700/80 focus:border-amber-400 focus:ring-1 focus:ring-amber-400/40 focus:outline-none text-white text-sm transition-all shadow-inner cursor-pointer"
                       >
                         <option value="Security Guard (Male/Female)">Security Guard (Male/Female)</option>
                         <option value="Arms Guard (Armed Security)">Arms Guard (Armed Security)</option>
@@ -365,7 +365,7 @@ export default function Contact() {
 
                   <div>
                     <label className="block text-xs font-bold text-slate-200 uppercase tracking-wider mb-2 flex items-center gap-1.5">
-                      <MapPin className="w-3.5 h-3.5 text-[#8bc0ce]" />
+                      <MapPin className="w-3.5 h-3.5 text-[#f87171]" />
                       <span>Site Location / Area in Bengal</span>
                     </label>
                     <input
@@ -373,7 +373,7 @@ export default function Contact() {
                       placeholder="e.g. Salt Lake Sector V, New Town, Kestopur, Howrah, Barasat"
                       value={formData.location}
                       onChange={(e) => setFormData({ ...formData, location: e.target.value })}
-                      className="w-full px-4 py-3.5 rounded-xl bg-[#0c1219]/90 border border-slate-700/80 focus:border-[#6ea0ac] focus:ring-1 focus:ring-[#6ea0ac]/40 focus:outline-none text-white text-sm transition-all shadow-inner placeholder-slate-500"
+                      className="w-full px-4 py-3.5 rounded-xl bg-[#0a0c10]/90 border border-slate-700/80 focus:border-[#dc2626] focus:ring-1 focus:ring-[#dc2626]/40 focus:outline-none text-white text-sm transition-all shadow-inner placeholder-slate-500"
                     />
                   </div>
 
@@ -387,7 +387,7 @@ export default function Contact() {
                       placeholder="Specify number of personnel needed, shifts (8hr / 12hr day-night), start timeline, or any special protocols..."
                       value={formData.message}
                       onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                      className="w-full px-4 py-3.5 rounded-xl bg-[#0c1219]/90 border border-slate-700/80 focus:border-amber-400 focus:ring-1 focus:ring-amber-400/40 focus:outline-none text-white text-sm transition-all shadow-inner placeholder-slate-500"
+                      className="w-full px-4 py-3.5 rounded-xl bg-[#0a0c10]/90 border border-slate-700/80 focus:border-amber-400 focus:ring-1 focus:ring-amber-400/40 focus:outline-none text-white text-sm transition-all shadow-inner placeholder-slate-500"
                     ></textarea>
                   </div>
 
@@ -407,7 +407,7 @@ export default function Contact() {
                       100% Confidential
                     </span>
                     <span className="flex items-center gap-1">
-                      <Zap className="w-3 h-3 text-[#8bc0ce]" />
+                      <Zap className="w-3 h-3 text-[#f87171]" />
                       &lt; 15 Min WhatsApp Response
                     </span>
                     <span className="flex items-center gap-1">
@@ -434,7 +434,7 @@ export default function Contact() {
             />
 
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center mb-12">
-              <div className="lg:col-span-8 rounded-3xl overflow-hidden border border-[#6ea0ac]/45 shadow-[0_20px_50px_rgba(0,0,0,0.7)] relative min-h-[420px] bg-slate-900 group">
+              <div className="lg:col-span-8 rounded-3xl overflow-hidden border border-[#dc2626]/45 shadow-[0_20px_50px_rgba(0,0,0,0.7)] relative min-h-[420px] bg-slate-900 group">
                 <iframe
                   title="Global Security Solution Kolkata Map"
                   src={siteData.location.mapEmbedUrl}
@@ -466,7 +466,7 @@ export default function Contact() {
               </div>
 
               <div className="lg:col-span-4 space-y-4">
-                <div className="p-5 rounded-2xl glass-card border border-[#6ea0ac]/30">
+                <div className="p-5 rounded-2xl glass-card border border-[#dc2626]/30">
                   <div className="flex items-center gap-2.5 text-amber-400 font-bold text-sm mb-2">
                     <Car className="w-5 h-5 text-amber-400" />
                     Easy Transit Access
@@ -485,9 +485,9 @@ export default function Contact() {
                   </a>
                 </div>
 
-                <div className="p-5 rounded-2xl glass-card border border-[#6ea0ac]/30">
-                  <div className="flex items-center gap-2.5 text-[#8bc0ce] font-bold text-sm mb-2">
-                    <MapPin className="w-5 h-5 text-[#8bc0ce]" />
+                <div className="p-5 rounded-2xl glass-card border border-[#dc2626]/30">
+                  <div className="flex items-center gap-2.5 text-[#f87171] font-bold text-sm mb-2">
+                    <MapPin className="w-5 h-5 text-[#f87171]" />
                     Regional Service Zones
                   </div>
                   <ul className="text-xs text-slate-300 space-y-1.5">
@@ -515,7 +515,7 @@ export default function Contact() {
               {siteData.faq.map((item, idx) => (
                 <div
                   key={idx}
-                  className="p-6 rounded-2xl glass-card border border-slate-700/60 hover:border-[#6ea0ac]/40 transition-all"
+                  className="p-6 rounded-2xl glass-card border border-slate-700/60 hover:border-[#dc2626]/40 transition-all"
                 >
                   <h4 className="text-sm sm:text-base font-bold text-white mb-2">
                     {item.question}

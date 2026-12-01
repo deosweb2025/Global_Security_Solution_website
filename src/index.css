@@ -2,45 +2,45 @@
 
 @layer base {
   :root {
-    /* Exact Slate-Teal palette sampled from user screenshot */
-    --color-slate-deep: #222d38;
-    --color-slate-dark: #2b3947;
-    --color-slate-mid: #3b5060;
-    --color-slate-teal: #4e6c7d;
-    --color-teal-cyan: #648e9c;
-    --color-cyan-bright: #6ea0ac;
-    --color-cyan-light: #8bc0ce;
+    /* Obsidian Charcoal, Crimson Red & 24K Gold palette matching official GSS logo */
+    --color-slate-deep: #0d0f13;
+    --color-slate-dark: #12141a;
+    --color-slate-mid: #1a1d24;
+    --color-slate-teal: #dc2626;
+    --color-teal-cyan: #ef4444;
+    --color-cyan-bright: #dc2626;
+    --color-cyan-light: #f87171;
 
-    --color-surface: rgba(38, 52, 65, 0.72);
-    --color-surface-hover: rgba(49, 67, 82, 0.85);
-    --color-border: rgba(130, 175, 190, 0.22);
-    --color-border-hover: rgba(130, 175, 190, 0.45);
+    --color-surface: rgba(20, 22, 28, 0.78);
+    --color-surface-hover: rgba(28, 31, 40, 0.9);
+    --color-border: rgba(220, 38, 38, 0.25);
+    --color-border-hover: rgba(245, 158, 11, 0.5);
 
     --color-gold: #f59e0b;
     --color-gold-light: #fcd34d;
     --color-gold-dark: #b45309;
 
     --color-text-bright: #ffffff;
-    --color-text-soft: #e5eff5;
-    --color-text-muted: #b0c5cf;
+    --color-text-soft: #f1f5f9;
+    --color-text-muted: #94a3b8;
   }
 
   html {
     scroll-behavior: smooth;
     font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-    background-color: #24303c;
-    color: #e5eff5;
+    background-color: #12141a;
+    color: #f1f5f9;
   }
 
   body {
     margin: 0;
     padding: 0;
     overflow-x: hidden;
-    background-color: #24303c;
-    background-image: 
-      radial-gradient(at 0% 0%, rgba(98, 140, 156, 0.25) 0px, transparent 55%),
-      radial-gradient(at 100% 100%, rgba(110, 160, 172, 0.22) 0px, transparent 55%),
-      linear-gradient(135deg, #202b36 0%, #293846 35%, #3d5363 70%, #567686 100%);
+    background-color: #12141a;
+    background-image:
+      radial-gradient(at 0% 0%, rgba(220, 38, 38, 0.14) 0px, transparent 50%),
+      radial-gradient(at 100% 100%, rgba(245, 158, 11, 0.12) 0px, transparent 50%),
+      linear-gradient(135deg, #0c0e12 0%, #12141a 40%, #171a22 75%, #1d2029 100%);
     background-attachment: fixed;
     min-height: 100vh;
   }
@@ -49,16 +49,19 @@
   ::-webkit-scrollbar {
     width: 9px;
   }
+
   ::-webkit-scrollbar-track {
-    background: #1f2a35;
+    background: #101217;
   }
+
   ::-webkit-scrollbar-thumb {
-    background: #466072;
+    background: #333844;
     border-radius: 5px;
-    border: 2px solid #1f2a35;
+    border: 2px solid #101217;
   }
+
   ::-webkit-scrollbar-thumb:hover {
-    background: #6ea0ac;
+    background: #dc2626;
   }
 }
 
@@ -68,17 +71,18 @@
   filter: contrast(1.05) saturate(1.08) brightness(1.02);
   transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1), filter 0.5s cubic-bezier(0.16, 1, 0.3, 1);
 }
+
 .img-enhanced:hover {
   filter: contrast(1.08) saturate(1.12) brightness(1.05);
 }
 
-/* Tactical pattern for Page Header and Footer with Slate-Teal Cyan theme */
+/* Tactical pattern for Page Header and Footer with Obsidian & Crimson theme */
 .security-pattern {
-  background-color: #25333f;
-  background-image: 
-    radial-gradient(circle at 50% 0%, rgba(110, 160, 172, 0.18) 0%, transparent 65%),
-    linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-color: #12141a;
+  background-image:
+    radial-gradient(circle at 50% 0%, rgba(220, 38, 38, 0.12) 0%, transparent 65%),
+    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
   background-size: 100% 100%, 36px 36px, 36px 36px;
 }
 
@@ -89,10 +93,10 @@
   -webkit-text-fill-color: transparent;
 }
 
-/* Ultra-Luxury Titanium Shimmer Headline Gradient */
+/* Ultra-Luxury Platinum Silver Shimmer Headline Gradient */
 .luxury-title-gradient {
   display: inline-block;
-  background: linear-gradient(135deg, #ffffff 0%, #f0f9fb 25%, #d1e8ef 60%, #8bc0ce 100%);
+  background: linear-gradient(135deg, #ffffff 0%, #f8fafc 35%, #e2e8f0 70%, #cbd5e1 100%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -109,13 +113,16 @@
 
 /* Animated Luxury Border Glow for Hero Card */
 @keyframes luxuryBorderPulse {
-  0%, 100% {
-    border-color: rgba(110, 160, 172, 0.45);
-    box-shadow: 0 15px 45px -10px rgba(0, 0, 0, 0.8), 0 0 25px rgba(110, 160, 172, 0.2);
+
+  0%,
+  100% {
+    border-color: rgba(245, 158, 11, 0.45);
+    box-shadow: 0 18px 50px -10px rgba(0, 0, 0, 0.9), 0 0 28px rgba(245, 158, 11, 0.16);
   }
+
   50% {
-    border-color: rgba(245, 158, 11, 0.75);
-    box-shadow: 0 20px 55px -10px rgba(0, 0, 0, 0.9), 0 0 35px rgba(245, 158, 11, 0.35);
+    border-color: rgba(220, 38, 38, 0.5);
+    box-shadow: 0 22px 58px -10px rgba(0, 0, 0, 0.95), 0 0 32px rgba(220, 38, 38, 0.22), 0 0 18px rgba(245, 158, 11, 0.2);
   }
 }
 
@@ -132,26 +139,27 @@
 
 .luxury-cyan-gradient {
   display: inline-block;
-  background: linear-gradient(135deg, #ffffff 0%, #8bc0ce 50%, #507887 100%);
+  background: linear-gradient(135deg, #ffffff 0%, #fca5a5 50%, #dc2626 100%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
 .glass-card {
-  background: rgba(35, 48, 59, 0.74);
+  background: rgba(20, 22, 28, 0.82);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
-  border: 1px solid rgba(130, 175, 190, 0.22);
+  border: 1px solid rgba(220, 38, 38, 0.22);
 }
 
 .glass-card-hover {
   transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
 }
+
 .glass-card-hover:hover {
   transform: translateY(-4px);
-  border-color: rgba(110, 160, 172, 0.45);
-  box-shadow: 0 14px 35px -10px rgba(15, 23, 30, 0.6), 0 0 22px -3px rgba(110, 160, 172, 0.25);
+  border-color: rgba(245, 158, 11, 0.5);
+  box-shadow: 0 14px 35px -10px rgba(0, 0, 0, 0.75), 0 0 22px -3px rgba(220, 38, 38, 0.25);
 }
 
 /* Continuous Right-to-Left Luxury Reviews Marquee */
@@ -159,6 +167,7 @@
   0% {
     transform: translate3d(0, 0, 0);
   }
+
   100% {
     transform: translate3d(-50%, 0, 0);
   }
@@ -189,9 +198,9 @@
 }
 
 .review-luxury-card {
-  background: linear-gradient(180deg, rgba(37, 51, 63, 0.92) 0%, rgba(27, 38, 48, 0.96) 60%, rgba(19, 27, 34, 0.99) 100%);
-  border: 1px solid rgba(110, 160, 172, 0.28);
-  box-shadow: 0 18px 45px -12px rgba(10, 16, 22, 0.8), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  background: linear-gradient(180deg, rgba(26, 29, 36, 0.94) 0%, rgba(19, 21, 27, 0.97) 60%, rgba(13, 15, 19, 0.99) 100%);
+  border: 1px solid rgba(220, 38, 38, 0.25);
+  box-shadow: 0 18px 45px -12px rgba(0, 0, 0, 0.85), inset 0 1px 0 rgba(255, 255, 255, 0.08);
   transition: all 0.45s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
@@ -214,6 +223,7 @@
     clip-path: inset(0 100% 0 0);
     opacity: 0;
   }
+
   100% {
     -webkit-clip-path: inset(0 0% 0 0);
     clip-path: inset(0 0% 0 0);
@@ -227,6 +237,7 @@
     transform: translateY(100%);
     opacity: 0;
   }
+
   100% {
     transform: translateY(0);
     opacity: 1;
@@ -239,6 +250,7 @@
     transform: translateY(16px);
     opacity: 0;
   }
+
   100% {
     transform: translateY(0);
     opacity: 1;
@@ -251,6 +263,7 @@
     transform: scale(0.98);
     opacity: 0;
   }
+
   100% {
     transform: scale(1);
     opacity: 1;
@@ -289,6 +302,7 @@
 
 /* Accessibility: Disabling all motion for prefers-reduced-motion */
 @media (prefers-reduced-motion: reduce) {
+
   .anim-auth-eyebrow,
   .anim-auth-headline-line-1,
   .anim-auth-headline-line-2,
@@ -305,37 +319,37 @@
 
 /* ==========================================================================
    Continuous Luxury Animated Card Border for Services Cards
-   Security & Defense Aesthetics: 24K Gold & Titanium Cyan Light Sweep
+   Security & Defense Aesthetics: 24K Gold & Crimson Tactical Light Sweep
    ========================================================================== */
 
 .service-card-animated-border {
   position: relative;
-  background: linear-gradient(
-    135deg,
-    rgba(110, 160, 172, 0.45) 0%,
-    rgba(245, 158, 11, 0.9) 25%,
-    rgba(110, 160, 172, 0.25) 50%,
-    rgba(253, 230, 138, 0.95) 75%,
-    rgba(110, 160, 172, 0.45) 100%
-  );
+  background: linear-gradient(135deg,
+      rgba(220, 38, 38, 0.55) 0%,
+      rgba(245, 158, 11, 0.92) 25%,
+      rgba(148, 163, 184, 0.22) 50%,
+      rgba(253, 230, 138, 0.95) 75%,
+      rgba(220, 38, 38, 0.55) 100%);
   background-size: 260% 260%;
   animation: serviceBorderSweep 5.5s ease-in-out infinite;
-  box-shadow: 0 16px 40px -10px rgba(0, 0, 0, 0.75), 0 0 20px rgba(110, 160, 172, 0.15);
+  box-shadow: 0 16px 40px -10px rgba(0, 0, 0, 0.8), 0 0 20px rgba(220, 38, 38, 0.15);
   will-change: background-position, box-shadow;
 }
 
 @keyframes serviceBorderSweep {
   0% {
     background-position: 0% 50%;
-    box-shadow: 0 16px 40px -10px rgba(0, 0, 0, 0.75), 0 0 20px rgba(110, 160, 172, 0.2);
+    box-shadow: 0 16px 40px -10px rgba(0, 0, 0, 0.8), 0 0 20px rgba(220, 38, 38, 0.18);
   }
+
   50% {
     background-position: 100% 50%;
-    box-shadow: 0 22px 50px -10px rgba(0, 0, 0, 0.85), 0 0 32px rgba(245, 158, 11, 0.35);
+    box-shadow: 0 22px 50px -10px rgba(0, 0, 0, 0.9), 0 0 32px rgba(245, 158, 11, 0.35);
   }
+
   100% {
     background-position: 0% 50%;
-    box-shadow: 0 16px 40px -10px rgba(0, 0, 0, 0.75), 0 0 20px rgba(110, 160, 172, 0.2);
+    box-shadow: 0 16px 40px -10px rgba(0, 0, 0, 0.8), 0 0 20px rgba(220, 38, 38, 0.18);
   }
 }
 
@@ -347,6 +361,6 @@
 @media (prefers-reduced-motion: reduce) {
   .service-card-animated-border {
     animation: none !important;
-    background: linear-gradient(135deg, rgba(110, 160, 172, 0.5), rgba(245, 158, 11, 0.6));
+    background: linear-gradient(135deg, rgba(220, 38, 38, 0.55), rgba(245, 158, 11, 0.65));
   }
 }

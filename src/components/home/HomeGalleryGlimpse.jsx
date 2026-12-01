@@ -20,10 +20,10 @@ export default function HomeGalleryGlimpse() {
   };
 
   return (
-    <section className="py-20 sm:py-28 relative overflow-hidden bg-gradient-to-b from-[#1c2732] to-[#18222b] border-t border-[#6ea0ac]/20">
+    <section className="py-20 sm:py-28 relative overflow-hidden bg-gradient-to-b from-[#15181f] to-[#14171d] border-t border-[#dc2626]/20">
       {/* Ambient background lighting & security pattern */}
       <div className="absolute inset-0 security-pattern opacity-15 pointer-events-none"></div>
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[850px] sm:w-[1100px] h-[450px] bg-[#6ea0ac]/10 rounded-full blur-[170px] pointer-events-none -z-10"></div>
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[850px] sm:w-[1100px] h-[450px] bg-[#dc2626]/10 rounded-full blur-[170px] pointer-events-none -z-10"></div>
       <div className="absolute -bottom-10 -left-10 w-96 h-96 bg-amber-500/5 rounded-full blur-[140px] pointer-events-none -z-10"></div>
 
       <Container className="relative z-10">
@@ -48,10 +48,10 @@ export default function HomeGalleryGlimpse() {
               viewport={{ once: true, margin: "-40px" }}
               transition={{ duration: 0.6, delay: idx * 0.08, ease: "easeOut" }}
               onClick={() => openLightbox(idx)}
-              className="group relative rounded-2xl sm:rounded-3xl overflow-hidden cursor-pointer border border-[#6ea0ac]/35 hover:border-amber-400/60 shadow-[0_15px_35px_rgba(0,0,0,0.65)] hover:shadow-[0_25px_60px_rgba(110,160,172,0.25)] bg-slate-950 aspect-[4/3] sm:aspect-[16/11] flex flex-col justify-end transition-all duration-500 hover:-translate-y-2"
+              className="group relative rounded-2xl sm:rounded-3xl overflow-hidden cursor-pointer border border-[#dc2626]/35 hover:border-amber-400/60 shadow-[0_15px_35px_rgba(0,0,0,0.65)] hover:shadow-[0_25px_60px_rgba(110,160,172,0.25)] bg-slate-950 aspect-[4/3] sm:aspect-[16/11] flex flex-col justify-end transition-all duration-500 hover:-translate-y-2"
             >
               {/* Animated top shimmer border */}
-              <div className="absolute top-0 inset-x-0 h-[2px] bg-gradient-to-r from-transparent via-[#6ea0ac]/40 to-transparent group-hover:via-amber-400/90 transition-all duration-500 z-30"></div>
+              <div className="absolute top-0 inset-x-0 h-[2px] bg-gradient-to-r from-transparent via-[#dc2626]/40 to-transparent group-hover:via-amber-400/90 transition-all duration-500 z-30"></div>
 
               {/* Full Bleed Photographic Image with Focal Calibration */}
               <img
@@ -77,7 +77,7 @@ export default function HomeGalleryGlimpse() {
 
               {/* Top-Left Verification Badge */}
               <div className="absolute top-3.5 left-3.5 z-20">
-                <span className="px-2.5 py-1 rounded-full text-[10px] font-semibold tracking-wider uppercase bg-slate-950/80 text-[#8bc0ce] border border-[#6ea0ac]/40 backdrop-blur-md flex items-center gap-1.5 shadow-md">
+                <span className="px-2.5 py-1 rounded-full text-[10px] font-semibold tracking-wider uppercase bg-slate-950/80 text-[#f87171] border border-[#dc2626]/40 backdrop-blur-md flex items-center gap-1.5 shadow-md">
                   <ShieldCheck className="w-3 h-3 text-amber-400" />
                   <span>Field Documented</span>
                 </span>

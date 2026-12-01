@@ -111,17 +111,20 @@ export default function Hero() {
   return (
     <section className="relative min-h-[85vh] lg:min-h-[92vh] flex items-center justify-center pt-28 pb-16 sm:pt-36 sm:pb-20 overflow-hidden">
       {/* High-End Architectural Background Image */}
-      <div className="absolute inset-0 z-0 overflow-hidden bg-[#24303c]">
+      <div className="absolute inset-0 z-0 overflow-hidden bg-[#0c0e12]">
         <img
           src={heroBg}
           alt="Global Security Solution Kolkata Headquarters"
-          className="w-full h-full object-cover object-center img-enhanced filter brightness-[0.72] contrast-[1.05] saturate-[1.05]"
+          className="w-full h-full object-cover object-center img-enhanced filter brightness-[0.68] contrast-[1.08] saturate-[0.95]"
         />
 
-        {/* Ambient Slate-Teal Gradient Scrims for contrast */}
-        <div className="absolute inset-0 z-10 bg-gradient-to-r from-[#1c2732]/90 via-[#24303c]/75 to-[#2f3e4c]/65 pointer-events-none"></div>
-        <div className="absolute inset-0 z-10 bg-gradient-to-t from-[#24303c] via-transparent to-[#1c2732]/70 pointer-events-none"></div>
-        <div className="absolute inset-0 z-10 security-pattern opacity-30 pointer-events-none"></div>
+        {/* Deep Obsidian & Warm Champagne Atmospheric Scrims */}
+        <div className="absolute inset-0 z-10 bg-gradient-to-r from-[#0b0d11]/95 via-[#111318]/82 to-[#16181f]/65 pointer-events-none"></div>
+        <div className="absolute inset-0 z-10 bg-gradient-to-t from-[#0d0f13] via-transparent to-[#0c0e12]/75 pointer-events-none"></div>
+        <div className="absolute -top-24 left-1/4 w-[560px] h-[360px] bg-amber-500/10 rounded-full blur-[140px] z-10 pointer-events-none"></div>
+        <div className="absolute bottom-10 right-1/4 w-[480px] h-[320px] bg-red-600/8 rounded-full blur-[160px] z-10 pointer-events-none"></div>
+        <div className="absolute inset-0 z-10 security-pattern opacity-25 pointer-events-none"></div>
+        <div className="absolute bottom-0 inset-x-0 h-[1.5px] bg-gradient-to-r from-transparent via-amber-400/50 via-red-600/35 to-transparent z-10 pointer-events-none"></div>
       </div>
 
       <Container className="relative z-20 w-full">
@@ -133,8 +136,9 @@ export default function Hero() {
               variants={eyebrowVariants}
               initial="hidden"
               animate="visible"
-              className="order-1 inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-900/80 border border-[#6ea0ac]/50 text-[#8bc0ce] text-xs font-semibold tracking-widest uppercase mb-4 sm:mb-6 backdrop-blur-md shadow-md will-change-[clip-path,opacity]"
+              className="order-1 inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-[#14161c]/90 border border-amber-400/45 text-amber-300 text-xs font-bold tracking-widest uppercase mb-4 sm:mb-6 backdrop-blur-md shadow-[0_0_24px_rgba(245,158,11,0.16)] will-change-[clip-path,opacity]"
             >
+              <span className="w-2 h-2 rounded-full bg-red-500 animate-pulse shadow-[0_0_8px_rgba(239,68,68,0.85)]"></span>
               <ShieldCheck className="w-3.5 h-3.5 text-amber-400" />
               <span>{siteData.hero.badge}</span>
             </motion.div>
@@ -183,7 +187,7 @@ export default function Hero() {
               animate="visible"
               className="order-3 lg:hidden w-full max-w-lg my-5 sm:my-7 text-left will-change-transform"
             >
-              <div className="glass-card hero-luxury-card p-3.5 sm:p-4 rounded-3xl border border-[#6ea0ac]/50 shadow-2xl overflow-hidden bg-slate-900/85 backdrop-blur-md">
+              <div className="glass-card hero-luxury-card p-3.5 sm:p-4 rounded-3xl border border-amber-400/45 shadow-2xl overflow-hidden bg-[#111318]/90 backdrop-blur-md">
                 <div className="relative aspect-[16/11] sm:aspect-[16/10] rounded-2xl overflow-hidden bg-slate-950">
                   <img
                     src={slides[currentSlide].image}
@@ -246,7 +250,7 @@ export default function Hero() {
               variants={cardVariants}
               initial="hidden"
               animate="visible"
-              className="glass-card hero-luxury-card p-5 rounded-3xl border border-[#6ea0ac]/50 shadow-2xl overflow-hidden bg-slate-900/80 backdrop-blur-xl will-change-transform"
+              className="glass-card hero-luxury-card p-5 rounded-3xl border border-amber-400/45 shadow-2xl overflow-hidden bg-[#111318]/88 backdrop-blur-xl will-change-transform"
             >
               <div className="relative aspect-[16/11] rounded-2xl overflow-hidden shadow-inner bg-slate-950">
                 <img

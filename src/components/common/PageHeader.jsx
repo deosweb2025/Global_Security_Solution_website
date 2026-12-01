@@ -83,7 +83,7 @@ export default function PageHeader({
   };
 
   return (
-    <section className="relative pt-32 pb-20 sm:pt-40 sm:pb-24 overflow-hidden border-b border-[#6ea0ac]/25">
+    <section className="relative pt-32 pb-20 sm:pt-40 sm:pb-24 overflow-hidden border-b border-[#dc2626]/25">
       {/* Photographic Header Background Image - Enhanced Visibility */}
       <div className="absolute inset-0 z-0">
         <img
@@ -93,13 +93,13 @@ export default function PageHeader({
           className="w-full h-full object-cover object-center scale-105 filter brightness-100 contrast-[1.05] saturate-[1.05]"
         />
         {/* Balanced Steel Slate-Teal Gradient Overlay - lighter so the architectural photo is clearly visible */}
-        <div className="absolute inset-0 bg-gradient-to-b from-[#1b2631]/50 via-[#24303c]/40 to-[#202b36]/75 pointer-events-none"></div>
+        <div className="absolute inset-0 bg-gradient-to-b from-[#1b2631]/50 via-[#12141a]/40 to-[#202b36]/75 pointer-events-none"></div>
         {/* Subtle security grid overlay */}
         <div className="absolute inset-0 security-pattern opacity-15 pointer-events-none"></div>
       </div>
 
       {/* Dynamic ambient lights matching screenshot palette */}
-      <div className="absolute top-0 left-1/4 w-96 h-96 bg-[#6ea0ac]/20 rounded-full blur-3xl pointer-events-none -translate-y-1/2 z-0"></div>
+      <div className="absolute top-0 left-1/4 w-96 h-96 bg-[#dc2626]/20 rounded-full blur-3xl pointer-events-none -translate-y-1/2 z-0"></div>
       <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-amber-500/10 rounded-full blur-3xl pointer-events-none translate-y-1/2 z-0"></div>
 
       <Container className="relative z-10 text-center">
@@ -109,7 +109,7 @@ export default function PageHeader({
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: shouldReduceMotion ? 0 : 0.4, delay: 0.0 }}
-          className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-slate-900/80 border border-[#6ea0ac]/30 text-xs text-slate-300 mb-6 backdrop-blur-md shadow-md"
+          className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-slate-900/80 border border-[#dc2626]/30 text-xs text-slate-300 mb-6 backdrop-blur-md shadow-md"
         >
           <Link to="/" className="hover:text-amber-400 transition-colors flex items-center gap-1">
             Home
@@ -135,7 +135,7 @@ export default function PageHeader({
               variants={eyebrowVariants}
               initial="hidden"
               animate="visible"
-              className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-[#8bc0ce] bg-slate-900/70 border border-[#6ea0ac]/35 px-4 py-1.2 rounded-full backdrop-blur-md shadow-sm will-change-[clip-path,opacity]"
+              className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-[#f87171] bg-slate-900/70 border border-[#dc2626]/35 px-4 py-1.2 rounded-full backdrop-blur-md shadow-sm will-change-[clip-path,opacity]"
             >
               <ShieldCheck className="w-3.5 h-3.5 text-amber-400" />
               {badge}

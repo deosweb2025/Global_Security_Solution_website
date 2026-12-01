@@ -40,9 +40,9 @@ export default function About() {
       />
 
       {/* Main Philosophy & Background - Ultra Premium Redesign */}
-      <section className="py-24 sm:py-32 relative bg-gradient-to-b from-[#1b252f] via-[#243340] to-[#1f2b36] border-b border-[#6ea0ac]/20 overflow-hidden">
+      <section className="py-24 sm:py-32 relative bg-gradient-to-b from-[#15181f] via-[#181b22] to-[#161920] border-b border-[#dc2626]/20 overflow-hidden">
         {/* Ambient Atmospheric Lighting */}
-        <div className="absolute top-1/3 -left-36 w-[450px] h-[450px] bg-[#6ea0ac]/12 rounded-full blur-[130px] pointer-events-none"></div>
+        <div className="absolute top-1/3 -left-36 w-[450px] h-[450px] bg-[#dc2626]/12 rounded-full blur-[130px] pointer-events-none"></div>
         <div className="absolute bottom-1/4 -right-36 w-[450px] h-[450px] bg-amber-500/10 rounded-full blur-[130px] pointer-events-none"></div>
         <div className="absolute inset-0 security-pattern opacity-15 pointer-events-none"></div>
 
@@ -58,7 +58,7 @@ export default function About() {
               className="lg:col-span-7 flex flex-col items-start"
             >
               {/* Micro-Badge */}
-              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-900/80 border border-[#6ea0ac]/35 text-xs font-semibold text-[#8bc0ce] mb-4 backdrop-blur-md shadow-sm">
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-900/80 border border-[#dc2626]/35 text-xs font-semibold text-[#f87171] mb-4 backdrop-blur-md shadow-sm">
                 <span className="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
                 <span className="uppercase tracking-widest text-[11px]">Our Heritage &amp; Philosophy</span>
               </div>
@@ -82,7 +82,7 @@ export default function About() {
               className="order-2 lg:order-none lg:col-span-5 lg:row-span-2 lg:self-center relative pb-10 sm:pb-12 pl-3 sm:pl-0 pr-2 sm:pr-6 max-w-md sm:max-w-lg lg:max-w-none mx-auto lg:mx-0 w-full my-4 lg:my-0"
             >
               {/* Primary Anchor Card: Commanding Security Officer (Recently Created) */}
-              <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden border border-[#6ea0ac]/45 shadow-[0_25px_60px_rgba(0,0,0,0.7)] bg-slate-950 aspect-[4/5] group">
+              <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden border border-[#dc2626]/45 shadow-[0_25px_60px_rgba(0,0,0,0.7)] bg-slate-950 aspect-[4/5] group">
                 <img
                   src={pic10}
                   alt="Global Security Solution commanding tactical officer"
@@ -97,7 +97,7 @@ export default function About() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.6, delay: 0.2 }}
-                className="absolute -bottom-4 -left-2 sm:-bottom-6 sm:-left-8 lg:-left-10 z-20 w-[54%] sm:w-60 md:w-64 aspect-[4/3] rounded-xl sm:rounded-2xl overflow-hidden border-2 border-[#6ea0ac]/60 shadow-[0_20px_50px_rgba(0,0,0,0.85)] bg-slate-950 group"
+                className="absolute -bottom-4 -left-2 sm:-bottom-6 sm:-left-8 lg:-left-10 z-20 w-[54%] sm:w-60 md:w-64 aspect-[4/3] rounded-xl sm:rounded-2xl overflow-hidden border-2 border-[#dc2626]/60 shadow-[0_20px_50px_rgba(0,0,0,0.85)] bg-slate-950 group"
               >
                 <img
                   src={hero2}
@@ -162,7 +162,7 @@ export default function About() {
               </div>
 
               {/* Stat Counters with Luxury Styling & Auto Count Animation */}
-              <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 p-5 rounded-2xl bg-slate-900/70 border border-[#6ea0ac]/30 w-full mb-6 backdrop-blur-md shadow-lg">
+              <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 p-5 rounded-2xl bg-slate-900/70 border border-[#dc2626]/30 w-full mb-6 backdrop-blur-md shadow-lg">
                 {siteData.about.stats.map((stat, idx) => (
                   <div key={idx} className="text-center">
                     <div className="text-2xl sm:text-3xl font-black text-amber-400 font-mono tracking-tight">
@@ -197,7 +197,7 @@ export default function About() {
           <div className="pt-16 sm:pt-20 border-t border-slate-700/60 relative">
             {/* Ambient Background Flares */}
             <div className="absolute top-1/2 left-1/4 -translate-y-1/2 w-[500px] h-[350px] bg-amber-500/10 rounded-full blur-[140px] pointer-events-none -z-10" />
-            <div className="absolute top-1/2 right-1/4 -translate-y-1/2 w-[500px] h-[350px] bg-[#6ea0ac]/15 rounded-full blur-[140px] pointer-events-none -z-10" />
+            <div className="absolute top-1/2 right-1/4 -translate-y-1/2 w-[500px] h-[350px] bg-[#dc2626]/15 rounded-full blur-[140px] pointer-events-none -z-10" />
 
             <SectionHeading
               badge="Our Core Pillars & Mandate"
@@ -249,7 +249,7 @@ export default function About() {
                 return (
                   <div
                     key={pillar.number}
-                    className="p-7 sm:p-8 rounded-3xl bg-gradient-to-b from-[#212d3a]/92 via-[#1a2531]/96 to-[#121a22]/98 border border-[#6ea0ac]/35 hover:border-amber-400/65 shadow-[0_18px_45px_-12px_rgba(10,16,22,0.85),inset_0_1px_0_rgba(255,255,255,0.08)] hover:shadow-[0_28px_60px_-12px_rgba(0,0,0,0.95),0_0_35px_rgba(245,158,11,0.25)] hover:-translate-y-2 transition-all duration-500 flex flex-col justify-between relative group overflow-hidden"
+                    className="p-7 sm:p-8 rounded-3xl bg-gradient-to-b from-[#212d3a]/92 via-[#1a2531]/96 to-[#121a22]/98 border border-[#dc2626]/35 hover:border-amber-400/65 shadow-[0_18px_45px_-12px_rgba(10,16,22,0.85),inset_0_1px_0_rgba(255,255,255,0.08)] hover:shadow-[0_28px_60px_-12px_rgba(0,0,0,0.95),0_0_35px_rgba(245,158,11,0.25)] hover:-translate-y-2 transition-all duration-500 flex flex-col justify-between relative group overflow-hidden"
                   >
                     {/* Watermark Pillar Number */}
                     <span className="absolute top-5 right-6 text-4xl sm:text-5xl font-black text-slate-700/25 group-hover:text-amber-400/20 transition-colors pointer-events-none font-outfit select-none">
@@ -262,10 +262,10 @@ export default function About() {
                     <div>
                       {/* Top Row: Icon Container & Tag Pill */}
                       <div className="flex items-center justify-between mb-6">
-                        <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-amber-500/20 via-slate-800 to-[#6ea0ac]/20 border border-amber-400/40 group-hover:border-amber-400 flex items-center justify-center text-amber-300 group-hover:text-amber-200 shadow-inner group-hover:scale-105 transition-all duration-300">
+                        <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-amber-500/20 via-slate-800 to-[#dc2626]/20 border border-amber-400/40 group-hover:border-amber-400 flex items-center justify-center text-amber-300 group-hover:text-amber-200 shadow-inner group-hover:scale-105 transition-all duration-300">
                           <IconComponent className="w-7 h-7" />
                         </div>
-                        <span className="px-3 py-1 rounded-full text-[10px] font-bold tracking-wider uppercase bg-[#17222c] border border-[#6ea0ac]/35 text-[#8bc0ce] group-hover:border-amber-400/40 group-hover:text-amber-300 transition-colors">
+                        <span className="px-3 py-1 rounded-full text-[10px] font-bold tracking-wider uppercase bg-[#12151b] border border-[#dc2626]/35 text-[#f87171] group-hover:border-amber-400/40 group-hover:text-amber-300 transition-colors">
                           {pillar.tag}
                         </span>
                       </div>
@@ -295,10 +295,10 @@ export default function About() {
       </section>
 
       {/* Real Ground Deployment Showcase - Ultra-Luxury Redesign */}
-      <section className="py-24 sm:py-32 relative bg-gradient-to-b from-[#18232e] via-[#202e3b] to-[#17222c] border-y border-[#6ea0ac]/25 overflow-hidden">
+      <section className="py-24 sm:py-32 relative bg-gradient-to-b from-[#14171d] via-[#181b22] to-[#12151b] border-y border-[#dc2626]/25 overflow-hidden">
         {/* Ambient atmospheric luxury glows & tactical grid */}
-        <div className="absolute top-0 inset-x-0 h-[1.5px] bg-gradient-to-r from-transparent via-[#6ea0ac]/45 via-amber-400/55 to-transparent pointer-events-none"></div>
-        <div className="absolute -top-32 left-1/4 w-[550px] h-[550px] bg-[#6ea0ac]/12 rounded-full blur-[140px] pointer-events-none -z-10"></div>
+        <div className="absolute top-0 inset-x-0 h-[1.5px] bg-gradient-to-r from-transparent via-[#dc2626]/45 via-amber-400/55 to-transparent pointer-events-none"></div>
+        <div className="absolute -top-32 left-1/4 w-[550px] h-[550px] bg-[#dc2626]/12 rounded-full blur-[140px] pointer-events-none -z-10"></div>
         <div className="absolute -bottom-32 right-1/4 w-[550px] h-[550px] bg-amber-500/10 rounded-full blur-[140px] pointer-events-none -z-10"></div>
         <div className="absolute inset-0 security-pattern opacity-15 pointer-events-none"></div>
 
@@ -358,7 +358,7 @@ export default function About() {
                 className="service-card-animated-border rounded-2xl sm:rounded-3xl p-[1.5px] transition-all duration-500 hover:-translate-y-2 group flex flex-col"
                 style={{ animationDelay: `${-index * 1.2}s` }}
               >
-                <div className="w-full h-full bg-gradient-to-b from-[#18232e] via-[#141d26] to-[#0f161e] rounded-[calc(1rem-1px)] sm:rounded-[calc(1.5rem-1.5px)] overflow-hidden flex flex-col relative">
+                <div className="w-full h-full bg-gradient-to-b from-[#14171d] via-[#111318] to-[#0c0e13] rounded-[calc(1rem-1px)] sm:rounded-[calc(1.5rem-1.5px)] overflow-hidden flex flex-col relative">
                   {/* Visual Image Showcase with ambient blur backdrop */}
                   <div className="relative h-80 sm:h-92 overflow-hidden bg-slate-950 flex items-center justify-center">
                     <img
@@ -372,7 +372,7 @@ export default function About() {
                       alt={card.title}
                       className="relative z-10 w-full h-full object-contain p-2.5 sm:p-3 img-enhanced group-hover:scale-105 transition-transform duration-500"
                     />
-                    <div className="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-[#141d26] via-[#141d26]/60 to-transparent pointer-events-none z-10"></div>
+                    <div className="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-[#111318] via-[#111318]/60 to-transparent pointer-events-none z-10"></div>
 
                     {/* Top Badges */}
                     <div className="absolute top-4 left-4 z-20">
@@ -393,7 +393,7 @@ export default function About() {
                   {/* Card Body */}
                   <div className="p-6 sm:p-7 flex-1 flex flex-col justify-between relative z-20">
                     <div>
-                      <div className="text-[11px] font-bold uppercase tracking-widest text-[#8bc0ce] mb-2 flex items-center gap-1.5">
+                      <div className="text-[11px] font-bold uppercase tracking-widest text-[#f87171] mb-2 flex items-center gap-1.5">
                         <span className="w-1.5 h-1.5 rounded-full bg-amber-400"></span>
                         {card.sub}
                       </div>
@@ -430,7 +430,7 @@ export default function About() {
                         <ArrowRight className="w-3.5 h-3.5 group-hover/btn:translate-x-1 transition-transform" />
                       </Link>
 
-                      <span className="text-[10px] uppercase font-bold tracking-widest text-[#8bc0ce]/80 px-2.5 py-0.5 rounded-md bg-slate-800/70 border border-slate-700/60">
+                      <span className="text-[10px] uppercase font-bold tracking-widest text-[#f87171]/80 px-2.5 py-0.5 rounded-md bg-slate-800/70 border border-slate-700/60">
                         West Bengal
                       </span>
                     </div>
@@ -456,7 +456,7 @@ export default function About() {
       {/* Direct Contact Banner */}
       <section className="py-16 bg-[#1a242f] border-t border-slate-700/60">
         <Container>
-          <div className="flex flex-col md:flex-row items-center justify-between gap-6 p-8 rounded-2xl glass-card border border-[#6ea0ac]/35">
+          <div className="flex flex-col md:flex-row items-center justify-between gap-6 p-8 rounded-2xl glass-card border border-[#dc2626]/35">
             <div>
               <h3 className="text-xl sm:text-2xl font-bold mb-2">
                 <span className="luxury-title-gradient">Need To Discuss </span>

@@ -20,7 +20,7 @@ export default function HomeTestimonialsGlimpse() {
   const marqueeItems = [...siteData.testimonials, ...siteData.testimonials];
 
   return (
-    <section className="py-20 sm:py-28 relative bg-[#0e1620] border-t border-[#6ea0ac]/30 border-b border-[#6ea0ac]/25 overflow-hidden">
+    <section className="py-20 sm:py-28 relative bg-[#0b0d11] border-t border-[#dc2626]/30 border-b border-[#dc2626]/25 overflow-hidden">
       {/* ============================================================== */}
       {/* BESPOKE LUXURY BACKGROUND IMAGE & LIGHTING                      */}
       {/* Twilight Corporate Headquarters Tower + Subtle Lattice Overlay */}
@@ -36,7 +36,7 @@ export default function HomeTestimonialsGlimpse() {
         />
 
         {/* Deep Slate Multi-Tone Gradient Mask for Crystal-Clear Readability */}
-        <div className="absolute inset-0 bg-gradient-to-b from-[#10171f]/85 via-[#131c25]/75 to-[#0b1016]/92" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#0d0f13]/85 via-[#101217]/75 to-[#0b1016]/92" />
 
         {/* Bespoke Luxury Rhombus Diamond & Crosshair Texture Overlay */}
         <div
@@ -49,11 +49,11 @@ export default function HomeTestimonialsGlimpse() {
         />
 
         {/* Ambient Radial Golden & Cyan Lighting Flares */}
-        <div className="absolute -top-24 left-1/2 -translate-x-1/2 w-[800px] h-[450px] bg-gradient-to-b from-amber-500/15 via-[#6ea0ac]/10 to-transparent blur-[140px]" />
+        <div className="absolute -top-24 left-1/2 -translate-x-1/2 w-[800px] h-[450px] bg-gradient-to-b from-amber-500/15 via-[#dc2626]/10 to-transparent blur-[140px]" />
         <div className="absolute top-1/2 left-1/4 -translate-y-1/2 w-[550px] h-[350px] bg-amber-400/10 blur-[130px]" />
-        <div className="absolute top-1/2 right-1/4 -translate-y-1/2 w-[550px] h-[350px] bg-[#6ea0ac]/16 blur-[140px]" />
-        <div className="absolute -bottom-20 left-1/2 -translate-x-1/2 w-[700px] h-[300px] bg-[#6ea0ac]/14 blur-[150px]" />
-        <div className="absolute top-0 inset-x-0 h-[1.5px] bg-gradient-to-r from-transparent via-[#6ea0ac]/50 via-amber-400/60 to-transparent" />
+        <div className="absolute top-1/2 right-1/4 -translate-y-1/2 w-[550px] h-[350px] bg-[#dc2626]/16 blur-[140px]" />
+        <div className="absolute -bottom-20 left-1/2 -translate-x-1/2 w-[700px] h-[300px] bg-[#dc2626]/14 blur-[150px]" />
+        <div className="absolute top-0 inset-x-0 h-[1.5px] bg-gradient-to-r from-transparent via-[#dc2626]/50 via-amber-400/60 to-transparent" />
       </div>
 
       <Container className="relative z-10">
@@ -80,14 +80,14 @@ export default function HomeTestimonialsGlimpse() {
             <span className="text-slate-400 hidden sm:inline">• Average Client Rating</span>
           </div>
 
-          <div className="flex items-center gap-2 px-4 py-2 rounded-full bg-[#1e2a35]/90 border border-[#6ea0ac]/35 shadow-md backdrop-blur-md">
+          <div className="flex items-center gap-2 px-4 py-2 rounded-full bg-[#1e2a35]/90 border border-[#dc2626]/35 shadow-md backdrop-blur-md">
             <ShieldCheck className="w-4 h-4 text-emerald-400" />
             <span className="text-white font-semibold">100% Police Verified</span>
             <span className="text-slate-400 hidden md:inline">Staff</span>
           </div>
 
-          <div className="flex items-center gap-2 px-4 py-2 rounded-full bg-[#1e2a35]/90 border border-[#6ea0ac]/35 shadow-md backdrop-blur-md">
-            <Building2 className="w-4 h-4 text-[#8bc0ce]" />
+          <div className="flex items-center gap-2 px-4 py-2 rounded-full bg-[#1e2a35]/90 border border-[#dc2626]/35 shadow-md backdrop-blur-md">
+            <Building2 className="w-4 h-4 text-[#f87171]" />
             <span className="text-white font-semibold">100+ Active Sites</span>
             <span className="text-slate-400 hidden md:inline">Across Bengal</span>
           </div>
@@ -102,10 +102,10 @@ export default function HomeTestimonialsGlimpse() {
       {/* Edge-to-Edge Right-to-Left Luxury Scrolling Marquee */}
       <div className="relative z-10 w-full overflow-hidden py-4 select-none">
         {/* Left Gradient Fade Mask */}
-        <div className="pointer-events-none absolute inset-y-0 left-0 w-16 sm:w-36 md:w-56 bg-gradient-to-r from-[#131c25] via-[#131c25]/85 to-transparent z-20" />
+        <div className="pointer-events-none absolute inset-y-0 left-0 w-16 sm:w-36 md:w-56 bg-gradient-to-r from-[#101217] via-[#101217]/85 to-transparent z-20" />
 
         {/* Right Gradient Fade Mask */}
-        <div className="pointer-events-none absolute inset-y-0 right-0 w-16 sm:w-36 md:w-56 bg-gradient-to-l from-[#131c25] via-[#131c25]/85 to-transparent z-20" />
+        <div className="pointer-events-none absolute inset-y-0 right-0 w-16 sm:w-36 md:w-56 bg-gradient-to-l from-[#101217] via-[#101217]/85 to-transparent z-20" />
 
         {/* Animated Marquee Track */}
         <div className="luxury-marquee-track gap-6 sm:gap-8 px-4">
@@ -135,7 +135,7 @@ export default function HomeTestimonialsGlimpse() {
                   </div>
 
                   {item.industry && (
-                    <span className="px-3 py-1 rounded-full text-[10px] font-semibold tracking-wider uppercase bg-[#1f2b36] border border-[#6ea0ac]/35 text-[#8bc0ce] group-hover:border-amber-400/40 group-hover:text-amber-200 transition-colors">
+                    <span className="px-3 py-1 rounded-full text-[10px] font-semibold tracking-wider uppercase bg-[#161920] border border-[#dc2626]/35 text-[#f87171] group-hover:border-amber-400/40 group-hover:text-amber-200 transition-colors">
                       {item.industry}
                     </span>
                   )}
@@ -151,7 +151,7 @@ export default function HomeTestimonialsGlimpse() {
               <div className="pt-5 border-t border-slate-700/60 flex items-center justify-between gap-3">
                 <div className="flex items-center gap-3 min-w-0">
                   {/* Monogram Avatar */}
-                  <div className="w-12 h-12 rounded-full bg-gradient-to-br from-amber-500/25 via-slate-800 to-[#6ea0ac]/25 border border-amber-400/50 flex items-center justify-center text-amber-300 font-bold text-sm tracking-wider shadow-inner group-hover:scale-105 group-hover:border-amber-400 transition-all shrink-0">
+                  <div className="w-12 h-12 rounded-full bg-gradient-to-br from-amber-500/25 via-slate-800 to-[#dc2626]/25 border border-amber-400/50 flex items-center justify-center text-amber-300 font-bold text-sm tracking-wider shadow-inner group-hover:scale-105 group-hover:border-amber-400 transition-all shrink-0">
                     {item.initials || item.name.slice(0, 2).toUpperCase()}
                   </div>
 
@@ -163,7 +163,7 @@ export default function HomeTestimonialsGlimpse() {
                       {item.role}
                     </p>
                     <p className="text-[11px] sm:text-xs text-slate-400 flex items-center gap-1.5 mt-0.5 truncate">
-                      <Building2 className="w-3 h-3 text-[#8bc0ce] shrink-0" />
+                      <Building2 className="w-3 h-3 text-[#f87171] shrink-0" />
                       <span className="truncate">{item.organization}</span>
                       {item.location && (
                         <>
@@ -191,7 +191,7 @@ export default function HomeTestimonialsGlimpse() {
 
       <Container>
         {/* Luxury 4-Pillar Verification Guarantee Strip */}
-        <div className="mt-12 p-6 sm:p-8 rounded-3xl bg-gradient-to-r from-[#1c2630]/95 via-[#253443]/95 to-[#1c2630]/95 border border-[#6ea0ac]/35 shadow-2xl relative overflow-hidden">
+        <div className="mt-12 p-6 sm:p-8 rounded-3xl bg-gradient-to-r from-[#1c2630]/95 via-[#253443]/95 to-[#1c2630]/95 border border-[#dc2626]/35 shadow-2xl relative overflow-hidden">
           {/* Subtle Ambient Decorative Watermark */}
           <div className="absolute -right-8 -bottom-8 w-44 h-44 bg-amber-400/5 rounded-full blur-2xl pointer-events-none" />
 
@@ -214,7 +214,7 @@ export default function HomeTestimonialsGlimpse() {
 
             {/* Pillar 2 */}
             <div className="flex items-start gap-3.5">
-              <div className="w-10 h-10 rounded-2xl bg-[#6ea0ac]/15 border border-[#6ea0ac]/35 flex items-center justify-center text-[#8bc0ce] shrink-0 shadow-inner">
+              <div className="w-10 h-10 rounded-2xl bg-[#dc2626]/15 border border-[#dc2626]/35 flex items-center justify-center text-[#f87171] shrink-0 shadow-inner">
                 <Clock className="w-5 h-5" />
               </div>
               <div>

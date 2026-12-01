@@ -24,15 +24,15 @@ export default function HomeServicesGlimpse() {
       case "UserCheck":
         return <UserCheck className="w-5 h-5 text-amber-400" />;
       case "HeartPulse":
-        return <HeartPulse className="w-5 h-5 text-[#8bc0ce]" />;
+        return <HeartPulse className="w-5 h-5 text-[#f87171]" />;
       case "Sparkles":
         return <Sparkles className="w-5 h-5 text-amber-400" />;
       case "Warehouse":
-        return <Warehouse className="w-5 h-5 text-[#8bc0ce]" />;
+        return <Warehouse className="w-5 h-5 text-[#f87171]" />;
       case "Coffee":
         return <Coffee className="w-5 h-5 text-amber-400" />;
       case "Home":
-        return <Home className="w-5 h-5 text-[#8bc0ce]" />;
+        return <Home className="w-5 h-5 text-[#f87171]" />;
       default:
         return <Shield className="w-5 h-5 text-amber-400" />;
     }
@@ -42,7 +42,7 @@ export default function HomeServicesGlimpse() {
     <section className="py-20 sm:py-28 relative overflow-hidden">
       {/* Ambient background glow & luxury grid pattern */}
       <div className="absolute inset-0 security-pattern opacity-15 pointer-events-none"></div>
-      <div className="absolute top-1/3 left-1/2 -translate-x-1/2 w-[700px] sm:w-[1000px] h-[400px] bg-[#6ea0ac]/10 rounded-full blur-[160px] pointer-events-none -z-10"></div>
+      <div className="absolute top-1/3 left-1/2 -translate-x-1/2 w-[700px] sm:w-[1000px] h-[400px] bg-[#dc2626]/10 rounded-full blur-[160px] pointer-events-none -z-10"></div>
       <div className="absolute -bottom-20 right-10 w-96 h-96 bg-amber-500/5 rounded-full blur-[140px] pointer-events-none -z-10"></div>
 
       <Container className="relative z-10">
@@ -103,7 +103,7 @@ export default function HomeServicesGlimpse() {
                 <div>
                   {/* Icon & Title Header */}
                   <div className="flex items-center gap-3.5 mb-3.5">
-                    <div className="p-2.5 rounded-xl bg-gradient-to-br from-slate-800 to-slate-900 border border-[#6ea0ac]/40 group-hover:border-amber-400/60 group-hover:from-amber-500/20 group-hover:to-slate-900 shadow-md group-hover:shadow-[0_0_20px_rgba(245,158,11,0.25)] transition-all duration-300 shrink-0">
+                    <div className="p-2.5 rounded-xl bg-gradient-to-br from-slate-800 to-slate-900 border border-[#dc2626]/40 group-hover:border-amber-400/60 group-hover:from-amber-500/20 group-hover:to-slate-900 shadow-md group-hover:shadow-[0_0_20px_rgba(245,158,11,0.25)] transition-all duration-300 shrink-0">
                       {getIcon(service.icon)}
                     </div>
                     <h3
@@ -140,7 +140,7 @@ export default function HomeServicesGlimpse() {
                     <ArrowRight className="w-3.5 h-3.5 group-hover/btn:translate-x-1 transition-transform" />
                   </Link>
 
-                  <span className="text-[10px] uppercase font-bold tracking-widest text-[#8bc0ce]/80 px-2 py-0.5 rounded-md bg-slate-800/60 border border-slate-700/60">
+                  <span className="text-[10px] uppercase font-bold tracking-widest text-[#f87171]/80 px-2 py-0.5 rounded-md bg-slate-800/60 border border-slate-700/60">
                     Kolkata &amp; WB
                   </span>
                 </div>

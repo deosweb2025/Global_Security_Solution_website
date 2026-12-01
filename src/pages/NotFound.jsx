@@ -7,12 +7,12 @@ export default function NotFound() {
   return (
     <main className="min-h-[80vh] flex items-center justify-center py-24 relative security-pattern">
       <Container className="text-center relative z-10">
-        <div className="max-w-xl mx-auto p-8 sm:p-12 rounded-3xl glass-card border border-[#6ea0ac]/35 shadow-2xl">
-          <div className="w-16 h-16 mx-auto mb-6 rounded-2xl bg-[#273847] border border-[#6ea0ac]/30 flex items-center justify-center text-amber-400">
+        <div className="max-w-xl mx-auto p-8 sm:p-12 rounded-3xl glass-card border border-[#dc2626]/35 shadow-2xl">
+          <div className="w-16 h-16 mx-auto mb-6 rounded-2xl bg-[#273847] border border-[#dc2626]/30 flex items-center justify-center text-amber-400">
             <ShieldAlert className="w-8 h-8" />
           </div>
 
-          <span className="text-xs font-bold uppercase tracking-widest text-[#8bc0ce] block mb-2">
+          <span className="text-xs font-bold uppercase tracking-widest text-[#f87171] block mb-2">
             Perimeter Security Alert
           </span>
 

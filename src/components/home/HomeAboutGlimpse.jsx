@@ -43,9 +43,9 @@ export default function HomeAboutGlimpse() {
   ];
 
   return (
-    <section className="py-24 sm:py-32 relative bg-gradient-to-b from-[#1b252f] via-[#243340] to-[#1f2b36] border-y border-[#6ea0ac]/25 overflow-hidden">
+    <section className="py-24 sm:py-32 relative bg-gradient-to-b from-[#15181f] via-[#181b22] to-[#161920] border-y border-[#dc2626]/25 overflow-hidden">
       {/* Luxury Ambient Glows */}
-      <div className="absolute top-1/4 -left-32 w-96 h-96 bg-[#6ea0ac]/15 rounded-full blur-[120px] pointer-events-none"></div>
+      <div className="absolute top-1/4 -left-32 w-96 h-96 bg-[#dc2626]/15 rounded-full blur-[120px] pointer-events-none"></div>
       <div className="absolute bottom-1/4 -right-32 w-96 h-96 bg-amber-500/10 rounded-full blur-[120px] pointer-events-none"></div>
       <div className="absolute inset-0 security-pattern opacity-15 pointer-events-none"></div>
 
@@ -61,7 +61,7 @@ export default function HomeAboutGlimpse() {
             className="lg:col-span-6 relative pb-10 sm:pb-12 pr-4 sm:pr-8 max-w-lg lg:max-w-none mx-auto lg:mx-0 w-full"
           >
             {/* Primary Visual Showcase Card (Clean full-bleed photographic card) */}
-            <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden border border-[#6ea0ac]/45 shadow-[0_25px_60px_rgba(0,0,0,0.65)] bg-slate-950 aspect-[4/5] group">
+            <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden border border-[#dc2626]/45 shadow-[0_25px_60px_rgba(0,0,0,0.65)] bg-slate-950 aspect-[4/5] group">
               <img
                 src={aboutMain}
                 alt="Global Security Solution elite uniformed security officers"
@@ -77,7 +77,7 @@ export default function HomeAboutGlimpse() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6, delay: 0.2 }}
-              className="absolute -bottom-3 -right-2 sm:-bottom-4 sm:-right-4 lg:-right-6 z-20 w-[56%] sm:w-64 md:w-72 aspect-[4/3] rounded-xl sm:rounded-2xl overflow-hidden border-2 border-[#6ea0ac]/60 shadow-[0_20px_50px_rgba(0,0,0,0.85)] bg-slate-950 group"
+              className="absolute -bottom-3 -right-2 sm:-bottom-4 sm:-right-4 lg:-right-6 z-20 w-[56%] sm:w-64 md:w-72 aspect-[4/3] rounded-xl sm:rounded-2xl overflow-hidden border-2 border-[#dc2626]/60 shadow-[0_20px_50px_rgba(0,0,0,0.85)] bg-slate-950 group"
             >
               <img
                 src={aboutSecondary}
@@ -98,7 +98,7 @@ export default function HomeAboutGlimpse() {
             className="lg:col-span-6 flex flex-col items-start pt-6 lg:pt-0"
           >
             {/* Elegant Micro-Badge */}
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-900/80 border border-[#6ea0ac]/35 text-xs font-semibold text-[#8bc0ce] mb-4 backdrop-blur-md shadow-sm">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-900/80 border border-[#dc2626]/35 text-xs font-semibold text-[#f87171] mb-4 backdrop-blur-md shadow-sm">
               <span className="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
               <span className="uppercase tracking-widest text-[11px]">About Our Agency</span>
             </div>
@@ -130,13 +130,13 @@ export default function HomeAboutGlimpse() {
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
                     transition={{ duration: 0.4, delay: idx * 0.1 }}
-                    className="p-4 rounded-2xl bg-slate-900/70 border border-[#6ea0ac]/25 hover:border-amber-500/50 hover:bg-[#253645]/80 transition-all duration-300 group shadow-md"
+                    className="p-4 rounded-2xl bg-slate-900/70 border border-[#dc2626]/25 hover:border-amber-500/50 hover:bg-[#253645]/80 transition-all duration-300 group shadow-md"
                   >
                     <div className="flex items-center justify-between mb-2.5">
                       <div className="p-2 rounded-xl bg-[#283b4c] text-amber-400 group-hover:bg-amber-500 group-hover:text-slate-950 transition-colors shadow-sm">
                         <IconComponent className="w-4 h-4" />
                       </div>
-                      <span className="text-[10px] font-bold uppercase tracking-wider text-[#8bc0ce] bg-slate-950/80 px-2 py-0.5 rounded-md border border-slate-700/60">
+                      <span className="text-[10px] font-bold uppercase tracking-wider text-[#f87171] bg-slate-950/80 px-2 py-0.5 rounded-md border border-slate-700/60">
                         {item.badge}
                       </span>
                     </div>
@@ -191,7 +191,7 @@ export default function HomeAboutGlimpse() {
 
               <a
                 href={`tel:${siteData.contact.primaryPhone}`}
-                className="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl text-xs sm:text-sm font-semibold text-slate-200 bg-slate-900/80 hover:bg-[#2b3e4f] border border-[#6ea0ac]/40 hover:text-white transition-all backdrop-blur-md"
+                className="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl text-xs sm:text-sm font-semibold text-slate-200 bg-slate-900/80 hover:bg-[#2b3e4f] border border-[#dc2626]/40 hover:text-white transition-all backdrop-blur-md"
               >
                 <Phone className="w-4 h-4 text-amber-400" />
                 <span>Call: {siteData.contact.displayPhones[0]}</span>

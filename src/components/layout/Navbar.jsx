@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { Link, NavLink } from "react-router-dom";
 import { siteData } from "../../data/siteData";
-import { Shield, Phone, Menu, X } from "lucide-react";
+import { Phone, Menu, X } from "lucide-react";
 import Container from "../common/Container";
 import WhatsAppIcon from "../common/WhatsAppIcon";
 
@@ -23,20 +23,22 @@ export default function Navbar() {
     <header className="fixed top-0 left-0 right-0 z-50">
       {/* Main Luxury Navigation Bar */}
       <nav
-        className={`w-full transition-all duration-300 ${
-          scrolled
-            ? "bg-[#141d26]/95 backdrop-blur-2xl shadow-[0_16px_40px_rgba(8,12,18,0.85)] border-b border-[#6ea0ac]/35 py-3 sm:py-3.5"
-            : "bg-[#17222c]/90 backdrop-blur-xl border-b border-[#6ea0ac]/25 py-4 sm:py-4.5"
-        }`}
+        className={`w-full transition-all duration-300 ${scrolled
+            ? "bg-[#0d0f13]/95 backdrop-blur-2xl shadow-[0_16px_40px_rgba(0,0,0,0.9)] border-b border-amber-500/30 py-3 sm:py-3.5"
+            : "bg-[#111318]/90 backdrop-blur-xl border-b border-amber-500/15 py-4 sm:py-4.5"
+          }`}
       >
         <Container className="flex items-center justify-between">
           {/* Logo & Brand Identity */}
-          <Link to="/" onClick={closeMenu} className="flex items-center gap-3.5 group">
-            {/* Custom Luxury Security Crest */}
-            <div className="relative w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-gradient-to-br from-amber-400 via-[#6ea0ac] to-slate-900 p-[1.5px] shadow-[0_0_20px_rgba(245,158,11,0.25)] group-hover:shadow-[0_0_30px_rgba(245,158,11,0.5)] transition-all duration-300">
-              <div className="w-full h-full bg-gradient-to-b from-[#1b2733] to-[#111922] rounded-[14px] flex items-center justify-center relative overflow-hidden">
-                <Shield className="w-6 h-6 text-amber-400 group-hover:scale-110 transition-transform duration-300" />
-                <div className="absolute inset-0 bg-gradient-to-tr from-transparent via-[#8bc0ce]/20 to-transparent pointer-events-none"></div>
+          <Link to="/" onClick={closeMenu} className="flex items-center gap-3 group">
+            {/* Official GSS Business Logo */}
+            <div className="relative h-10 sm:h-11 w-20 sm:w-22 rounded-xl bg-gradient-to-br from-amber-400 via-[#dc2626] to-red-600 p-[1.5px] shadow-[0_0_20px_rgba(245,158,11,0.25)] group-hover:shadow-[0_0_30px_rgba(245,158,11,0.5)] transition-all duration-300 shrink-0">
+              <div className="w-full h-full bg-[#141414] rounded-[10px] overflow-hidden flex items-center justify-center p-0.5">
+                <img
+                  src="/logo.jpeg"
+                  alt="Global Security Solution Official Logo"
+                  className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300"
+                />
               </div>
             </div>
 
@@ -62,10 +64,9 @@ export default function Navbar() {
                 key={item.path}
                 to={item.path}
                 className={({ isActive }) =>
-                  `relative py-1 text-sm font-semibold tracking-wide transition-all duration-200 ${
-                    isActive
-                      ? "text-amber-400"
-                      : "text-slate-200 hover:text-amber-300"
+                  `relative py-1 text-sm font-semibold tracking-wide transition-all duration-200 ${isActive
+                    ? "text-amber-400"
+                    : "text-slate-200 hover:text-amber-300"
                   }`
                 }
               >
@@ -98,7 +99,7 @@ export default function Navbar() {
           <button
             type="button"
             onClick={() => setIsOpen(!isOpen)}
-            className="lg:hidden p-2.5 rounded-xl bg-slate-800/90 text-slate-200 hover:text-white border border-[#6ea0ac]/40 focus:outline-none focus:ring-2 focus:ring-amber-400 shadow-md transition-all"
+            className="lg:hidden p-2.5 rounded-xl bg-slate-800/90 text-slate-200 hover:text-white border border-[#dc2626]/40 focus:outline-none focus:ring-2 focus:ring-amber-400 shadow-md transition-all"
             aria-label="Toggle navigation menu"
           >
             {isOpen ? <X className="w-6 h-6 text-amber-400" /> : <Menu className="w-6 h-6" />}
@@ -108,7 +109,7 @@ export default function Navbar() {
 
       {/* Mobile Drawer Menu */}
       {isOpen && (
-        <div className="lg:hidden bg-[#141d26]/98 border-b border-[#6ea0ac]/40 backdrop-blur-2xl px-5 pt-4 pb-7 shadow-2xl animate-in slide-in-from-top duration-300">
+        <div className="lg:hidden bg-[#111318]/98 border-b border-[#dc2626]/40 backdrop-blur-2xl px-5 pt-4 pb-7 shadow-2xl animate-in slide-in-from-top duration-300">
           <div className="flex flex-col gap-1.5 mb-5">
             {siteData.navigation.map((item) => (
               <NavLink
@@ -116,10 +117,9 @@ export default function Navbar() {
                 to={item.path}
                 onClick={closeMenu}
                 className={({ isActive }) =>
-                  `px-4 py-3 rounded-xl text-sm font-medium transition-all ${
-                    isActive
-                      ? "text-amber-400 bg-slate-800/80 border-l-4 border-amber-400 shadow-md font-bold"
-                      : "text-slate-200 hover:text-white hover:bg-slate-800/50"
+                  `px-4 py-3 rounded-xl text-sm font-medium transition-all ${isActive
+                    ? "text-amber-400 bg-slate-800/80 border-l-4 border-amber-400 shadow-md font-bold"
+                    : "text-slate-200 hover:text-white hover:bg-slate-800/50"
                   }`
                 }
               >

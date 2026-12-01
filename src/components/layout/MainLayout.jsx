@@ -6,7 +6,7 @@ import ScrollToTop from "../common/ScrollToTop";
 
 export default function MainLayout() {
   return (
-    <div className="min-h-screen flex flex-col bg-[#24303c] text-slate-100 selection:bg-[#6ea0ac] selection:text-white font-sans">
+    <div className="min-h-screen flex flex-col bg-[#12141a] text-slate-100 selection:bg-[#dc2626] selection:text-white font-sans">
       <ScrollToTop />
       <Navbar />
       <div className="flex-1 w-full">

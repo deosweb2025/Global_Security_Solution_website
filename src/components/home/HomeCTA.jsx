@@ -21,7 +21,7 @@ import {
 
 export default function HomeCTA() {
   return (
-    <section className="py-20 sm:py-28 relative overflow-hidden border-t border-[#6ea0ac]/25">
+    <section className="py-20 sm:py-28 relative overflow-hidden border-t border-[#dc2626]/25">
       {/* ============================================================== */}
       {/* BESPOKE LUXURY BACKGROUND ONLY FOR THIS SECTION                */}
       {/* Combines high-res architectural depth, tactical honeycomb SVG  */}
@@ -37,7 +37,7 @@ export default function HomeCTA() {
         />
 
         {/* Deep Obsidian Multi-Tone Slate Gradient Mask */}
-        <div className="absolute inset-0 bg-gradient-to-b from-[#131c24]/96 via-[#18232e]/92 to-[#0f161e]/98 mix-blend-multiply" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#101217]/96 via-[#14171d]/92 to-[#0c0e13]/98 mix-blend-multiply" />
 
         {/* Bespoke Honeycomb Tactical Security Texture Overlay */}
         <div
@@ -51,7 +51,7 @@ export default function HomeCTA() {
 
         {/* Cinematic Ambient Gold and Cyan Radial Glow Flares */}
         <div className="absolute -top-32 left-1/4 w-[650px] h-[500px] bg-amber-500/12 rounded-full blur-[140px]" />
-        <div className="absolute -bottom-32 right-1/4 w-[650px] h-[500px] bg-[#6ea0ac]/18 rounded-full blur-[160px]" />
+        <div className="absolute -bottom-32 right-1/4 w-[650px] h-[500px] bg-[#dc2626]/18 rounded-full blur-[160px]" />
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[850px] h-[450px] bg-sky-500/8 rounded-full blur-[180px]" />
       </div>
 
@@ -73,7 +73,7 @@ export default function HomeCTA() {
           {/* ============================================================== */}
           {/* LEFT: Ultra-Luxury Contact & Quick Deployment Hub              */}
           {/* ============================================================== */}
-          <div className="lg:col-span-5 flex flex-col justify-between p-6 sm:p-9 rounded-3xl border border-[#6ea0ac]/40 hover:border-amber-400/60 shadow-[0_30px_70px_-15px_rgba(0,0,0,0.92),0_0_35px_rgba(110,160,172,0.18)] bg-gradient-to-b from-[#1d2936]/95 via-[#16212b]/96 to-[#10171f]/99 backdrop-blur-2xl relative overflow-hidden transition-all duration-500 group">
+          <div className="lg:col-span-5 flex flex-col justify-between p-6 sm:p-9 rounded-3xl border border-[#dc2626]/40 hover:border-amber-400/60 shadow-[0_30px_70px_-15px_rgba(0,0,0,0.92),0_0_35px_rgba(110,160,172,0.18)] bg-gradient-to-b from-[#1d2936]/95 via-[#12141a]/96 to-[#0d0f13]/99 backdrop-blur-2xl relative overflow-hidden transition-all duration-500 group">
             {/* Ambient Corner Accent Glow */}
             <div className="absolute -top-16 -right-16 w-44 h-44 bg-amber-400/10 rounded-full blur-2xl pointer-events-none group-hover:bg-amber-400/20 transition-all" />
 
@@ -129,22 +129,22 @@ export default function HomeCTA() {
                 {/* Secondary Operational Line (Cyan Luxury Card) */}
                 <a
                   href={`tel:${siteData.contact.secondaryPhone}`}
-                  className="flex items-center justify-between p-4 rounded-2xl bg-gradient-to-r from-[#6ea0ac]/15 via-[#23313e]/90 to-[#19242e] hover:from-[#6ea0ac]/25 hover:via-[#2b3c4c] border border-[#6ea0ac]/45 hover:border-[#8bc0ce] shadow-md hover:shadow-[0_10px_25px_rgba(110,160,172,0.25)] hover:-translate-y-0.5 transition-all group/call"
+                  className="flex items-center justify-between p-4 rounded-2xl bg-gradient-to-r from-[#dc2626]/15 via-[#23313e]/90 to-[#19242e] hover:from-[#dc2626]/25 hover:via-[#2b3c4c] border border-[#dc2626]/45 hover:border-[#f87171] shadow-md hover:shadow-[0_10px_25px_rgba(110,160,172,0.25)] hover:-translate-y-0.5 transition-all group/call"
                 >
                   <div className="flex items-center gap-3.5">
-                    <div className="w-11 h-11 rounded-xl bg-gradient-to-br from-[#6ea0ac]/30 to-[#4a7280]/20 text-[#8bc0ce] border border-[#6ea0ac]/50 flex items-center justify-center shadow-inner group-hover/call:scale-105 transition-transform">
-                      <Phone className="w-5 h-5 fill-[#6ea0ac]/30" />
+                    <div className="w-11 h-11 rounded-xl bg-gradient-to-br from-[#dc2626]/30 to-[#4a7280]/20 text-[#f87171] border border-[#dc2626]/50 flex items-center justify-center shadow-inner group-hover/call:scale-105 transition-transform">
+                      <Phone className="w-5 h-5 fill-[#dc2626]/30" />
                     </div>
                     <div>
-                      <div className="text-[10px] text-[#8bc0ce] uppercase font-bold tracking-wider">
+                      <div className="text-[10px] text-[#f87171] uppercase font-bold tracking-wider">
                         Field Supervisor &amp; Booking Line
                       </div>
-                      <div className="text-base sm:text-lg font-black text-white group-hover/call:text-[#8bc0ce] transition-colors tracking-wide">
+                      <div className="text-base sm:text-lg font-black text-white group-hover/call:text-[#f87171] transition-colors tracking-wide">
                         +91 {siteData.contact.secondaryPhone}
                       </div>
                     </div>
                   </div>
-                  <span className="px-3 py-1.5 rounded-full text-[11px] font-bold tracking-wider uppercase bg-[#6ea0ac] text-slate-950 shadow-md group-hover/call:bg-[#8bc0ce] transition-colors">
+                  <span className="px-3 py-1.5 rounded-full text-[11px] font-bold tracking-wider uppercase bg-[#dc2626] text-slate-950 shadow-md group-hover/call:bg-[#f87171] transition-colors">
                     Call Now
                   </span>
                 </a>
@@ -165,7 +165,7 @@ export default function HomeCTA() {
                       {siteData.location.address}
                     </div>
                     <div className="text-[11px] text-slate-400 mt-1 flex items-center gap-1">
-                      <Building className="w-3 h-3 text-[#8bc0ce] shrink-0" />
+                      <Building className="w-3 h-3 text-[#f87171] shrink-0" />
                       <span>Near Kestopur VIP Road &amp; Baguiati Main Flyover</span>
                     </div>
                   </div>
@@ -201,7 +201,7 @@ export default function HomeCTA() {
 
                 <Link
                   to="/contact"
-                  className="flex-1 inline-flex items-center justify-center gap-1.5 py-3 px-4 rounded-xl text-xs font-bold uppercase tracking-wider bg-[#263746] hover:bg-[#32495d] text-white border border-[#6ea0ac]/50 hover:border-amber-400/50 shadow-md transition-all active:scale-95"
+                  className="flex-1 inline-flex items-center justify-center gap-1.5 py-3 px-4 rounded-xl text-xs font-bold uppercase tracking-wider bg-[#263746] hover:bg-[#32495d] text-white border border-[#dc2626]/50 hover:border-amber-400/50 shadow-md transition-all active:scale-95"
                 >
                   <span>Full Directory</span>
                   <ArrowRight className="w-3.5 h-3.5 text-amber-400" />
@@ -213,12 +213,12 @@ export default function HomeCTA() {
           {/* ============================================================== */}
           {/* RIGHT: High-Tech Live Interactive Tactical Map Display         */}
           {/* ============================================================== */}
-          <div className="lg:col-span-7 rounded-3xl overflow-hidden border-2 border-[#6ea0ac]/45 hover:border-amber-400/60 shadow-[0_30px_70px_rgba(0,0,0,0.9)] relative min-h-[460px] sm:min-h-[530px] bg-slate-950 group flex flex-col transition-all duration-500">
+          <div className="lg:col-span-7 rounded-3xl overflow-hidden border-2 border-[#dc2626]/45 hover:border-amber-400/60 shadow-[0_30px_70px_rgba(0,0,0,0.9)] relative min-h-[460px] sm:min-h-[530px] bg-slate-950 group flex flex-col transition-all duration-500">
             {/* Tactical Corner HUD Accents */}
             <div className="absolute top-2.5 left-2.5 w-4 h-4 border-t-2 border-l-2 border-amber-400/80 z-20 pointer-events-none" />
             <div className="absolute top-2.5 right-2.5 w-4 h-4 border-t-2 border-r-2 border-amber-400/80 z-20 pointer-events-none" />
-            <div className="absolute bottom-2.5 left-2.5 w-4 h-4 border-b-2 border-l-2 border-[#6ea0ac]/80 z-20 pointer-events-none" />
-            <div className="absolute bottom-2.5 right-2.5 w-4 h-4 border-b-2 border-r-2 border-[#6ea0ac]/80 z-20 pointer-events-none" />
+            <div className="absolute bottom-2.5 left-2.5 w-4 h-4 border-b-2 border-l-2 border-[#dc2626]/80 z-20 pointer-events-none" />
+            <div className="absolute bottom-2.5 right-2.5 w-4 h-4 border-b-2 border-r-2 border-[#dc2626]/80 z-20 pointer-events-none" />
 
             {/* Embedded Live Google Maps */}
             <iframe
