@@ -102,7 +102,7 @@ export default function Gallery() {
           <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-6 text-xs text-slate-300 font-medium mb-10 -mt-4 sm:-mt-6">
             <span className="flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-900/80 border border-[#6ea0ac]/30 backdrop-blur-md">
               <CheckCircle2 className="w-3.5 h-3.5 text-amber-400" />
-              15+ Authentic Field Records
+              {siteData.gallery.length} Authentic Field Records
             </span>
             <span className="flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-900/80 border border-[#6ea0ac]/30 backdrop-blur-md">
               <Eye className="w-3.5 h-3.5 text-[#8bc0ce]" />

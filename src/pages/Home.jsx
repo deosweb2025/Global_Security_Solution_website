@@ -1,4 +1,5 @@
 import Hero from "../components/home/Hero";
+import HomeClientsMarquee from "../components/home/HomeClientsMarquee";
 import HomeAboutGlimpse from "../components/home/HomeAboutGlimpse";
 import HomeServicesGlimpse from "../components/home/HomeServicesGlimpse";
 import HomeGalleryGlimpse from "../components/home/HomeGalleryGlimpse";
@@ -9,6 +10,7 @@ export default function Home() {
   return (
     <main>
       <Hero />
+      <HomeClientsMarquee />
       <HomeAboutGlimpse />
       <HomeServicesGlimpse />
       <HomeGalleryGlimpse />

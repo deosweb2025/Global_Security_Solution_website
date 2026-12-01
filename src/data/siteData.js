@@ -4,7 +4,6 @@
 import pic1 from '../assets/images/pic1.jpeg';
 import pic2 from '../assets/images/pic2.jpeg';
 import pic3 from '../assets/images/pic3.jpeg';
-import pic4 from '../assets/images/pic4.jpeg';
 import pic5 from '../assets/images/pic5.jpeg';
 import pic6 from '../assets/images/pic6.jpeg';
 import pic7 from '../assets/images/pic7.jpeg';
@@ -12,16 +11,39 @@ import pic8 from '../assets/images/pic8.jpeg';
 import pic9 from '../assets/images/pic9.jpeg';
 import pic10 from '../assets/images/pic10.jpeg';
 import pic11 from '../assets/images/pic11.jpeg';
-import pic12 from '../assets/images/pic12.jpeg';
 import pic13 from '../assets/images/pic13.jpeg';
 import pic14 from '../assets/images/pic14.jpeg';
 import pic15 from '../assets/images/pic15.jpeg';
+import pic16 from '../assets/images/pic16.jpeg';
+import pic17 from '../assets/images/pic17.jpeg';
+import pic18 from '../assets/images/pic18.jpeg';
+import pic19 from '../assets/images/pic19.jpeg';
+import pic20 from '../assets/images/pic20.jpeg';
+import pic21 from '../assets/images/pic21.jpeg';
+import pic22 from '../assets/images/pic22.jpeg';
+import pic23 from '../assets/images/pic23.jpeg';
+import pic24 from '../assets/images/pic24.jpeg';
 
 import hero1 from '../assets/images/hero1.jpg';
 import hero2 from '../assets/images/hero2.jpg';
 import hero3 from '../assets/images/hero3.jpg';
 import aboutMain from '../assets/images/about_main.jpg';
 import aboutSecondary from '../assets/images/about_secondary.jpg';
+
+import clientKidzee from '../assets/images/clients/kidzee.jpg';
+import clientSamyukta from '../assets/images/clients/samyukta.jpg';
+import clientShpl from '../assets/images/clients/shpl.jpg';
+import clientShyamFerro from '../assets/images/clients/shyam_ferro.jpg';
+import clientIndiaRestaurant from '../assets/images/clients/india_restaurant.jpg';
+import clientRoyalCrown from '../assets/images/clients/royal_crown.jpg';
+import clientGetwell from '../assets/images/clients/getwell.jpg';
+import clientNutrilife from '../assets/images/clients/nutrilife.jpg';
+import clientUjiban from '../assets/images/clients/ujiban.jpg';
+import clientSikaria from '../assets/images/clients/sikaria.jpg';
+import clientBstar from '../assets/images/clients/bstar.jpg';
+import clientGoodace from '../assets/images/clients/goodace.jpg';
+import clientShiraz from '../assets/images/clients/shiraz.jpg';
+import clientPalms from '../assets/images/clients/palms.jpg';
 
 export const siteData = {
   company: {
@@ -168,7 +190,7 @@ export const siteData = {
       fullDesc: "Healthcare facilities demand compassionate, hygienic, and patient-centered manpower. Our trained ward boys and attendants assist medical teams in patient transfers, bed management, wheelchair navigation, and ward sanitation.",
       icon: "HeartPulse",
       features: ["24x7 Emergency Ward Assistance", "Patient Mobility & Bed Transfer", "Hygienic Uniforms & Mask Etiquette", "Coordinated Hospital Support"],
-      image: pic4,
+      image: pic18,
       category: "Healthcare"
     },
     {
@@ -188,7 +210,7 @@ export const siteData = {
       fullDesc: "Support your food & beverage, hotel & banquet, and corporate operations with polite, energetic service boys and Kitchen Stewarding Team (KST) personnel trained in catering hygiene, pantry management, and fast guest assistance.",
       icon: "Coffee",
       features: ["Corporate Office Pantry Staff", "Restaurant & Banquet Stewards", "Fast Table & Cutlery Turnaround", "Professional Grooming Standards"],
-      image: pic12,
+      image: pic16,
       category: "Hotels & Events"
     },
     {
@@ -198,7 +220,7 @@ export const siteData = {
       fullDesc: "Industrial manufacturing plants and storage warehouses (go-downs) face constant risks of theft, cargo pilferage, and unauthorized trespassing. We enforce tight weighbridge checks, invoice tallying, vehicle inspection, and perimeter night watches.",
       icon: "Warehouse",
       features: ["Material Inward/Outward Gate Logs", "Truck & Container Inspection", "Night Watchman Patrols", "Loss Prevention & Inventory Audits"],
-      image: pic15,
+      image: pic24,
       category: "Industrial"
     },
     {
@@ -274,7 +296,7 @@ export const siteData = {
       id: 8,
       title: "24/7 Emergency Ward Hospital Security",
       category: "Healthcare",
-      image: pic4,
+      image: pic20,
       description: "Uniformed security guard maintaining 24/7 order and security in active emergency hospital premises.",
       alt: "Hospital emergency security guard"
     },
@@ -319,14 +341,6 @@ export const siteData = {
       alt: "Security officers at glass doors"
     },
     {
-      id: 14,
-      title: "Certified Hospital Attendants & Ward Staff",
-      category: "Healthcare",
-      image: pic12,
-      description: "Hospital & medical patient care attendants in hygienic uniforms with official GSS identification cards and lanyards.",
-      alt: "Hospital ward attendants"
-    },
-    {
       id: 15,
       title: "Official GSS Business & Accreditation Card",
       category: "Accreditation",
@@ -335,12 +349,12 @@ export const siteData = {
       alt: "Global Security Solution business card"
     },
     {
-      id: 16,
-      title: "Female Security Supervisor in Official Uniform",
+      id: 26,
+      title: "Female Security Supervisor with Tactical Radio",
       category: "Guarding",
-      image: pic13,
-      description: "Disciplined uniform inspection portrait showing crisp shoulder epaulets, GSS crest, and duty lanyard.",
-      alt: "Female security supervisor"
+      image: pic23,
+      description: "Trained female security supervisor equipped with wireless radio comms, GSS badge, and official uniform.",
+      alt: "Female security supervisor with wireless radio"
     },
     {
       id: 17,
@@ -357,6 +371,78 @@ export const siteData = {
       image: pic15,
       description: "Veteran security guard stationed at commercial boutique entrance with fire extinguisher safety equipment.",
       alt: "Senior security guard on duty"
+    },
+    {
+      id: 19,
+      title: "Hospital Housekeeping & Ward Support Staff",
+      category: "Facility",
+      image: pic16,
+      description: "Trained female housekeeping and hospital support personnel in official GSS uniforms with verified ID lanyards.",
+      alt: "GSS female housekeeping and ward support staff"
+    },
+    {
+      id: 20,
+      title: "Uniformed GSS Security Guard Squad",
+      category: "Guarding",
+      image: pic17,
+      description: "Disciplined team of 6 male and female security officers in full GSS uniform, caps, red lanyards, and official ID badges.",
+      alt: "GSS male and female security squad in uniform"
+    },
+    {
+      id: 21,
+      title: "Hospital Ward Attendants & Patient Care Team",
+      category: "Healthcare",
+      image: pic18,
+      description: "Dedicated hospital ward boys and female patient care attendants in hygienic medical scrubs with GSS identification.",
+      alt: "GSS hospital ward attendants in medical scrubs"
+    },
+    {
+      id: 22,
+      title: "24/7 Emergency Ward Sanitization Crew",
+      category: "Facility",
+      image: pic19,
+      description: "Medical-grade housekeeping and sanitization specialists maintaining sterile hospital emergency corridors round the clock.",
+      alt: "Hospital emergency ward housekeeping staff"
+    },
+    {
+      id: 23,
+      title: "Integrated Hospital Security & Cleaning Team",
+      category: "Healthcare",
+      image: pic20,
+      description: "Coordinated deployment of uniformed GSS security guards alongside facility housekeeping staff inside an active emergency ward.",
+      alt: "Integrated security and housekeeping team in hospital"
+    },
+    {
+      id: 24,
+      title: "Residential & Commercial Guard Contingent",
+      category: "Guarding",
+      image: pic21,
+      description: "9-member uniformed security contingent lined up for shift inspection and post assignment.",
+      alt: "9-member GSS security guard contingent"
+    },
+    {
+      id: 25,
+      title: "Senior Security Officer in Charcoal GSS Uniform",
+      category: "Guarding",
+      image: pic22,
+      description: "Full-uniform portrait of a senior GSS security officer wearing the official charcoal uniform, red lanyard, and security belt.",
+      alt: "Senior GSS security officer portrait"
+    },
+    {
+      id: 16,
+      title: "Female Security Supervisor in Official Uniform",
+      category: "Guarding",
+      image: pic13,
+      description: "Disciplined uniform inspection portrait showing crisp shoulder epaulets, GSS crest, and duty lanyard.",
+      alt: "Female security supervisor"
+    },
+    {
+      id: 27,
+      title: "Industrial & Factory Security Squad",
+      category: "Specialized",
+      image: pic24,
+      description: "8-member GSS industrial security force deployed for factory gate control, warehouse protection, and perimeter vigilance.",
+      alt: "GSS industrial and factory security squad"
     }
   ],
 
@@ -456,5 +542,22 @@ export const siteData = {
       question: "Do you offer combined security and housekeeping / ward attendant packages?",
       answer: "Yes, we specialize in comprehensive facility management packages combining security guards, cleaning/housekeeping staff, pantry service boys, and hospital ward attendants under unified management."
     }
+  ],
+
+  clients: [
+    { id: 1, name: "Getwell Hospital", sector: "Healthcare", logo: clientGetwell, darkBg: false, fullBleed: false },
+    { id: 2, name: "Royal Crown Hotel", sector: "Luxury Hotel", logo: clientRoyalCrown, darkBg: true, fullBleed: true },
+    { id: 3, name: "Shiraz Golden Restaurant", sector: "Fine Dining", logo: clientShiraz, darkBg: false, fullBleed: true },
+    { id: 4, name: "Samyukta Healthcare", sector: "Healthcare", logo: clientSamyukta, darkBg: false, fullBleed: false },
+    { id: 5, name: "Shyam Ferro Alloys Ltd", sector: "Industrial", logo: clientShyamFerro, darkBg: false, fullBleed: false },
+    { id: 6, name: "Ujiban Multi Speciality", sector: "Healthcare", logo: clientUjiban, darkBg: false, fullBleed: false },
+    { id: 7, name: "Palms Kitchen & Bar", sector: "Airport Dining", logo: clientPalms, darkBg: true, fullBleed: true },
+    { id: 8, name: "India Restaurant", sector: "Fine Dining", logo: clientIndiaRestaurant, darkBg: false, fullBleed: false },
+    { id: 9, name: "Goodace Hospital", sector: "Healthcare", logo: clientGoodace, darkBg: false, fullBleed: false },
+    { id: 10, name: "Sikaria Mega Foodpark", sector: "Industrial Park", logo: clientSikaria, darkBg: false, fullBleed: true },
+    { id: 11, name: "Nutrilife Solution Pvt. Ltd.", sector: "ISO Certified Corp", logo: clientNutrilife, darkBg: true, fullBleed: true },
+    { id: 12, name: "Kidzee Pre-School", sector: "Education", logo: clientKidzee, darkBg: false, fullBleed: false },
+    { id: 13, name: "SHPL", sector: "Corporate", logo: clientShpl, darkBg: false, fullBleed: false },
+    { id: 14, name: "Bstar / PJ Group", sector: "FMCG & Beverage", logo: clientBstar, darkBg: true, fullBleed: true },
   ]
 };
