@@ -54,6 +54,9 @@ export default function Navbar() {
                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
                 <span className="text-slate-400 text-[9px] font-medium tracking-normal normal-case">Kolkata</span>
               </span>
+              <span className="text-[9px] sm:text-[10px] text-amber-200/85 font-medium tracking-wide mt-0.5">
+                Always Feel Safe and Secure
+              </span>
             </div>
           </Link>
 

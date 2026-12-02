@@ -66,7 +66,7 @@ export const siteData = {
   },
 
   location: {
-    address: "BD 152, Rabindrapalli, Kamal Park, Kestopur, Kolkata, West Bengal 700101",
+    address: "BD 152, Rabindra Pally, Kamal Park, Kestopur, Kolkata, West Bengal 700101",
     street: "BD-152 Rabindra Pally, Kamal Park, Kestopur",
     city: "Kolkata",
     state: "West Bengal",

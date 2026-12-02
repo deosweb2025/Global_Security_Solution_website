@@ -15,6 +15,10 @@ import {
   Award,
   CheckCircle2,
   ArrowRight,
+  Calendar,
+  Eye,
+  Target,
+  HeartHandshake,
 } from "lucide-react";
 import pic2 from "../assets/images/pic2.jpeg";
 import pic7 from "../assets/images/pic7.jpeg";
@@ -22,6 +26,27 @@ import pic8 from "../assets/images/pic8.jpeg";
 import pic10 from "../assets/images/pic10.jpeg";
 import hero2 from "../assets/images/hero2.jpg";
 import headerAbout from "../assets/images/header_about.jpg";
+
+const IndianFlag = ({ className = "w-6 h-4" }) => (
+  <svg
+    viewBox="0 0 36 24"
+    className={`inline-block rounded-[2px] shadow-sm ring-1 ring-white/20 shrink-0 ${className}`}
+    aria-label="Indian Flag"
+    role="img"
+  >
+    <rect width="36" height="8" y="0" fill="#FF9933" />
+    <rect width="36" height="8" y="8" fill="#FFFFFF" />
+    <rect width="36" height="8" y="16" fill="#138808" />
+    <circle cx="18" cy="12" r="3.1" fill="none" stroke="#000080" strokeWidth="0.7" />
+    <circle cx="18" cy="12" r="0.65" fill="#000080" />
+    <g stroke="#000080" strokeWidth="0.35">
+      <line x1="18" y1="9" x2="18" y2="15" />
+      <line x1="15" y1="12" x2="21" y2="12" />
+      <line x1="15.88" y1="9.88" x2="20.12" y2="14.12" />
+      <line x1="20.12" y1="9.88" x2="15.88" y2="14.12" />
+    </g>
+  </svg>
+);
 
 export default function About() {
   return (
@@ -141,23 +166,29 @@ export default function About() {
               transition={{ duration: 0.7, ease: "easeOut" }}
               className="order-3 lg:order-none lg:col-span-7 flex flex-col items-start"
             >
-              {/* Editorial Quote Callout with Modern Luxury Styling */}
-              <div className="border-l-2 border-amber-500/70 pl-4 py-2 mb-6 bg-slate-900/40 rounded-r-xl pr-4 border border-slate-800/60 shadow-sm w-full">
+              {/* Editorial Quote Callout & Patriotic Salute */}
+              <div className="border-l-2 border-amber-500/80 pl-4 py-3 mb-6 bg-[#111318]/80 rounded-r-xl pr-4 border border-amber-500/25 shadow-md w-full flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
                 <p
-                  className="text-base sm:text-lg text-slate-100 italic leading-relaxed"
+                  className="text-base sm:text-lg text-slate-100 font-bold tracking-wide inline-flex items-center gap-2.5"
                   style={{ fontFamily: "'Outfit', sans-serif" }}
                 >
-                  <strong className="text-amber-400 not-italic font-bold">"Always Feel Safe and Secure"</strong> — our permanent operating mandate across Kolkata landmarks, hospitals &amp; healthcare centers, and corporate campuses.
+                  <IndianFlag />
+                  <span className="text-amber-400">জয় হিন্দ, জয় ভারত</span>
+                  <IndianFlag />
                 </p>
+                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-500/15 border border-amber-400/40 text-amber-300 text-xs font-semibold shrink-0">
+                  <Calendar className="w-3.5 h-3.5 text-amber-400" />
+                  <span>Incorporated: 7th December 2023</span>
+                </span>
               </div>
 
               {/* Body Text */}
               <div className="space-y-4 text-sm sm:text-base text-slate-200 leading-relaxed font-light mb-8 max-w-2xl">
                 <p>
-                  Founded in <strong className="font-semibold text-white">Kestopur, Kolkata</strong>, Global Security Solution (GSS) has earned an impeccable reputation for safeguarding high-value commercial offices, luxury hotels &amp; resorts, industrial plants, and hospitals &amp; medical centers. Whether protecting premier luxury hotels like the Taj Bengal Kolkata or managing high-stress emergency hospital wards, we deploy only physically capable, police-verified personnel.
+                  <strong className="font-semibold text-white">Global Security Solution (GSS)</strong> is a professional security service provider established on <strong className="font-semibold text-amber-300">7th December 2023</strong>, with a commitment to protecting people, properties and businesses.
                 </p>
                 <p>
-                  Unlike conventional manpower agencies, GSS conducts certified practical drills covering fire safety extinguisher handling, emergency evacuation, perimeter logging, and tactical de-escalation before any officer steps on-site.
+                  We provide comprehensive security solutions for industrial establishments, factories, corporate offices, hospitals, residential complexes, commercial buildings and other organizations across Kolkata &amp; West Bengal.
                 </p>
               </div>
 
@@ -191,6 +222,144 @@ export default function About() {
                 </span>
               </div>
             </motion.div>
+          </div>
+
+          {/* Official GSS Charter: Key Services, Vision, Mission, Core Values & Promise */}
+          <div className="pt-16 sm:pt-20 pb-16 sm:pb-20 border-t border-slate-700/60 relative">
+            <SectionHeading
+              badge="Official Company Charter"
+              title={
+                <>
+                  <span className="luxury-title-gradient mr-2">Global Security</span>
+                  <span className="luxury-gold-shimmer">Solution (GSS)</span>
+                </>
+              }
+              subtitle="Date of Incorporation: 7th December 2023 — Dedicated to protecting what matters most to our clients."
+            />
+
+            {/* Vision & Mission Dual Cards */}
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 mb-10">
+              <div className="p-7 sm:p-8 rounded-3xl bg-gradient-to-b from-[#171a22] via-[#12151b] to-[#0c0e13] border border-amber-400/35 shadow-xl relative overflow-hidden group">
+                <div className="flex items-center gap-3.5 mb-4">
+                  <div className="w-12 h-12 rounded-2xl bg-amber-500/15 border border-amber-400/40 flex items-center justify-center text-amber-400">
+                    <Eye className="w-6 h-6" />
+                  </div>
+                  <h3 className="text-xl sm:text-2xl font-black text-white font-outfit">
+                    Our Vision
+                  </h3>
+                </div>
+                <p className="text-sm sm:text-base text-slate-200 leading-relaxed font-light">
+                  To become a trusted and recognized security service provider by maintaining professionalism, reliability and high standards of security management.
+                </p>
+              </div>
+
+              <div className="p-7 sm:p-8 rounded-3xl bg-gradient-to-b from-[#171a22] via-[#12151b] to-[#0c0e13] border border-amber-400/35 shadow-xl relative overflow-hidden group">
+                <div className="flex items-center gap-3.5 mb-4">
+                  <div className="w-12 h-12 rounded-2xl bg-amber-500/15 border border-amber-400/40 flex items-center justify-center text-amber-400">
+                    <Target className="w-6 h-6" />
+                  </div>
+                  <h3 className="text-xl sm:text-2xl font-black text-white font-outfit">
+                    Our Mission
+                  </h3>
+                </div>
+                <p className="text-sm sm:text-base text-slate-200 leading-relaxed font-light">
+                  To create a safe and secure environment for every client through dedicated security personnel and dependable security solutions.
+                </p>
+              </div>
+            </div>
+
+            {/* Key Services & Core Values Grid */}
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 mb-10">
+              {/* Our Key Services (10 items) */}
+              <div className="lg:col-span-7 p-7 sm:p-8 rounded-3xl bg-gradient-to-b from-[#171a22] via-[#12151b] to-[#0c0e13] border border-amber-400/30 shadow-xl">
+                <div className="flex items-center gap-3 mb-6">
+                  <ShieldCheck className="w-6 h-6 text-amber-400" />
+                  <h3 className="text-xl sm:text-2xl font-black text-white font-outfit">
+                    Our Key Services
+                  </h3>
+                </div>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  {[
+                    "Industrial & Factory Security",
+                    "Corporate & Office Security",
+                    "Residential & Apartment Security",
+                    "Armed Security & Gunman Services",
+                    "Lady Security Guards & Lady Bouncers",
+                    "VIP & Executive Escort Security",
+                    "Event Security Management",
+                    "Gate Management & Access Control",
+                    "CCTV Surveillance & Monitoring",
+                    "Security Patrolling Services",
+                  ].map((item) => (
+                    <div
+                      key={item}
+                      className="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl bg-[#0e1015] border border-slate-800/80 text-xs sm:text-sm text-slate-200"
+                    >
+                      <CheckCircle2 className="w-4 h-4 text-amber-400 shrink-0" />
+                      <span>{item}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              {/* Our Core Values (5 items) */}
+              <div className="lg:col-span-5 p-7 sm:p-8 rounded-3xl bg-gradient-to-b from-[#171a22] via-[#12151b] to-[#0c0e13] border border-amber-400/30 shadow-xl flex flex-col justify-between">
+                <div>
+                  <div className="flex items-center gap-3 mb-6">
+                    <Award className="w-6 h-6 text-amber-400" />
+                    <h3 className="text-xl sm:text-2xl font-black text-white font-outfit">
+                      Our Core Values
+                    </h3>
+                  </div>
+                  <div className="space-y-3">
+                    {[
+                      "Discipline & Integrity",
+                      "Professionalism",
+                      "Reliability & Responsibility",
+                      "Client Satisfaction",
+                      "Safety & Security",
+                    ].map((value, idx) => (
+                      <div
+                        key={value}
+                        className="flex items-center gap-3 px-4 py-3 rounded-xl bg-[#0e1015] border border-slate-800/80 text-sm font-medium text-slate-100"
+                      >
+                        <span className="w-6 h-6 rounded-full bg-amber-500/15 border border-amber-400/40 text-amber-300 text-xs font-bold flex items-center justify-center shrink-0">
+                          0{idx + 1}
+                        </span>
+                        <span>{value}</span>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Our Promise & Official Sign-off */}
+            <div className="p-7 sm:p-10 rounded-3xl bg-gradient-to-r from-[#14171d] via-[#181b22] to-[#14171d] border border-amber-400/45 shadow-2xl text-center relative overflow-hidden">
+              <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-500/15 border border-amber-400/40 text-amber-300 text-xs font-bold uppercase tracking-widest mb-4">
+                <HeartHandshake className="w-4 h-4 text-amber-400" />
+                <span>Our Promise</span>
+              </div>
+              <p
+                className="max-w-3xl mx-auto text-base sm:text-xl text-slate-100 leading-relaxed font-medium mb-6"
+                style={{ fontFamily: "'Outfit', sans-serif" }}
+              >
+                "At Global Security Solution, we believe that security is not just a service; it is a responsibility. We strive to protect what matters most to our clients."
+              </p>
+              <div className="pt-4 border-t border-slate-700/60 flex flex-col items-center gap-1">
+                <span className="text-sm sm:text-base font-black tracking-wider text-white uppercase font-outfit">
+                  GLOBAL SECURITY SOLUTION (GSS)
+                </span>
+                <span className="text-xs sm:text-sm font-semibold italic text-amber-200/90 tracking-wide">
+                  Always Feel Safe and Secure
+                </span>
+                <span className="text-sm sm:text-base font-bold text-amber-400 inline-flex items-center gap-2.5 mt-0.5">
+                  <IndianFlag />
+                  <span>জয় হিন্দ, জয় ভারত।</span>
+                  <IndianFlag />
+                </span>
+              </div>
+            </div>
           </div>
 
           {/* Pillars of Operational Excellence */}

@@ -76,6 +76,9 @@ export default function Footer() {
                     <span>Solution</span>
                     <Sparkles className="w-3 h-3 text-amber-400" />
                   </span>
+                  <span className="text-[11px] text-slate-300 font-medium tracking-wide block mt-0.5">
+                    Always Feel Safe and Secure
+                  </span>
                 </div>
               </div>
 
