@@ -81,26 +81,16 @@ export default function HomeClientsMarquee() {
                   </span>
                 </div>
 
-                {/* Museum-Framed Logo Viewport */}
+                {/* Museum-Framed Logo Viewport (Always uncropped object-contain) */}
                 <div
-                  className={`w-full h-32 sm:h-36 rounded-2xl overflow-hidden flex items-center justify-center relative shadow-inner border ${
-                    client.darkBg
-                      ? "bg-[#0e1318] border-[#dc2626]/25"
-                      : "bg-gradient-to-br from-[#ffffff] via-[#f8fafc] to-[#eef3f7] border-white/60 ring-1 ring-inset ring-slate-900/10"
-                  } ${client.fullBleed ? "p-0" : "p-3.5"}`}
+                  className={`w-full h-36 sm:h-40 rounded-2xl overflow-hidden flex items-center justify-center relative shadow-inner border border-white/15 p-2 ${client.viewportBg || "bg-white"}`}
                 >
                   <img
                     src={client.logo}
                     alt={`${client.name} — Global Security Solution client`}
                     loading="lazy"
-                    className={`transition-transform duration-500 group-hover:scale-105 ${
-                      client.fullBleed
-                        ? "w-full h-full object-cover object-center"
-                        : "max-w-full max-h-full w-auto h-auto object-contain drop-shadow-sm"
-                    }`}
+                    className="max-w-full max-h-full w-auto h-auto object-contain transition-transform duration-500 group-hover:scale-105"
                   />
-                  {/* Subtle glass sheen overlay */}
-                  <div className="absolute inset-0 bg-gradient-to-tr from-transparent via-white/5 to-white/10 pointer-events-none" />
                 </div>
 
                 {/* Bottom Client Nameplate */}

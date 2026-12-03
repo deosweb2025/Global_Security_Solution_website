@@ -10,7 +10,6 @@ import {
   Users,
   ArrowRight,
   Phone,
-  Calendar,
 } from "lucide-react";
 import aboutMain from "../../assets/images/about_main.jpg";
 import pic25 from "../../assets/images/pic25.jpeg";
@@ -136,26 +135,22 @@ export default function HomeAboutGlimpse() {
               </span>
             </h2>
 
-            {/* Patriotic Salute & Incorporation Strip */}
-            <div className="border-l-2 border-amber-500/80 pl-3.5 py-2.5 mb-5 bg-[#111318]/80 rounded-r-xl pr-3.5 border border-amber-500/25 shadow-sm w-full flex flex-wrap items-center justify-between gap-2">
+            {/* Patriotic Salute Strip */}
+            <div className="px-4 py-2.5 mb-5 bg-[#111318]/80 rounded-xl border border-amber-500/35 shadow-sm w-full flex items-center justify-center text-center">
               <span
-                className="text-sm sm:text-base font-bold text-amber-400 inline-flex items-center gap-2"
+                className="text-sm sm:text-base font-bold text-amber-400 tracking-wider uppercase inline-flex items-center justify-center gap-2.5"
                 style={{ fontFamily: "'Outfit', sans-serif" }}
               >
                 <IndianFlag />
-                <span>জয় হিন্দ, জয় ভারত</span>
+                <span>Jai Hind, Jai Bharat</span>
                 <IndianFlag />
-              </span>
-              <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-amber-500/15 border border-amber-400/40 text-amber-300 text-[11px] font-semibold shrink-0">
-                <Calendar className="w-3 h-3 text-amber-400" />
-                <span>Inc: 7th Dec 2023</span>
               </span>
             </div>
 
             {/* Official About Us Copy (Matching About Page) */}
             <div className="space-y-3 text-sm sm:text-[15px] text-slate-200 leading-relaxed font-light mb-6 max-w-xl">
               <p>
-                <strong className="font-semibold text-white">Global Security Solution (GSS)</strong> is a professional security service provider established on <strong className="font-semibold text-amber-300">7th December 2023</strong>, with a commitment to protecting people, properties and businesses.
+                <strong className="font-semibold text-white">Global Security Solution (GSS)</strong> is a professional security service provider <strong className="font-semibold text-amber-300">since 2023</strong>, with a commitment to protecting people, properties and businesses.
               </p>
               <p>
                 We provide comprehensive security solutions for industrial establishments, factories, corporate offices, hospitals, residential complexes, commercial buildings and other organizations across Kolkata &amp; West Bengal.

@@ -15,7 +15,6 @@ import {
   Award,
   CheckCircle2,
   ArrowRight,
-  Calendar,
   Eye,
   Target,
   HeartHandshake,
@@ -73,7 +72,7 @@ export default function About() {
 
         <Container className="relative z-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 items-start mb-24">
-            
+
             {/* 1. Header Block (Badge & Title) */}
             <motion.div
               initial={{ opacity: 0, y: -20 }}
@@ -167,25 +166,21 @@ export default function About() {
               className="order-3 lg:order-none lg:col-span-7 flex flex-col items-start"
             >
               {/* Editorial Quote Callout & Patriotic Salute */}
-              <div className="border-l-2 border-amber-500/80 pl-4 py-3 mb-6 bg-[#111318]/80 rounded-r-xl pr-4 border border-amber-500/25 shadow-md w-full flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+              <div className="px-4 py-3 mb-6 bg-[#111318]/80 rounded-xl border border-amber-500/35 shadow-md w-full flex items-center justify-center text-center">
                 <p
-                  className="text-base sm:text-lg text-slate-100 font-bold tracking-wide inline-flex items-center gap-2.5"
+                  className="text-base sm:text-lg text-slate-100 font-bold tracking-wider uppercase inline-flex items-center justify-center gap-2.5"
                   style={{ fontFamily: "'Outfit', sans-serif" }}
                 >
                   <IndianFlag />
-                  <span className="text-amber-400">জয় হিন্দ, জয় ভারত</span>
+                  <span className="text-amber-400">Jai Hind, Jai Bharat</span>
                   <IndianFlag />
                 </p>
-                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-500/15 border border-amber-400/40 text-amber-300 text-xs font-semibold shrink-0">
-                  <Calendar className="w-3.5 h-3.5 text-amber-400" />
-                  <span>Incorporated: 7th December 2023</span>
-                </span>
               </div>
 
               {/* Body Text */}
               <div className="space-y-4 text-sm sm:text-base text-slate-200 leading-relaxed font-light mb-8 max-w-2xl">
                 <p>
-                  <strong className="font-semibold text-white">Global Security Solution (GSS)</strong> is a professional security service provider established on <strong className="font-semibold text-amber-300">7th December 2023</strong>, with a commitment to protecting people, properties and businesses.
+                  <strong className="font-semibold text-white">Global Security Solution (GSS)</strong> is a professional security service provider <strong className="font-semibold text-amber-300">since 2023</strong>, with a commitment to protecting people, properties and businesses.
                 </p>
                 <p>
                   We provide comprehensive security solutions for industrial establishments, factories, corporate offices, hospitals, residential complexes, commercial buildings and other organizations across Kolkata &amp; West Bengal.
@@ -234,7 +229,7 @@ export default function About() {
                   <span className="luxury-gold-shimmer">Solution (GSS)</span>
                 </>
               }
-              subtitle="Date of Incorporation: 7th December 2023 — Dedicated to protecting what matters most to our clients."
+              subtitle="Trusted Security Partner Since 2023 — Dedicated to protecting what matters most to our clients."
             />
 
             {/* Vision & Mission Dual Cards */}
@@ -353,9 +348,9 @@ export default function About() {
                 <span className="text-xs sm:text-sm font-semibold italic text-amber-200/90 tracking-wide">
                   Always Feel Safe and Secure
                 </span>
-                <span className="text-sm sm:text-base font-bold text-amber-400 inline-flex items-center gap-2.5 mt-0.5">
+                <span className="text-sm sm:text-base font-bold text-amber-400 tracking-wider uppercase inline-flex items-center justify-center gap-2.5 mt-0.5">
                   <IndianFlag />
-                  <span>জয় হিন্দ, জয় ভারত।</span>
+                  <span>Jai Hind, Jai Bharat</span>
                   <IndianFlag />
                 </span>
               </div>

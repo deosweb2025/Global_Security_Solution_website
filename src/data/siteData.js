@@ -201,7 +201,7 @@ export const siteData = {
       fullDesc: "Maintain spotless, hygienic environments with our dedicated housekeeping crew. Equipped with modern cleaning chemicals, machinery, and strict hygiene protocols to service hospitals, corporate suites, and banquet venues.",
       icon: "Sparkles",
       features: ["Daily Commercial Cleaning", "Medical-Grade Disinfection", "Restroom & Lobby Sanitation", "Trash Disposal & Spill Cleanup"],
-      image: pic8,
+      image: pic19,
       category: "Facility"
     },
     {
@@ -554,19 +554,19 @@ export const siteData = {
   ],
 
   clients: [
-    { id: 1, name: "Getwell Hospital", sector: "Healthcare", logo: clientGetwell, darkBg: false, fullBleed: false },
-    { id: 2, name: "Royal Crown Hotel", sector: "Luxury Hotel", logo: clientRoyalCrown, darkBg: true, fullBleed: true },
-    { id: 3, name: "Shiraz Golden Restaurant", sector: "Fine Dining", logo: clientShiraz, darkBg: false, fullBleed: true },
-    { id: 4, name: "Samyukta Healthcare", sector: "Healthcare", logo: clientSamyukta, darkBg: false, fullBleed: false },
-    { id: 5, name: "Shyam Ferro Alloys Ltd", sector: "Industrial", logo: clientShyamFerro, darkBg: false, fullBleed: false },
-    { id: 6, name: "Ujiban Multi Speciality", sector: "Healthcare", logo: clientUjiban, darkBg: false, fullBleed: false },
-    { id: 7, name: "Palms Kitchen & Bar", sector: "Airport Dining", logo: clientPalms, darkBg: true, fullBleed: true },
-    { id: 8, name: "India Restaurant", sector: "Fine Dining", logo: clientIndiaRestaurant, darkBg: false, fullBleed: false },
-    { id: 9, name: "Goodace Hospital", sector: "Healthcare", logo: clientGoodace, darkBg: false, fullBleed: false },
-    { id: 10, name: "Sikaria Mega Foodpark", sector: "Industrial Park", logo: clientSikaria, darkBg: false, fullBleed: true },
-    { id: 11, name: "Nutrilife Solution Pvt. Ltd.", sector: "ISO Certified Corp", logo: clientNutrilife, darkBg: true, fullBleed: true },
-    { id: 12, name: "Kidzee Pre-School", sector: "Education", logo: clientKidzee, darkBg: false, fullBleed: false },
-    { id: 13, name: "SHPL", sector: "Corporate", logo: clientShpl, darkBg: false, fullBleed: false },
-    { id: 14, name: "Bstar / PJ Group", sector: "FMCG & Beverage", logo: clientBstar, darkBg: true, fullBleed: true },
+    { id: 1, name: "Getwell Hospital", sector: "Healthcare", logo: clientGetwell, viewportBg: "bg-white" },
+    { id: 2, name: "Royal Crown Hotel", sector: "Luxury Hotel", logo: clientRoyalCrown, viewportBg: "bg-[#161616]" },
+    { id: 3, name: "Shiraz Golden Restaurant", sector: "Fine Dining", logo: clientShiraz, viewportBg: "bg-[#fef9e1]" },
+    { id: 4, name: "Samyukta Healthcare", sector: "Healthcare", logo: clientSamyukta, viewportBg: "bg-white" },
+    { id: 5, name: "Shyam Ferro Alloys Ltd", sector: "Industrial", logo: clientShyamFerro, viewportBg: "bg-white" },
+    { id: 6, name: "Ujiban Multi Speciality", sector: "Healthcare", logo: clientUjiban, viewportBg: "bg-white" },
+    { id: 7, name: "Palms Kitchen & Bar", sector: "Airport Dining", logo: clientPalms, viewportBg: "bg-[#0d131d]" },
+    { id: 8, name: "India Restaurant", sector: "Fine Dining", logo: clientIndiaRestaurant, viewportBg: "bg-white" },
+    { id: 9, name: "Goodace Hospital", sector: "Healthcare", logo: clientGoodace, viewportBg: "bg-white" },
+    { id: 10, name: "Sikaria Mega Foodpark", sector: "Industrial Park", logo: clientSikaria, viewportBg: "bg-white" },
+    { id: 11, name: "Nutrilife Solution Pvt. Ltd.", sector: "ISO Certified Corp", logo: clientNutrilife, viewportBg: "bg-black" },
+    { id: 12, name: "Kidzee Pre-School", sector: "Education", logo: clientKidzee, viewportBg: "bg-white" },
+    { id: 13, name: "SHPL", sector: "Corporate", logo: clientShpl, viewportBg: "bg-white" },
+    { id: 14, name: "Bstar / PJ Group", sector: "FMCG & Beverage", logo: clientBstar, viewportBg: "bg-[#0c4a7e]" },
   ]
 };
