@@ -81,15 +81,29 @@ export default function HomeClientsMarquee() {
                   </span>
                 </div>
 
-                {/* Museum-Framed Logo Viewport (Always uncropped object-contain) */}
+                {/* Museum-Framed Logo Viewport */}
                 <div
-                  className={`w-full h-36 sm:h-40 rounded-2xl overflow-hidden flex items-center justify-center relative shadow-inner border border-white/15 p-2 ${client.viewportBg || "bg-white"}`}
+                  className={`w-full h-36 sm:h-40 rounded-2xl overflow-hidden flex items-center justify-center relative shadow-inner border border-white/15 ${
+                    client.coverClass ? "p-0" : client.blurBackdrop ? "p-1" : "p-2"
+                  } ${client.viewportBg || "bg-white"}`}
                 >
+                  {client.blurBackdrop && (
+                    <img
+                      src={client.logo}
+                      alt=""
+                      aria-hidden="true"
+                      className="absolute inset-0 w-full h-full object-cover blur-xl opacity-50 scale-125 pointer-events-none"
+                    />
+                  )}
                   <img
                     src={client.logo}
                     alt={`${client.name} — Global Security Solution client`}
                     loading="lazy"
-                    className="max-w-full max-h-full w-auto h-auto object-contain transition-transform duration-500 group-hover:scale-105"
+                    className={`relative z-10 transition-transform duration-500 group-hover:scale-105 ${
+                      client.coverClass
+                        ? `w-full h-full ${client.coverClass}`
+                        : "max-w-full max-h-full w-auto h-auto object-contain"
+                    }`}
                   />
                 </div>
 

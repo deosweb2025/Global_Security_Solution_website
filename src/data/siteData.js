@@ -45,6 +45,13 @@ import clientBstar from '../assets/images/clients/bstar.jpg';
 import clientGoodace from '../assets/images/clients/goodace.jpg';
 import clientShiraz from '../assets/images/clients/shiraz.jpg';
 import clientPalms from '../assets/images/clients/palms.jpg';
+import clientNewtown from '../assets/images/clients/client logo.jpeg';
+import clientRadhaRani from '../assets/images/clients/client logo (1).jpeg';
+import clientQueensCourt from '../assets/images/clients/client logo (2).jpeg';
+import clientMeonis from '../assets/images/clients/client logo (3).jpeg';
+import clientSwagatam from '../assets/images/clients/client logo (4).jpeg';
+import clientAllIsWell from '../assets/images/clients/client logo (5).jpeg';
+import clientSpiceOfJoy from '../assets/images/clients/client logo (6).jpeg';
 
 export const siteData = {
   company: {
@@ -555,7 +562,7 @@ export const siteData = {
 
   clients: [
     { id: 1, name: "Getwell Hospital", sector: "Healthcare", logo: clientGetwell, viewportBg: "bg-white" },
-    { id: 2, name: "Royal Crown Hotel", sector: "Luxury Hotel", logo: clientRoyalCrown, viewportBg: "bg-[#161616]" },
+    { id: 2, name: "Royal Crown Hotel", sector: "Luxury Hotel", logo: clientRoyalCrown, viewportBg: "bg-[#060606]" },
     { id: 3, name: "Shiraz Golden Restaurant", sector: "Fine Dining", logo: clientShiraz, viewportBg: "bg-[#fef9e1]" },
     { id: 4, name: "Samyukta Healthcare", sector: "Healthcare", logo: clientSamyukta, viewportBg: "bg-white" },
     { id: 5, name: "Shyam Ferro Alloys Ltd", sector: "Industrial", logo: clientShyamFerro, viewportBg: "bg-white" },
@@ -568,5 +575,12 @@ export const siteData = {
     { id: 12, name: "Kidzee Pre-School", sector: "Education", logo: clientKidzee, viewportBg: "bg-white" },
     { id: 13, name: "SHPL", sector: "Corporate", logo: clientShpl, viewportBg: "bg-white" },
     { id: 14, name: "Bstar / PJ Group", sector: "FMCG & Beverage", logo: clientBstar, viewportBg: "bg-[#0c4a7e]" },
+    { id: 15, name: "New Town Nursing Home", sector: "Healthcare", logo: clientNewtown, viewportBg: "bg-[#0c0e13]", blurBackdrop: true },
+    { id: 16, name: "Radha Rani Apartment", sector: "Residential", logo: clientRadhaRani, viewportBg: "bg-[#12141a]", coverClass: "object-cover object-[50%_78%]" },
+    { id: 17, name: "Queen's Court Building", sector: "Residential", logo: clientQueensCourt, viewportBg: "bg-[#12141a]", coverClass: "object-cover object-[50%_70%]" },
+    { id: 18, name: "Meonis Restaurant", sector: "Fine Dining", logo: clientMeonis, viewportBg: "bg-[#12141a]", coverClass: "object-cover object-top" },
+    { id: 19, name: "Swagatam Apartment", sector: "Residential", logo: clientSwagatam, viewportBg: "bg-[#12141a]", coverClass: "object-cover object-[50%_72%]" },
+    { id: 20, name: "All Is Well Restaurant", sector: "Dining & Bar", logo: clientAllIsWell, viewportBg: "bg-[#12141a]", blurBackdrop: true },
+    { id: 21, name: "Spice Of Joy", sector: "Restaurant & Bar", logo: clientSpiceOfJoy, viewportBg: "bg-[#12141a]", blurBackdrop: true },
   ]
 };
