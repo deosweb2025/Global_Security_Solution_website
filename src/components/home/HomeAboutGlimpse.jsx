@@ -10,9 +10,31 @@ import {
   Users,
   ArrowRight,
   Phone,
+  Calendar,
 } from "lucide-react";
 import aboutMain from "../../assets/images/about_main.jpg";
-import aboutSecondary from "../../assets/images/about_secondary.jpg";
+import pic25 from "../../assets/images/pic25.jpeg";
+
+const IndianFlag = ({ className = "w-5 h-3.5" }) => (
+  <svg
+    viewBox="0 0 36 24"
+    className={`inline-block rounded-[2px] shadow-sm ring-1 ring-white/20 shrink-0 ${className}`}
+    aria-label="Indian Flag"
+    role="img"
+  >
+    <rect width="36" height="8" y="0" fill="#FF9933" />
+    <rect width="36" height="8" y="8" fill="#FFFFFF" />
+    <rect width="36" height="8" y="16" fill="#138808" />
+    <circle cx="18" cy="12" r="3.1" fill="none" stroke="#000080" strokeWidth="0.7" />
+    <circle cx="18" cy="12" r="0.65" fill="#000080" />
+    <g stroke="#000080" strokeWidth="0.35">
+      <line x1="18" y1="9" x2="18" y2="15" />
+      <line x1="15" y1="12" x2="21" y2="12" />
+      <line x1="15.88" y1="9.88" x2="20.12" y2="14.12" />
+      <line x1="20.12" y1="9.88" x2="15.88" y2="14.12" />
+    </g>
+  </svg>
+);
 
 export default function HomeAboutGlimpse() {
   const highlights = [
@@ -51,7 +73,7 @@ export default function HomeAboutGlimpse() {
 
       <Container className="relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
-          
+
           {/* LEFT: Clean Luxury Dual-Card Visual Showcase (Zero Text Clutter, High-End Photography) */}
           <motion.div
             initial={{ opacity: 0, x: -30 }}
@@ -71,17 +93,17 @@ export default function HomeAboutGlimpse() {
               <div className="absolute inset-0 rounded-2xl sm:rounded-3xl ring-1 ring-inset ring-white/10 pointer-events-none"></div>
             </div>
 
-            {/* Overlapping Secondary Card (Clean, Sleek, Zero Text Clutter - Visible on Mobile & Desktop) */}
+            {/* Overlapping Secondary Card: VIP Bouncers & Event Protection Squad */}
             <motion.div
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6, delay: 0.2 }}
-              className="absolute -bottom-3 -right-2 sm:-bottom-4 sm:-right-4 lg:-right-6 z-20 w-[56%] sm:w-64 md:w-72 aspect-[4/3] rounded-xl sm:rounded-2xl overflow-hidden border-2 border-[#dc2626]/60 shadow-[0_20px_50px_rgba(0,0,0,0.85)] bg-slate-950 group"
+              className="absolute -bottom-3 -right-2 sm:-bottom-4 sm:-right-4 lg:-right-6 z-20 w-[58%] sm:w-64 md:w-72 aspect-[3/2] rounded-xl sm:rounded-2xl overflow-hidden border-2 border-amber-400/60 shadow-[0_20px_50px_rgba(0,0,0,0.85)] bg-slate-950 group"
             >
               <img
-                src={aboutSecondary}
-                alt="VIP Executive protection bouncers on duty"
+                src={pic25}
+                alt="Global Security Solution VIP Bouncers & Event Protection Squad"
                 className="w-full h-full object-cover object-center img-enhanced group-hover:scale-105 transition-transform duration-500"
               />
               {/* Subtle ambient border shine */}
@@ -98,26 +120,50 @@ export default function HomeAboutGlimpse() {
             className="lg:col-span-6 flex flex-col items-start pt-6 lg:pt-0"
           >
             {/* Elegant Micro-Badge */}
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-900/80 border border-[#dc2626]/35 text-xs font-semibold text-[#f87171] mb-4 backdrop-blur-md shadow-sm">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#111318]/90 border border-amber-400/40 text-xs font-semibold text-amber-300 mb-4 backdrop-blur-md shadow-sm">
               <span className="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
-              <span className="uppercase tracking-widest text-[11px]">About Our Agency</span>
+              <span className="uppercase tracking-widest text-[11px]">About Us • GSS</span>
             </div>
 
             {/* Headline - Modern Luxury Outfit Font */}
             <h2
-              className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight leading-[1.15] mb-5"
+              className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight leading-[1.15] mb-4"
               style={{ fontFamily: "'Outfit', sans-serif" }}
             >
-              <span className="luxury-title-gradient">Discipline, Vigilance</span> <br />
+              <span className="luxury-title-gradient">Global Security</span> <br />
               <span className="luxury-gold-shimmer">
-                &amp; Proven Reliability
+                Solution (GSS)
               </span>
             </h2>
 
-            {/* Editorial Lead Paragraph */}
-            <p className="text-sm sm:text-base text-slate-200 leading-relaxed font-light mb-8 max-w-xl">
-              At <strong className="font-semibold text-white">Global Security Solution</strong>, security is never a passive presence. It is proactive vigilance, polished grooming, and authoritative protection trusted across Kolkata’s premier commercial complexes, hospital healthcare centers, and high-profile landmarks.
-            </p>
+            {/* Patriotic Salute & Incorporation Strip */}
+            <div className="border-l-2 border-amber-500/80 pl-3.5 py-2.5 mb-5 bg-[#111318]/80 rounded-r-xl pr-3.5 border border-amber-500/25 shadow-sm w-full flex flex-wrap items-center justify-between gap-2">
+              <span
+                className="text-sm sm:text-base font-bold text-amber-400 inline-flex items-center gap-2"
+                style={{ fontFamily: "'Outfit', sans-serif" }}
+              >
+                <IndianFlag />
+                <span>জয় হিন্দ, জয় ভারত</span>
+                <IndianFlag />
+              </span>
+              <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-amber-500/15 border border-amber-400/40 text-amber-300 text-[11px] font-semibold shrink-0">
+                <Calendar className="w-3 h-3 text-amber-400" />
+                <span>Inc: 7th Dec 2023</span>
+              </span>
+            </div>
+
+            {/* Official About Us Copy (Matching About Page) */}
+            <div className="space-y-3 text-sm sm:text-[15px] text-slate-200 leading-relaxed font-light mb-6 max-w-xl">
+              <p>
+                <strong className="font-semibold text-white">Global Security Solution (GSS)</strong> is a professional security service provider established on <strong className="font-semibold text-amber-300">7th December 2023</strong>, with a commitment to protecting people, properties and businesses.
+              </p>
+              <p>
+                We provide comprehensive security solutions for industrial establishments, factories, corporate offices, hospitals, residential complexes, commercial buildings and other organizations across Kolkata &amp; West Bengal.
+              </p>
+              <p className="text-xs sm:text-sm italic text-amber-200/90 border-l-2 border-amber-400/50 pl-3">
+                "At Global Security Solution, we believe that security is not just a service; it is a responsibility. We strive to protect what matters most to our clients."
+              </p>
+            </div>
 
             {/* 4 Premium Capability Cards in 2x2 Bento Grid */}
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 sm:gap-4 w-full mb-8">

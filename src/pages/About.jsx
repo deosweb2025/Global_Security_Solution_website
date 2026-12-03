@@ -24,7 +24,7 @@ import pic2 from "../assets/images/pic2.jpeg";
 import pic7 from "../assets/images/pic7.jpeg";
 import pic8 from "../assets/images/pic8.jpeg";
 import pic10 from "../assets/images/pic10.jpeg";
-import hero2 from "../assets/images/hero2.jpg";
+import pic25 from "../assets/images/pic25.jpeg";
 import headerAbout from "../assets/images/header_about.jpg";
 
 const IndianFlag = ({ className = "w-6 h-4" }) => (
@@ -116,17 +116,17 @@ export default function About() {
                 <div className="absolute inset-0 rounded-2xl sm:rounded-3xl ring-1 ring-inset ring-white/10 pointer-events-none"></div>
               </div>
 
-              {/* Overlapping Secondary Card: 24/7 Tactical Patrol Squad (Visible on Mobile & Desktop) */}
+              {/* Overlapping Secondary Card: VIP Bouncers & Event Protection Squad */}
               <motion.div
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.6, delay: 0.2 }}
-                className="absolute -bottom-4 -left-2 sm:-bottom-6 sm:-left-8 lg:-left-10 z-20 w-[54%] sm:w-60 md:w-64 aspect-[4/3] rounded-xl sm:rounded-2xl overflow-hidden border-2 border-[#dc2626]/60 shadow-[0_20px_50px_rgba(0,0,0,0.85)] bg-slate-950 group"
+                className="absolute -bottom-4 -left-2 sm:-bottom-6 sm:-left-8 lg:-left-10 z-20 w-[58%] sm:w-64 md:w-72 aspect-[3/2] rounded-xl sm:rounded-2xl overflow-hidden border-2 border-amber-400/60 shadow-[0_20px_50px_rgba(0,0,0,0.85)] bg-slate-950 group"
               >
                 <img
-                  src={hero2}
-                  alt="Global Security Solution 24/7 Tactical Patrol Unit"
+                  src={pic25}
+                  alt="Global Security Solution VIP Bouncers & Event Protection Squad"
                   className="w-full h-full object-cover object-center img-enhanced group-hover:scale-105 transition-transform duration-500"
                 />
                 <div className="absolute inset-0 rounded-xl sm:rounded-2xl ring-1 ring-inset ring-white/10 pointer-events-none"></div>

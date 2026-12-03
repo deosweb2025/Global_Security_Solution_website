@@ -56,15 +56,11 @@ export default function Footer() {
             {/* Column 1: Company Profile */}
             <div className="flex flex-col">
               <div className="flex items-center gap-3 mb-5">
-                <div className="h-11 w-22 rounded-xl bg-gradient-to-br from-[#f87171] via-amber-500 to-red-600 p-[1.5px] shadow-[0_0_20px_rgba(245,158,11,0.25)] shrink-0">
-                  <div className="w-full h-full bg-[#141414] rounded-[10px] overflow-hidden flex items-center justify-center p-0.5">
-                    <img
-                      src="/logo.jpeg"
-                      alt="Global Security Solution Official Logo"
-                      className="w-full h-full object-contain"
-                    />
-                  </div>
-                </div>
+                <img
+                  src="/logo.jpeg"
+                  alt="Global Security Solution Official Logo"
+                  className="h-11 w-auto object-contain rounded-lg mix-blend-lighten shrink-0"
+                />
                 <div>
                   <span
                     className="text-lg font-black tracking-tight text-white uppercase block leading-tight"

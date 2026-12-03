@@ -23,6 +23,7 @@ import pic21 from '../assets/images/pic21.jpeg';
 import pic22 from '../assets/images/pic22.jpeg';
 import pic23 from '../assets/images/pic23.jpeg';
 import pic24 from '../assets/images/pic24.jpeg';
+import pic25 from '../assets/images/pic25.jpeg';
 
 import hero1 from '../assets/images/hero1.jpg';
 import hero2 from '../assets/images/hero2.jpg';
@@ -443,6 +444,14 @@ export const siteData = {
       image: pic24,
       description: "8-member GSS industrial security force deployed for factory gate control, warehouse protection, and perimeter vigilance.",
       alt: "GSS industrial and factory security squad"
+    },
+    {
+      id: 28,
+      title: "VIP Bouncers & Event Protection Squad",
+      category: "Executive",
+      image: pic25,
+      description: "4-member executive bouncer squad deployed for VIP protection, crowd management, and upscale event security in Kolkata.",
+      alt: "GSS VIP bouncers and event protection squad"
     }
   ],
 

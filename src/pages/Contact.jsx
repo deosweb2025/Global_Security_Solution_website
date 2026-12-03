@@ -430,7 +430,7 @@ export default function Contact() {
                   <span className="luxury-gold-shimmer">Kestopur, Kolkata</span>
                 </>
               }
-              subtitle="BD 152, Rabindrapalli, Kamal Park, Kestopur, Kolkata 700101 — minutes from VIP Road and Salt Lake Sector V."
+              subtitle="BD 152, Rabindra Pally, Kamal Park, Kestopur, Kolkata 700101 — minutes from VIP Road and Salt Lake Sector V."
             />
 
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center mb-12">

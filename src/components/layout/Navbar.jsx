@@ -31,16 +31,12 @@ export default function Navbar() {
         <Container className="flex items-center justify-between">
           {/* Logo & Brand Identity */}
           <Link to="/" onClick={closeMenu} className="flex items-center gap-3 group">
-            {/* Official GSS Business Logo */}
-            <div className="relative h-10 sm:h-11 w-20 sm:w-22 rounded-xl bg-gradient-to-br from-amber-400 via-[#dc2626] to-red-600 p-[1.5px] shadow-[0_0_20px_rgba(245,158,11,0.25)] group-hover:shadow-[0_0_30px_rgba(245,158,11,0.5)] transition-all duration-300 shrink-0">
-              <div className="w-full h-full bg-[#141414] rounded-[10px] overflow-hidden flex items-center justify-center p-0.5">
-                <img
-                  src="/logo.jpeg"
-                  alt="Global Security Solution Official Logo"
-                  className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300"
-                />
-              </div>
-            </div>
+            {/* Official GSS Business Logo (Borderless) */}
+            <img
+              src="/logo.jpeg"
+              alt="Global Security Solution Official Logo"
+              className="h-10 sm:h-11 w-auto object-contain rounded-lg mix-blend-lighten group-hover:scale-105 transition-transform duration-300 shrink-0"
+            />
 
             <div className="flex flex-col">
               <span
