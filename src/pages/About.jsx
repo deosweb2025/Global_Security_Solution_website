@@ -285,6 +285,11 @@ export default function About() {
                     "Gate Management & Access Control",
                     "CCTV Surveillance & Monitoring",
                     "Security Patrolling Services",
+                    "Hospital Attendant",
+                    "Housekeeping",
+                    "Office Boy",
+                    "Office Peon",
+                    "Ward Boy",
                   ].map((item) => (
                     <div
                       key={item}

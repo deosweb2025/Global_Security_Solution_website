@@ -139,14 +139,14 @@ export default function Contact() {
                           className="text-amber-400 hover:text-amber-300 font-black text-sm sm:text-base block tracking-tight transition-colors"
                         >
                           {siteData.contact.displayPhones[0]}
-                          <span className="text-xs font-normal text-slate-300 ml-2">(Primary Helpline)</span>
+                          <span className="text-xs font-normal text-slate-300 ml-2">(Main Helpline)</span>
                         </a>
                         <a
                           href={`tel:${siteData.contact.secondaryPhone}`}
-                          className="text-slate-300 hover:text-amber-400 text-xs sm:text-sm block transition-colors mt-0.5"
+                          className="text-amber-400 hover:text-amber-300 font-black text-sm sm:text-base block tracking-tight transition-colors mt-1"
                         >
                           {siteData.contact.displayPhones[1]}
-                          <span className="text-xs font-light text-slate-400 ml-2">(Alternative Line)</span>
+                          <span className="text-xs font-normal text-slate-300 ml-2">(Main Helpline)</span>
                         </a>
                       </div>
                     </div>

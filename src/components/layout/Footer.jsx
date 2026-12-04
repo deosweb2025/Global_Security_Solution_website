@@ -158,16 +158,16 @@ export default function Footer() {
                 </li>
                 <li className="flex items-center gap-3">
                   <Phone className="w-4 h-4 text-amber-400 shrink-0" />
-                  <div className="flex flex-col">
+                  <div className="flex flex-col gap-0.5">
                     <a
                       href={`tel:${siteData.contact.primaryPhone}`}
-                      className="text-slate-100 hover:text-amber-400 transition-colors font-semibold"
+                      className="text-amber-300 hover:text-amber-200 transition-colors font-bold tracking-wide"
                     >
                       {siteData.contact.displayPhones[0]}
                     </a>
                     <a
                       href={`tel:${siteData.contact.secondaryPhone}`}
-                      className="text-slate-300 hover:text-amber-400 transition-colors"
+                      className="text-amber-300 hover:text-amber-200 transition-colors font-bold tracking-wide"
                     >
                       {siteData.contact.displayPhones[1]}
                     </a>
